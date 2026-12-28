@@ -87,8 +87,8 @@ Form yang sudah dihitung (detail per form, bisa ditelusuri per baris):
 - **SKI - Sahabat Sehat Household Survey** (tracker #297) → [`output/ski-household-survey.md`](output/ski-household-survey.md) (sumber: [`mapping/phdt-data-dictionary-ski-household-survey.csv`](mapping/phdt-data-dictionary-ski-household-survey.csv), sheet `Sahabat Sehat Household Survey` di `PHDT_Data_SKI.xlsx`, ⚠️ belum comprehensive review)
 - **SKI - Individu Bagian B (Penyakit)** (tracker #298) → [`output/ski-individu-penyakit.md`](output/ski-individu-penyakit.md) (sumber: [`mapping/phdt-data-dictionary-ski-individu-penyakit.csv`](mapping/phdt-data-dictionary-ski-individu-penyakit.csv), sheet `FIX_SKI Individu_Bagian B`, ⚠️ belum comprehensive review)
 - **SKI - Kesehatan Bayi Balita** (tracker #299) → [`output/ski-bayi-balita.md`](output/ski-bayi-balita.md) (sumber: [`mapping/phdt-data-dictionary-ski-bayi-balita.csv`](mapping/phdt-data-dictionary-ski-bayi-balita.csv), sheet `Kesehatan Bayi Balita`, ⚠️ belum comprehensive review)
-- **SIGA Rekap Keluarga** (tracker #300) → [`output/siga-rekap-keluarga.md`](output/siga-rekap-keluarga.md) (sumber: [`mapping/phdt-data-dictionary-siga-rekap-keluarga.csv`](mapping/phdt-data-dictionary-siga-rekap-keluarga.csv), file `PHDT_Data_Dictionary_-_SIGA_-_Rekap_Keluarga.csv`, ⚠️ belum comprehensive review)
-- **SIGA Pelayanan KB** (tracker #301) → [`output/siga-pelayanan-kb.md`](output/siga-pelayanan-kb.md) (sumber: [`mapping/phdt-data-dictionary-siga-pelayanan-kb.csv`](mapping/phdt-data-dictionary-siga-pelayanan-kb.csv), file `PHDT_Data_Dictionary_-_SIGA_-_Pelayanan_KB.csv`, ⚠️ belum comprehensive review)
+- **SIGA Rekap Keluarga** (tracker #300) → [`output/siga-rekap-keluarga.md`](output/siga-rekap-keluarga.md) (sumber: [`mapping/phdt-data-dictionary-siga-rekap-keluarga.csv`](mapping/phdt-data-dictionary-siga-rekap-keluarga.csv), file `PHDT_Data_Dictionary_-_SIGA_-_Rekap_Keluarga_2.csv`, ⚠️ belum comprehensive review)
+- **SIGA Pelayanan KB** (tracker #301) → [`output/siga-pelayanan-kb.md`](output/siga-pelayanan-kb.md) (sumber: [`mapping/phdt-data-dictionary-siga-pelayanan-kb.csv`](mapping/phdt-data-dictionary-siga-pelayanan-kb.csv), file `PHDT_Data_Dictionary_-_SIGA_-_Pelayanan_KB_2.csv`, ⚠️ belum comprehensive review)
 - **SIM RS - Tripat ANC** (tracker #228) → [`output/rs-tripat-anc.md`](output/rs-tripat-anc.md) (sumber: [`mapping/phdt-data-dictionary-rs-tripat-anc.csv`](mapping/phdt-data-dictionary-rs-tripat-anc.csv), sheet `Mapping ANC Tripat` di `PHDT_Data_Rumah_Sakit.xlsx`, ⚠️ belum comprehensive review)
 - **SIM RS - Tripat BBL (sheet 'INC BBL')** (tracker #231) → [`output/rs-tripat-bbl.md`](output/rs-tripat-bbl.md) (sumber: [`mapping/phdt-data-dictionary-rs-tripat-bbl.csv`](mapping/phdt-data-dictionary-rs-tripat-bbl.csv), sheet `Mapping INC BBL Tripat` di `PHDT_Data_Rumah_Sakit.xlsx`, ⚠️ belum comprehensive review)
 - **SIM RS - Tripat PNC** (tracker #230) → [`output/rs-tripat-pnc.md`](output/rs-tripat-pnc.md) (sumber: [`mapping/phdt-data-dictionary-rs-tripat-pnc.csv`](mapping/phdt-data-dictionary-rs-tripat-pnc.csv), sheet `Mapping PNC Tripat` di `PHDT_Data_Rumah_Sakit.xlsx`, ⚠️ belum comprehensive review)
@@ -287,7 +287,7 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | SKI - Individu Bagian B (Penyakit) | 55 | 12 | 62 | 31 |
 | SKI - Kesehatan Bayi Balita | 70 | 5 | 4 | 4 |
 | SIGA Rekap Keluarga | 34 | 16 | 44 | 11 |
-| SIGA Pelayanan KB | 24 | 16 | 30 | 12 |
+| SIGA Pelayanan KB | 25 | 16 | 30 | 12 |
 | SiGizi Balita BNBA | 33 | 24 | 50 | 10 |
 | SiGizi Balita Vitamin A | 14 | 22 | 51 | 9 |
 | SiGizi Balita Mendapat PMT 2024 | 30 | 15 | 45 | 14 |
@@ -372,15 +372,15 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | Kobo Neonatus Outcome v2 | 208 | 89 | 276 | 52 |
 | Kobo DDTK | 20 | 11 | 10 | 0 |
 | Master Data (Prerequisite) | 84 | 0 | 84 | 84 |
-| **Total (non-unik)** | **11143** | **7376** | **19620** | **2931** |
-| **Total unik** | – | **1475** | **3998** | **1103** |
-| Selisih (dipakai ulang) | – | 5901 | 15622 | 1828 |
+| **Total (non-unik)** | **11144** | **7376** | **19620** | **2931** |
+| **Total unik** | – | **1475** | **3997** | **1103** |
+| Selisih (dipakai ulang) | – | 5901 | 15623 | 1828 |
 
 | CodeSystem | Jumlah |
 |---|---|
 | http://snomed.info/sct | 1443 |
 | http://terminology.kemkes.go.id/sp | 1094 |
-| http://loinc.org | 508 |
+| http://loinc.org | 510 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term | 337 |
 | http://hl7.org/fhir/sid/icd-10 | 121 |
 |  | 83 |
@@ -405,7 +405,6 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | http://terminology.hl7.org/CodeSystem/admit-source | 6 |
 | http://terminology.kemkes.go.id/CodeSystem/organization-type/sp | 6 |
 | http://terminology.kemkes.go.id/CodeSystem/episodeofcare-type | 5 |
-| https://fhir.kemkes.go.id/id/siga | 4 |
 | http://terminology.kemkes.go.id/CodeSystem/organization-ownership | 3 |
 | http://terminology.kemkes.go.id/CodeSystem/composition-type | 3 |
 | hhttp://terminology.kemkes.go.id/CodeSystem/organization-type | 3 |
@@ -428,8 +427,9 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | OV000394 | 1 |
 | https://www.ncbi.nlm.nih.gov/gene | 1 |
 | Viral Consensus Genome Sequence | 1 |
+| https://fhir.kemkes.go.id/id/siga | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term" | 1 |
-| **Total** | **3998** |
+| **Total** | **3997** |
 
 ---
 
@@ -441,7 +441,7 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 |---|---|
 | http://snomed.info/sct | 1443 |
 | http://terminology.kemkes.go.id/sp | 1094 |
-| http://loinc.org | 508 |
+| http://loinc.org | 510 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term | 337 |
 | http://hl7.org/fhir/sid/icd-10 | 121 |
 |  | 83 |
@@ -466,7 +466,6 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 | http://terminology.hl7.org/CodeSystem/admit-source | 6 |
 | http://terminology.kemkes.go.id/CodeSystem/organization-type/sp | 6 |
 | http://terminology.kemkes.go.id/CodeSystem/episodeofcare-type | 5 |
-| https://fhir.kemkes.go.id/id/siga | 4 |
 | http://terminology.kemkes.go.id/CodeSystem/organization-ownership | 3 |
 | http://terminology.kemkes.go.id/CodeSystem/composition-type | 3 |
 | hhttp://terminology.kemkes.go.id/CodeSystem/organization-type | 3 |
@@ -489,8 +488,9 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 | OV000394 | 1 |
 | https://www.ncbi.nlm.nih.gov/gene | 1 |
 | Viral Consensus Genome Sequence | 1 |
+| https://fhir.kemkes.go.id/id/siga | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term" | 1 |
-| **Total** | **3998** |
+| **Total** | **3997** |
 
 ---
 
@@ -680,7 +680,7 @@ Unique payload = resource + code pembeda. Pembeda: `QuestionnaireResponse.questi
 
 | Resource | Unique payload | Unique code |
 |---|---|---|
-| Observation | 852 | 2720 |
+| Observation | 852 | 2719 |
 | Procedure | 184 | 227 |
 | QuestionnaireResponse | 122 | 476 |
 | DiagnosticReport | 109 | 135 |
@@ -713,8 +713,8 @@ Unique payload = resource + code pembeda. Pembeda: `QuestionnaireResponse.questi
 | Media | 1 | 0 |
 | Practitioner | 1 | 0 |
 | RelatedPerson | 1 | 0 |
-| **Total unik global** | **1475** | **3998** |
-| Jumlah kolom code per resource (ada code dipakai >1 resource) | – | 4465 |
+| **Total unik global** | **1475** | **3997** |
+| Jumlah kolom code per resource (ada code dipakai >1 resource) | – | 4464 |
 
 ---
 
@@ -789,6 +789,7 @@ Perbedaan antar versi:
 
 ## Log perubahan output
 
+- 2026-12-28 (2): SIGA diganti dengan CSV versi `_2`. Payload/code per form tetap (16/44 dan 16/30); variabel Pelayanan KB 24 → 25; code unik 3998 → **3997** (3 code lokal metode KB diganti code LOINC / HL7).
 - 2026-12-28: Tambah 2 form SIGA: Rekap Keluarga (#300) 16 payload / 44 code dan Pelayanan KB (#301) 16 / 30. Total non-unik 7344 / 19546 → **7376 / 19620**; unik 1458 / 3952 → **1475 / 3998**; Code SP unik 1082 → 1103. ⚠️ belum comprehensive review.
 - 2026-11-26: Pembeda payload diperluas: QuestionnaireResponse dibedakan per URL kuesioner (tanpa URL: per isi pertanyaan), CarePlan per `CarePlan.title`, dan Medication, MedicationStatement, Composition, Consent, DocumentReference per code-nya (PractitionerRole tetap 1). Akhiran ".0" dihapus dari kolom Code (7136 sel di 95 dictionary; mis. 312851005.0 → 312851005). Total unik: payload 1430 → 1458, code 4402 → 3952; non-unik tidak berubah. Ditambah bagian "Unique payload dan unique code per resource". ⚠️ belum comprehensive review.
 - 2026-11-25 (7): Code SP sekarang juga menghitung CodeSystem `organization-type/sp` (6 kode master PAUD: SP000385–388, SP000457, SP000458). `special-needs` (Dapodik PAUD) tetap kode bernama, dihitung sebagai Code SP. Code SP unik 1004 → 1010.

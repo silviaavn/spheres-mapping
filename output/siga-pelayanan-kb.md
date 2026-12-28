@@ -14,8 +14,8 @@ File terkait: [`output.md`](../output.md) (konsolidasi semua form) · [`frekuens
 | Code (`jumlah code` = 1) | 30 |
 | Code unik (code + CodeSystem) | 30 |
 | Code SP (`http://terminology.kemkes.go.id/sp`) | 12 |
-| Variabel BQ (unik) | 24 |
-| Variabel raw (variabel dictionary; belum ada file mentah) | 24 |
+| Variabel BQ (unik) | 25 |
+| Variabel raw (variabel dictionary; belum ada file mentah) | 25 |
 
 ## Payload
 
@@ -25,12 +25,12 @@ File terkait: [`output.md`](../output.md) (konsolidasi semua form) · [`frekuens
 | 2 | 18–40 | Encounter | – | – | `tanggal_pelayanan` → `Encounter.period.start` (19)<br>`tanggal_pelayanan` → `Encounter.period.end` (20)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.start` (22)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.end` (23)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.start` (25)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.end` (26)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.start` (28)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.end` (29)<br>`pelayanan_bergerak` → `Encounter.class` (30)<br>`pelayanan_bergerak` → `Encounter.class` (31)<br>`nama_istri` → `Encounter.subject.display` (33)<br>`nama_fasyankes_jejaring` → `Encounter.serviceProvider.reference` (37) |
 | 3 | 41–47 | Condition | Z30.9 | Contraceptive management, unspecified | `tanggal_pelayanan` → `Condition.recordedDate` (46)<br>`tanggal_pelayanan` → `Condition.onsetDateTime` (47) |
 | 4 | 48–60 | Observation | status-peserta-kb | Status peserta KB | `status_peserta_kb` → `Observation.status` (48)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (51)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (52)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (53)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (54)<br>`nama_istri` → `Observation.subject.display` (56)<br>`tanggal_pelayanan` → `Observation.effectiveDateTime` (58)<br>`ingestion_timestamp` → `Observation.issued` (59) |
-| 5 | 61–69 | Consent | – | – | `informed_choice_consent` → `Consent.category.coding` (61)<br>`informed_choice_consent` → `Consent.status` (62)<br>`informed_choice_consent` → `Consent.status` (63)<br>`nama_istri` → `Consent.patient.reference` (65)<br>`tanggal_pelayanan` → `Consent.dateTime` (66) |
+| 5 | 61–69 | Consent | – | – | `informed_choice_consent` → `Consent.category.coding` (61)<br>`informed_choice_consent` → `Consent.status` (62)<br>`nama_istri` → `Consent.patient.reference` (64)<br>`tanggal_pelayanan` → `Consent.dateTime` (65) |
 | 6 | 70–76 | Condition | 255410009 | Maternal postpartum | `pasca_persalinan` → `Condition.clinicalStatus.coding` (70)<br>`nama_istri` → `Condition.subject.reference` (73)<br>`tanggal_pelayanan` → `Condition.onsetDateTime` (75)<br>`ingestion_timestamp` → `Condition.recordedDate` (76) |
 | 7 | 77–83 | Condition | 17369002 | Miscarriage | `pasca_keguguran` → `Condition.clinicalStatus.coding` (77)<br>`nama_istri` → `Condition.subject.reference` (80)<br>`tanggal_pelayanan` → `Condition.onsetDateTime` (82)<br>`ingestion_timestamp` → `Condition.recordedDate` (83) |
 | 8 | 84–86 | Observation | 8659-5 | Birth control method - Reported | `tindakan_operatif_pemberian_pemasangan` → `Observation.code.coding` (86) |
 | 9 | 87–87 | Observation | 86651-7 | Birth control method at exit Reported --at exit | `tindakan_pencabutan_pemasangan` → `Observation.code.coding` (87) |
-| 10 | 88–106 | Observation | 128538000 | Removal of device | `nama_istri` → `Observation.subject.display` (102)<br>`tanggal_pelayanan` → `Observation.effectiveDateTime` (104)<br>`ingestion_timestamp` → `Observation.issued` (105) |
+| 10 | 88–106 | Observation | 128538000 | Removal of device | `tindakan_pencabutan` → `Observation.valueCodeableConcept.coding` (89)<br>`nama_istri` → `Observation.subject.display` (102)<br>`tanggal_pelayanan` → `Observation.effectiveDateTime` (104)<br>`ingestion_timestamp` → `Observation.issued` (105) |
 | 11 | 107–113 | Condition | 1279829008 | Disorder due to contraceptive use | `kasus_komplikasi_berat` → `Condition.clinicalStatus.coding` (107)<br>`nama_istri` → `Condition.subject.reference` (110)<br>`tanggal_pelayanan` → `Condition.onsetDateTime` (112)<br>`ingestion_timestamp` → `Condition.recordedDate` (113) |
 | 12 | 114–120 | Condition | 102955006 | Contraception failure | `kasus_kegagalan` → `Condition.clinicalStatus.coding` (114)<br>`nama_istri` → `Condition.subject.reference` (117)<br>`tanggal_pelayanan` → `Condition.onsetDateTime` (119)<br>`ingestion_timestamp` → `Condition.recordedDate` (120) |
 | 13 | 121–124 | Coverage | – | – | `asuransi_bpjs` → `Coverage.beneficiary.reference` (121)<br>`asuransi_bpjs` → `Coverage.type.coding` (124) |

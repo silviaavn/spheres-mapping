@@ -2,22 +2,22 @@
 Pemakaian: python3 -I scripts/siga_prepare.py <rekap_keluarga.csv> <pelayanan_kb.csv> <repo_dir>
 - `Nama Column BQ` diisi dari `Nama Column Raw` (nama di sumber sudah berformat kolom BQ; belum dicocokkan ke schema BQ).
 - Kolom `Logic` dipindah ke `Keterangan` (awalan "Logic: ") supaya tidak hilang.
-- Perbaikan sel (FIX) memeriksa nilai lama dulu; gagal kalau sumbernya sudah berubah."""
+- Sumber terakhir: CSV versi `_2` (2026-12-28).
+- Perbaikan sel (fixes) memeriksa nilai lama dulu; gagal kalau sumbernya sudah berubah."""
 import csv, importlib.util, os, re, sys
 from collections import Counter
 import openpyxl
 here = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("ep", os.path.join(here, "epus_prepare.py"))
 ep = importlib.util.module_from_spec(spec); spec.loader.exec_module(ep)
-LOINC = "http://loinc.org"
 # slug: (nama, {baris CSV asal: (kolom, nilai lama, nilai baru)}, baris CSV asal yang memulai payload tambahan)
 FORMS = {
  "siga-rekap-keluarga": ("SIGA Rekap Keluarga",
-    [(43, "Variables", "Mutasl", "Mutasi"), (154, "Code", "8659-8", "8659-5")]
+    [(43, "Variables", "Mutasl", "Mutasi"), (164, "Definisi Operasional", "[CUSTOM CODE]", ""),
+     (165, "Definisi Operasional", "[CUSTOM CODE]", "")]
     + [(n, "Resource", "", "Encounter") for n in range(43, 49)], []),
  # 93, 94: Observation tindakan (Pemasangan, Pencabutan) punya Observation.code sendiri; 135, 140: Coverage per jenis penjamin
- "siga-pelayanan-kb": ("SIGA Pelayanan KB", [(150, "CodeSystem", "https://fhir.kemkes.go.id/id/siga", LOINC),
-    (93, "Nama Column Raw", "", "tindakan_pencabutan_pemasangan")], [93, 94, 135, 140]),
+ "siga-pelayanan-kb": ("SIGA Pelayanan KB", [], [93, 94, 135, 140]),
 }
 repo = sys.argv[3]
 for (slug, (nama, fixes, splits)), src in zip(FORMS.items(), sys.argv[1:3]):
