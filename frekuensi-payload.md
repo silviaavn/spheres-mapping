@@ -8,8 +8,8 @@ Frekuensi = di berapa form dipakai. Angka (Nx) = muncul N kali di form itu.
 |---|---|---|---|---|---|
 | 1 | PractitionerRole | – | – | Maternal Outcome, SiGizi ANC, SITB TB 16K, ePus Laboratorium (2x), ePus ANC (14x), ePus INC, ePus PNC (2x), ASIK Skrining PTM (6x), ASIK CKG Balita (v2) (2x), ASIK CKG Dewasa Laki-laki, ASIK CKG Dewasa Perempuan, Genomics TB, Genomics Klebsiella, Genomics Dengue, MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SiGizi Kohort Ibu, SIM RS Tripat ANC (2x), SIM RS Tripat BBL (sheet 'INC BBL') (2x), SIM RS Tripat PNC (2x), SIM RS Panti Nugroho ANC, SIM RS Panti Nugroho INC, SIM RS Panti Nugroho PNC, SIM RS Panti Nugroho BBL, SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS Ummu Hani ANC (2x), SIM RS Ummu Hani INC (3x), SIM RS Ummu Hani PNC (2x), SIM RS Ummu Hani BBL, SIM RS MPH ANC (2x), SIM RS MPH INC (2x), SIM RS MPH PNC (2x), SIM RS MPH BBL, SIM RS MPH Diabetes Melitus (2x), SIM RS MPH Hipertensi, SIM RS Siaga Medika ANC (16x), SIM RS Siaga Medika PNC, SIM RS PKU INC, SIM RS PKU PNC, SISMAL Regmal 1, SIM RS Harapan Ibu ANC (7x), SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS Harapan Ibu BBL, SIM RS At tin ANC (7x), SIM RS At tin INC, SIM RS At tin PNC, SIM RS At tin BBL, SIM RS Nirmala ANC (7x), SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS Nirmala BBL, SIM RS PKU ANC (7x), SIM RS PKU BBL, SIM RS MPH Hepatitis (2x), SIM RS Ummu Hani Hepatitis (2x), SIM RS PKU Hepatitis (2x), SIM RS Siaga Medika Hepatitis (2x), Kobo Modul ANC (7x), Kobo Modul INC (2x), Kobo Modul Neonatus, Kobo Modul PNC (4x), Kobo Buku KIA 1 - ANC (2x), Kobo Buku KIA 2 - Luaran Kehamilan (2x), Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre (2x), Kobo Buku KIA 5 - Vaksinatorku, Kobo Neonatus Outcome, Kobo Neonatus Outcome v2 (4x), Kobo DDTK | 73 |
 | 2 | Practitioner | – | – | Maternal Outcome, Raffle (2x), SITB TB 16K, ePus Pelayanan Pasien, ePus ANC, ePus INC, ePus PNC, ePus MTBS, ePus MTBM, ePus Tumbang DDTK, SIHEPI Rekap 3e, eKohort ANC, eKohort INC (3x), Buku KIA Identitas dan ANC (2x), Buku KIA INC, Kobo SDIDTK, MMS - Pemantauan Distribusi dan Konsumsi, MMS - Informed Consent, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita, SIM RS Tripat ANC (2x), SIM RS Tripat BBL (sheet 'INC BBL') (2x), SIM RS Tripat PNC (2x), SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Panti Nugroho ANC, SIM RS Panti Nugroho INC (2x), SIM RS Panti Nugroho PNC, SIM RS Panti Nugroho BBL, SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS Ummu Hani ANC (2x), SIM RS Ummu Hani INC (3x), SIM RS Ummu Hani PNC (2x), SIM RS Ummu Hani BBL, SIM RS MPH ANC (2x), SIM RS MPH INC (2x), SIM RS MPH PNC (2x), SIM RS MPH BBL, SIM RS MPH Diabetes Melitus (2x), SIM RS MPH Hipertensi, SIM RS Siaga Medika ANC, SIM RS Siaga Medika INC, SIM RS Siaga Medika PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Goetoeng PNC, SISMAL Regmal 1, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS Harapan Ibu BBL, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS At tin BBL, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS Nirmala BBL, SIM RS PKU ANC, SIM RS PKU BBL, SIM RS MPH Hepatitis (2x), SIM RS Ummu Hani Hepatitis (2x), SIM RS PKU Hepatitis (2x), SIM RS Siaga Medika Hepatitis (2x), Kobo Modul ANC, Kobo Modul INC (2x), Kobo Modul Neonatus, Kobo Modul PNC (2x), Kobo Buku KIA 1 - ANC, Kobo Buku KIA 2 - Luaran Kehamilan, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre (3x), Kobo Buku KIA 5 - Vaksinatorku, Kobo Neonatus Outcome, Kobo Neonatus Outcome v2 (4x), Kobo DDTK | 82 |
-| 3 | Patient | – | – | Maternal Outcome, Raffle, SiGizi ANC, SITB TB 06, SITB TB 03 SO, SITB TB 03 RO, SITB TB 04, SITB TB 16K, MPDN Kematian Bayi (2x), MPDN Kematian Ibu, ePus Pelayanan Pasien, ePus Kunjungan Ibu Hamil, ePus Laboratorium, ePus Rujukan Eksternal, ePus ANC, ePus INC, ePus PNC, ePus MTBS, ePus MTBM, ePus Tumbang DDTK, Dapodik PAUD, SITB TB 01, SITB TB 02, ELSMIL Ibu Hamil, ELSMIL Pasca Persalinan, ELSMIL Baduta, SIPTM, ASIK Skrining PTM, ASIK CKG Bayi Baru Lahir (v2), ASIK CKG Balita (v2), ASIK CKG Dewasa Laki-laki, ASIK CKG Dewasa Perempuan, ASIK CKG Lansia (27 Apr 2026), SIHEPI Rekap 3e, eKohort ANC, eKohort INC, Buku KIA Identitas dan ANC, Buku KIA INC, Buku KIA Anak, SITB TB 15, SITB TB 15P, ASIK Kohort Bayi, ASIK Kohort Baduta, ASIK Kohort WUS, Kuapps Spheres TB, Genomics TB, Genomics Klebsiella, Genomics Dengue, KuApps BidanKu Tambah Pasien, Kobo SDIDTK, MMS - Pemantauan Distribusi dan Konsumsi, MMS - Informed Consent, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita, SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita ASI Eksklusif, SiGizi Balita MPASI, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Survey, SiGizi Ibu Nifas, SiGizi Kohort Ibu, SIM RS Tripat ANC, SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Tripat PNC, SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Panti Nugroho ANC, SIM RS Panti Nugroho INC, SIM RS Panti Nugroho PNC, SIM RS Panti Nugroho BBL, SIM RS Panti Nugroho Diabetes Melitus, SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS Ummu Hani ANC, SIM RS Ummu Hani INC, SIM RS Ummu Hani PNC, SIM RS Ummu Hani BBL, SIM RS MPH ANC, SIM RS MPH INC, SIM RS MPH PNC, SIM RS MPH BBL, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS Siaga Medika ANC, SIM RS Siaga Medika INC, SIM RS Siaga Medika PNC, SIM RS Siaga Medika BBL, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL, SIM RS Goetoeng Diabetes Melitus, SIM RS Goetoeng Hipertensi, SISMAL Regmal 1, SISMAL Validasi Indigenous, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS Harapan Ibu BBL, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS At tin BBL, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS Nirmala BBL, SIM RS PKU ANC, SIM RS PKU BBL, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Modul ANC, Kobo Modul INC, Kobo Modul Neonatus, Kobo Modul PNC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 2 - Luaran Kehamilan, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku, Kobo Neonatus Outcome, Kobo Neonatus Outcome v2, Kobo DDTK | 142 |
-| 4 | Encounter | – | – | Maternal Outcome, Raffle, SiGizi ANC, SITB TB 06, SITB TB 03 SO, SITB TB 03 RO, SITB TB 04, SITB TB 16K, ePus Pelayanan Pasien, ePus Kunjungan Ibu Hamil, ePus Laboratorium, ePus Rujukan Eksternal, ePus ANC, ePus INC, ePus PNC, ePus MTBS, ePus MTBM, ePus Tumbang DDTK, Dapodik PAUD, SITB TB 01, SITB TB 02, ELSMIL Ibu Hamil, SIPTM, ASIK Skrining PTM, ASIK CKG Bayi Baru Lahir (v2), ASIK CKG Balita (v2), ASIK CKG Dewasa Laki-laki, ASIK CKG Dewasa Perempuan, ASIK CKG Lansia (27 Apr 2026), SIHEPI Rekap 3e, eKohort ANC, eKohort INC, Buku KIA Identitas dan ANC, Buku KIA INC, Buku KIA PNC, Buku KIA Anak, SITB TB 15, SITB TB 15P, KuApps BidanKu ANC, KuApps BidanKu PNC, KuApps BidanKu BBL, KuApps BidanKu Bayi, KuApps BidanKu Anak, Kuapps Spheres HT, Kuapps Spheres DM, Kuapps Spheres TB, Genomics TB, Genomics Klebsiella, Genomics Dengue, KuApps BidanKu Luaran Kehamilan, Kobo SDIDTK, MMS - Survei Demografi (Listing Responden), SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita, SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita ASI Eksklusif, SiGizi Balita MPASI, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Survey, SiGizi Ibu Nifas, SiGizi Kohort Ibu (14x), SIM RS Tripat ANC, SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Tripat PNC, SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Panti Nugroho ANC, SIM RS Panti Nugroho INC, SIM RS Panti Nugroho PNC, SIM RS Panti Nugroho BBL, SIM RS Panti Nugroho Diabetes Melitus, SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS Ummu Hani ANC, SIM RS Ummu Hani INC, SIM RS Ummu Hani PNC, SIM RS Ummu Hani BBL, SIM RS MPH ANC, SIM RS MPH INC, SIM RS MPH PNC, SIM RS MPH BBL, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS Siaga Medika ANC, SIM RS Siaga Medika INC, SIM RS Siaga Medika PNC, SIM RS Siaga Medika BBL, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL, SIM RS Goetoeng Diabetes Melitus, SIM RS Goetoeng Hipertensi, SISMAL Regmal 1, SISMAL Validasi Indigenous, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS Harapan Ibu BBL, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS At tin BBL, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS Nirmala BBL, SIM RS PKU ANC, SIM RS PKU BBL, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Modul ANC, Kobo Modul INC, Kobo Modul Neonatus, Kobo Modul PNC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 2 - Luaran Kehamilan, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku, Kobo Neonatus Outcome v2, Kobo DDTK | 137 |
+| 3 | Patient | – | – | Maternal Outcome, Raffle, SiGizi ANC, SITB TB 06, SITB TB 03 SO, SITB TB 03 RO, SITB TB 04, SITB TB 16K, MPDN Kematian Bayi (2x), MPDN Kematian Ibu, ePus Pelayanan Pasien, ePus Kunjungan Ibu Hamil, ePus Laboratorium, ePus Rujukan Eksternal, ePus ANC, ePus INC, ePus PNC, ePus MTBS, ePus MTBM, ePus Tumbang DDTK, Dapodik PAUD, SITB TB 01, SITB TB 02, ELSMIL Ibu Hamil, ELSMIL Pasca Persalinan, ELSMIL Baduta, SIPTM, ASIK Skrining PTM, ASIK CKG Bayi Baru Lahir (v2), ASIK CKG Balita (v2), ASIK CKG Dewasa Laki-laki, ASIK CKG Dewasa Perempuan, ASIK CKG Lansia (27 Apr 2026), SIHEPI Rekap 3e, eKohort ANC, eKohort INC, Buku KIA Identitas dan ANC, Buku KIA INC, Buku KIA Anak, SITB TB 15, SITB TB 15P, ASIK Kohort Bayi, ASIK Kohort Baduta, ASIK Kohort WUS, Kuapps Spheres TB, Genomics TB, Genomics Klebsiella, Genomics Dengue, KuApps BidanKu Tambah Pasien, Kobo SDIDTK, MMS - Pemantauan Distribusi dan Konsumsi, MMS - Informed Consent, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita, SIGA Rekap Keluarga, SIGA Pelayanan KB, SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita ASI Eksklusif, SiGizi Balita MPASI, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Survey, SiGizi Ibu Nifas, SiGizi Kohort Ibu, SIM RS Tripat ANC, SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Tripat PNC, SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Panti Nugroho ANC, SIM RS Panti Nugroho INC, SIM RS Panti Nugroho PNC, SIM RS Panti Nugroho BBL, SIM RS Panti Nugroho Diabetes Melitus, SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS Ummu Hani ANC, SIM RS Ummu Hani INC, SIM RS Ummu Hani PNC, SIM RS Ummu Hani BBL, SIM RS MPH ANC, SIM RS MPH INC, SIM RS MPH PNC, SIM RS MPH BBL, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS Siaga Medika ANC, SIM RS Siaga Medika INC, SIM RS Siaga Medika PNC, SIM RS Siaga Medika BBL, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL, SIM RS Goetoeng Diabetes Melitus, SIM RS Goetoeng Hipertensi, SISMAL Regmal 1, SISMAL Validasi Indigenous, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS Harapan Ibu BBL, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS At tin BBL, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS Nirmala BBL, SIM RS PKU ANC, SIM RS PKU BBL, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Modul ANC, Kobo Modul INC, Kobo Modul Neonatus, Kobo Modul PNC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 2 - Luaran Kehamilan, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku, Kobo Neonatus Outcome, Kobo Neonatus Outcome v2, Kobo DDTK | 144 |
+| 4 | Encounter | – | – | Maternal Outcome, Raffle, SiGizi ANC, SITB TB 06, SITB TB 03 SO, SITB TB 03 RO, SITB TB 04, SITB TB 16K, ePus Pelayanan Pasien, ePus Kunjungan Ibu Hamil, ePus Laboratorium, ePus Rujukan Eksternal, ePus ANC, ePus INC, ePus PNC, ePus MTBS, ePus MTBM, ePus Tumbang DDTK, Dapodik PAUD, SITB TB 01, SITB TB 02, ELSMIL Ibu Hamil, SIPTM, ASIK Skrining PTM, ASIK CKG Bayi Baru Lahir (v2), ASIK CKG Balita (v2), ASIK CKG Dewasa Laki-laki, ASIK CKG Dewasa Perempuan, ASIK CKG Lansia (27 Apr 2026), SIHEPI Rekap 3e, eKohort ANC, eKohort INC, Buku KIA Identitas dan ANC, Buku KIA INC, Buku KIA PNC, Buku KIA Anak, SITB TB 15, SITB TB 15P, KuApps BidanKu ANC, KuApps BidanKu PNC, KuApps BidanKu BBL, KuApps BidanKu Bayi, KuApps BidanKu Anak, Kuapps Spheres HT, Kuapps Spheres DM, Kuapps Spheres TB, Genomics TB, Genomics Klebsiella, Genomics Dengue, KuApps BidanKu Luaran Kehamilan, Kobo SDIDTK, MMS - Survei Demografi (Listing Responden), SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita, SIGA Rekap Keluarga, SIGA Pelayanan KB, SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita ASI Eksklusif, SiGizi Balita MPASI, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Survey, SiGizi Ibu Nifas, SiGizi Kohort Ibu (14x), SIM RS Tripat ANC, SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Tripat PNC, SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Panti Nugroho ANC, SIM RS Panti Nugroho INC, SIM RS Panti Nugroho PNC, SIM RS Panti Nugroho BBL, SIM RS Panti Nugroho Diabetes Melitus, SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS Ummu Hani ANC, SIM RS Ummu Hani INC, SIM RS Ummu Hani PNC, SIM RS Ummu Hani BBL, SIM RS MPH ANC, SIM RS MPH INC, SIM RS MPH PNC, SIM RS MPH BBL, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS Siaga Medika ANC, SIM RS Siaga Medika INC, SIM RS Siaga Medika PNC, SIM RS Siaga Medika BBL, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL, SIM RS Goetoeng Diabetes Melitus, SIM RS Goetoeng Hipertensi, SISMAL Regmal 1, SISMAL Validasi Indigenous, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS Harapan Ibu BBL, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS At tin BBL, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS Nirmala BBL, SIM RS PKU ANC, SIM RS PKU BBL, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Modul ANC, Kobo Modul INC, Kobo Modul Neonatus, Kobo Modul PNC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 2 - Luaran Kehamilan, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku, Kobo Neonatus Outcome v2, Kobo DDTK | 139 |
 | 5 | Condition | SP000738 | Kunjungan pemantauan luaran maternal | Maternal Outcome | 1 |
 | 6 | EpisodeOfCare | ANC | Antenatal Care | Maternal Outcome, Raffle, SiGizi ANC, ePus Kunjungan Ibu Hamil, ePus INC, SIHEPI Rekap 3e, eKohort ANC, Buku KIA INC, KuApps BidanKu Luaran Kehamilan, SiGizi Ibu Nifas, SiGizi Kohort Ibu (2x), SIM RS Tripat ANC, SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Panti Nugroho ANC, SIM RS Panti Nugroho INC, SIM RS Ummu Hani ANC, SIM RS Ummu Hani INC, SIM RS MPH ANC, SIM RS MPH INC, SIM RS Siaga Medika ANC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS At tin ANC, SIM RS At tin INC, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS PKU ANC, Kobo Modul ANC, Kobo Modul INC, Kobo Buku KIA 2 - Luaran Kehamilan | 33 |
 | 7 | EpisodeOfCare | PNC | Postnatal Care | Maternal Outcome, ePus PNC, Buku KIA INC, Buku KIA PNC, KuApps BidanKu PNC, SiGizi Ibu Nifas, SIM RS Tripat PNC, SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Panti Nugroho INC, SIM RS Panti Nugroho PNC, SIM RS Ummu Hani INC, SIM RS Ummu Hani PNC, SIM RS MPH INC, SIM RS MPH PNC, SIM RS Siaga Medika INC, SIM RS Siaga Medika PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala INC, SIM RS Nirmala PNC, Kobo Modul INC, Kobo Modul PNC, Kobo Buku KIA 3 - PNC | 28 |
@@ -22,7 +22,7 @@ Frekuensi = di berapa form dipakai. Angka (Nx) = muncul N kali di form itu.
 | 14 | Condition | SP001135 | Presensi Posyandu | Raffle | 1 |
 | 15 | Observation | 385438008 | Source of information | Raffle, SISMAL Regmal 1, Kobo Modul INC | 3 |
 | 16 | Condition | 134435003 | Routine antenatal care | SiGizi ANC, ePus Kunjungan Ibu Hamil (2x), ePus ANC, ELSMIL Ibu Hamil, SIHEPI Rekap 3e, eKohort ANC, Buku KIA Identitas dan ANC (2x), SiGizi Kohort Ibu (13x), SIM RS Tripat ANC, SIM RS Ummu Hani ANC, SIM RS MPH ANC, SIM RS Goetoeng ANC, SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC, Kobo Modul ANC, Kobo Buku KIA 1 - ANC | 18 |
-| 17 | Observation | 424144002 | Current chronological age | SiGizi ANC, SITB TB 06, SITB TB 03 SO, SITB TB 03 RO, SITB TB 04, SITB TB 16K (2x), ePus Kunjungan Ibu Hamil, ePus MTBS, ePus MTBM, ePus Tumbang DDTK, SITB TB 01 (2x), SITB TB 02, ASIK Skrining PTM, ASIK CKG Bayi Baru Lahir (v2), ASIK CKG Balita (v2), ASIK CKG Dewasa Laki-laki, ASIK CKG Dewasa Perempuan, ASIK CKG Lansia (27 Apr 2026), SIHEPI Rekap 3e, Buku KIA Identitas dan ANC, Buku KIA Anak, SITB TB 15, SITB TB 15P, KuApps BidanKu Tambah Pasien, Kobo SDIDTK, MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Kohort Ibu, SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL, SISMAL Regmal 1 (2x), SIM RS Harapan Ibu BBL (2x), SIM RS At tin BBL (2x), SIM RS Nirmala BBL (2x), SIM RS PKU BBL (2x), SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Modul ANC, Kobo Modul PNC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku, Kobo Neonatus Outcome, Kobo Neonatus Outcome v2 (3x) | 58 |
+| 17 | Observation | 424144002 | Current chronological age | SiGizi ANC, SITB TB 06, SITB TB 03 SO, SITB TB 03 RO, SITB TB 04, SITB TB 16K (2x), ePus Kunjungan Ibu Hamil, ePus MTBS, ePus MTBM, ePus Tumbang DDTK, SITB TB 01 (2x), SITB TB 02, ASIK Skrining PTM, ASIK CKG Bayi Baru Lahir (v2), ASIK CKG Balita (v2), ASIK CKG Dewasa Laki-laki, ASIK CKG Dewasa Perempuan, ASIK CKG Lansia (27 Apr 2026), SIHEPI Rekap 3e, Buku KIA Identitas dan ANC, Buku KIA Anak, SITB TB 15, SITB TB 15P, KuApps BidanKu Tambah Pasien, Kobo SDIDTK, MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SIGA Rekap Keluarga, SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Kohort Ibu, SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL, SISMAL Regmal 1 (2x), SIM RS Harapan Ibu BBL (2x), SIM RS At tin BBL (2x), SIM RS Nirmala BBL (2x), SIM RS PKU BBL (2x), SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Modul ANC, Kobo Modul PNC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku, Kobo Neonatus Outcome, Kobo Neonatus Outcome v2 (3x) | 59 |
 | 18 | Observation | 8665-2 | Last menstrual period start date | SiGizi ANC, ePus Kunjungan Ibu Hamil, ePus ANC, ePus PNC, eKohort ANC, Buku KIA Identitas dan ANC (2x), KuApps BidanKu Daftar Kehamilan, MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SiGizi Ibu Nifas, SiGizi Kohort Ibu, SIM RS Tripat ANC, SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Panti Nugroho ANC, SIM RS Ummu Hani ANC, SIM RS MPH ANC, SIM RS Siaga Medika ANC, SIM RS Siaga Medika INC, SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC, Kobo Modul ANC, Kobo Buku KIA 1 - ANC | 25 |
 | 19 | Observation | 18185-9 | Gestational age | SiGizi ANC, MPDN Kematian Bayi, ePus Kunjungan Ibu Hamil, ePus ANC, ePus INC, ELSMIL Ibu Hamil, SIHEPI Rekap 3e, eKohort ANC, Buku KIA Identitas dan ANC (2x), KuApps BidanKu Daftar Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SIM RS Tripat ANC, SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Ummu Hani ANC, SIM RS MPH ANC, SIM RS Siaga Medika INC, SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC, Kobo Modul ANC, Kobo Buku KIA 1 - ANC | 23 |
 | 20 | Observation | 11778-8 | Delivery date Estimated | SiGizi ANC, ePus Kunjungan Ibu Hamil, ePus ANC, ePus PNC, SIHEPI Rekap 3e, eKohort ANC, Buku KIA Identitas dan ANC (2x), Buku KIA INC (2x), KuApps BidanKu Daftar Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SIM RS Tripat ANC, SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Siaga Medika INC, SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC, Kobo Modul ANC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 2 - Luaran Kehamilan | 21 |
@@ -111,9 +111,9 @@ Frekuensi = di berapa form dipakai. Angka (Nx) = muncul N kali di form itu.
 | 103 | Observation | 365866002 | Finding of human immunodeficiency virus status | SITB TB 06, SITB TB 03 SO, SITB TB 03 RO, SITB TB 01 | 4 |
 | 104 | Procedure | SP000046 | Terapi Antiretroviral (ART) | SITB TB 06, SITB TB 03 SO, SITB TB 03 RO, ePus Kunjungan Ibu Hamil | 4 |
 | 105 | Observation | SP000047 | Hasil Tes Diabetes Melitus | SITB TB 06, SITB TB 03 SO, SITB TB 03 RO, SITB TB 01 | 4 |
-| 106 | Coverage | – | – | SITB TB 03 SO, SITB TB 03 RO, ePus Pelayanan Pasien, ePus Kunjungan Ibu Hamil, ePus Laboratorium, ePus Rujukan Eksternal, Buku KIA Identitas dan ANC (5x), Buku KIA INC, KuApps BidanKu Tambah Pasien, MMS - Master Database Responden, SIM RS Panti Nugroho Diabetes Melitus, SIM RS Panti Nugroho Hipertensi, SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL, Kobo Buku KIA 1 - ANC (2x), Kobo Buku KIA 3 - PNC | 18 |
+| 106 | Coverage | – | – | SITB TB 03 SO, SITB TB 03 RO, ePus Pelayanan Pasien, ePus Kunjungan Ibu Hamil, ePus Laboratorium, ePus Rujukan Eksternal, Buku KIA Identitas dan ANC (5x), Buku KIA INC, KuApps BidanKu Tambah Pasien, MMS - Master Database Responden, SIGA Rekap Keluarga, SIGA Pelayanan KB (3x), SIM RS Panti Nugroho Diabetes Melitus, SIM RS Panti Nugroho Hipertensi, SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL, Kobo Buku KIA 1 - ANC (2x), Kobo Buku KIA 3 - PNC | 20 |
 | 107 | Observation | 85658-3 | Occupation [Type] | SITB TB 03 SO, SITB TB 03 RO, ePus Pelayanan Pasien, SIPTM, SIHEPI Rekap 3e, Buku KIA Identitas dan ANC (2x), MMS - Master Database Responden, MMS - Survei Sosio Ekonomi (2x), SISMAL Regmal 1, Kobo Buku KIA 1 - ANC | 10 |
-| 108 | Observation | 82810-3 | Pregnancy status | SITB TB 03 SO, SITB TB 03 RO, SITB TB 01, ASIK Kohort WUS (5x), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SISMAL Regmal 1, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Buku KIA 2 - Luaran Kehamilan | 14 |
+| 108 | Observation | 82810-3 | Pregnancy status | SITB TB 03 SO, SITB TB 03 RO, SITB TB 01, ASIK Kohort WUS (5x), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SIGA Rekap Keluarga, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SISMAL Regmal 1, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Buku KIA 2 - Luaran Kehamilan | 15 |
 | 109 | Observation | 225368008 | Contact tracing | SITB TB 03 SO, SITB TB 03 RO, SITB TB 16K | 3 |
 | 110 | Procedure | TK000016 | Edukasi Tes HIV | SITB TB 03 SO, ePus Kunjungan Ibu Hamil, SITB TB 01 | 3 |
 | 111 | Procedure | SP000371 | Cotrimoxazole | SITB TB 03 SO, SITB TB 03 RO | 2 |
@@ -140,7 +140,7 @@ Frekuensi = di berapa form dipakai. Angka (Nx) = muncul N kali di form itu.
 | 132 | ServiceRequest | X099389 | Hasil Pemeriksaan Biakan TB (Metode: LJ) | SITB TB 04 | 1 |
 | 133 | Observation | X099389 | Hasil Pemeriksaan Biakan TB (Metode: LJ) | SITB TB 04 | 1 |
 | 134 | DiagnosticReport | X099389 | Hasil Pemeriksaan Biakan TB (Metode: LJ) | SITB TB 04 | 1 |
-| 135 | Group | – | – | SITB TB 16K | 1 |
+| 135 | Group | – | – | SITB TB 16K, SIGA Rekap Keluarga | 2 |
 | 136 | Observation | SP000373 | Kader Kesehatan | SITB TB 16K | 1 |
 | 137 | RelatedPerson | – | – | SITB TB 16K, ePus INC, ePus MTBS, ePus MTBM, ePus Tumbang DDTK (2x), Dapodik PAUD (3x), SITB TB 01 (2x), Buku KIA Identitas dan ANC (9x), Buku KIA INC (3x), KuApps BidanKu Tambah Pasien, Kobo SDIDTK (2x), MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (2x), MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) (2x), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita ASI Eksklusif, SiGizi Kohort Ibu, SIM RS Tripat BBL (sheet 'INC BBL') (2x), SIM RS Narmada INC, SIM RS Panti Nugroho INC, SIM RS Panti Nugroho BBL (2x), SIM RS Ummu Hani INC, SIM RS Ummu Hani PNC, SIM RS Ummu Hani BBL (2x), SIM RS MPH INC, SIM RS MPH PNC, SIM RS MPH BBL (2x), SIM RS Siaga Medika INC, SIM RS Siaga Medika PNC, SIM RS Siaga Medika BBL (2x), SIM RS Harapan Ibu BBL (2x), SIM RS At tin BBL (2x), SIM RS Nirmala BBL (2x), SIM RS PKU BBL (2x), Kobo Modul INC, Kobo Modul Neonatus (2x), Kobo Buku KIA 4 - Cadre (4x), Kobo Buku KIA 5 - Vaksinatorku (4x), Kobo Neonatus Outcome (2x), Kobo Neonatus Outcome v2 (3x), Kobo DDTK (2x) | 44 |
 | 138 | Observation | 415759006 | Tuberculosis index case | SITB TB 16K, SITB TB 15, SITB TB 15P | 3 |
@@ -608,7 +608,7 @@ Frekuensi = di berapa form dipakai. Angka (Nx) = muncul N kali di form itu.
 | 600 | Observation | SP000093 | Tempat BAB Layak | ELSMIL Ibu Hamil, ELSMIL Pasca Persalinan, ELSMIL Baduta | 3 |
 | 601 | Observation | 398780007 | Contraception education | ELSMIL Ibu Hamil | 1 |
 | 602 | Observation | 423925001 | Family planning observable | ELSMIL Ibu Hamil, MMS - Survei Sosio Ekonomi | 2 |
-| 603 | Observation | 8659-5 | Birth control method - Reported | ELSMIL Ibu Hamil, ELSMIL Pasca Persalinan, ELSMIL Baduta, KuApps BidanKu PNC, KuApps BidanKu Dewasa, MMS - Survei Sosio Ekonomi, Kobo Buku KIA 2 - Luaran Kehamilan | 7 |
+| 603 | Observation | 8659-5 | Birth control method - Reported | ELSMIL Ibu Hamil, ELSMIL Pasca Persalinan, ELSMIL Baduta, KuApps BidanKu PNC, KuApps BidanKu Dewasa, MMS - Survei Sosio Ekonomi, SIGA Rekap Keluarga, SIGA Pelayanan KB, Kobo Buku KIA 2 - Luaran Kehamilan | 9 |
 | 604 | Observation | 736796006 | Reason for no contraception (observable entity) | ELSMIL Ibu Hamil, ELSMIL Pasca Persalinan | 2 |
 | 605 | Observation | 385827001 | Health promotion education | ELSMIL Ibu Hamil, ELSMIL Pasca Persalinan, ELSMIL Baduta | 3 |
 | 606 | Observation | 171035004 | Health education given | ELSMIL Ibu Hamil, ELSMIL Pasca Persalinan, ELSMIL Baduta | 3 |
@@ -1071,7 +1071,7 @@ Frekuensi = di berapa form dipakai. Angka (Nx) = muncul N kali di form itu.
 | 1063 | Observation | 31343-7 | Dengue virus Ab [Presence] in Specimen | Genomics Dengue | 1 |
 | 1064 | Observation | 14679004 | Occupation | KuApps BidanKu Tambah Pasien | 1 |
 | 1065 | Observation | 87520-3 | Coverage type | KuApps BidanKu Tambah Pasien | 1 |
-| 1066 | Consent | – | – | KuApps BidanKu Tambah Pasien, MMS - Informed Consent (2x) | 2 |
+| 1066 | Consent | – | – | KuApps BidanKu Tambah Pasien, MMS - Informed Consent (2x), SIGA Pelayanan KB | 3 |
 | 1067 | Observation | SP000462 | Ibu hamil sudah membuat rencana cara pergi ke rumah sakit untuk persalinan | KuApps BidanKu Daftar Kehamilan | 1 |
 | 1068 | Observation | SP000497 | Rencana moda transportasi yang akan digunakan untuk persalinan di fasilitas kesehatan | KuApps BidanKu Daftar Kehamilan | 1 |
 | 1069 | Observation | SP000463 | Ibu hamil punya dukungan keluarga untuk rencana persalinan | KuApps BidanKu Daftar Kehamilan | 1 |
@@ -1140,329 +1140,346 @@ Frekuensi = di berapa form dipakai. Angka (Nx) = muncul N kali di form itu.
 | 1132 | Procedure | 271061004 | Random blood glucose measurement | SKI - Individu Bagian B (Penyakit), SIM RS Goetoeng ANC (2x) | 2 |
 | 1133 | Procedure | 302497006.0 | Hemodialysis | SKI - Individu Bagian B (Penyakit) | 1 |
 | 1134 | QuestionnaireResponse | https://fhir.kemkes.go.id/sp/Questionnaire/ | – | SKI - Kesehatan Bayi Balita | 1 |
-| 1135 | Condition | 385984007 | Growth and development treatments and procedures | SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita ASI Eksklusif, SiGizi Balita MPASI, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Survey | 15 |
-| 1136 | Observation | SP000022 | KPSP | SiGizi Balita BNBA, SiGizi Balita Vitamin A | 2 |
-| 1137 | Observation | SP000037 | Pemberian MT ke- | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 1138 | Observation | SP000038 | Tahun Produksi MT | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 1139 | Observation | SP000039 | Jumlah Pemberian MT | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 1140 | Observation | SP000040 | Alasan Pemberian MT | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 1141 | Observation | SP000041 | Sumber Anggaran PMT | SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 7 |
-| 1142 | Observation | SP000043 | Pemantauan PMT ke- | SiGizi Balita Pemantauan PMT 2024 | 1 |
-| 1143 | Observation | SP000044 | Tanggal Pemantauan PMT Awal | SiGizi Balita Pemantauan PMT 2024 | 1 |
-| 1144 | Observation | SP000045 | Tanggal Pemantauan PMT Akhir | SiGizi Balita Pemantauan PMT 2024 | 1 |
-| 1145 | Observation | SP000025 | Monitoring ASI Eksklusif Bulan 1 | SiGizi Balita ASI Eksklusif | 1 |
-| 1146 | Observation | SP000026 | Monitoring ASI Eksklusif Bulan 2 | SiGizi Balita ASI Eksklusif | 1 |
-| 1147 | Observation | SP000027 | Monitoring ASI Eksklusif Bulan 3 | SiGizi Balita ASI Eksklusif | 1 |
-| 1148 | Observation | SP000028 | Monitoring ASI Eksklusif Bulan 4 | SiGizi Balita ASI Eksklusif | 1 |
-| 1149 | Observation | SP000032 | Monitoring ASI Eksklusif Bulan 5 | SiGizi Balita ASI Eksklusif | 1 |
-| 1150 | Observation | SP000033 | Monitoring ASI Eksklusif Bulan 6 | SiGizi Balita ASI Eksklusif | 1 |
-| 1151 | Observation | SP000034 | Jenis MPASI | SiGizi Balita MPASI | 1 |
-| 1152 | Observation | SP000035 | Kualitas MPASI | SiGizi Balita MPASI | 1 |
-| 1153 | Observation | SP000491 | Mitra Pemberi MT | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 1154 | Observation | SP000489 | Status Pemantauan Pemberian Makanan Tambahan | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Pantau | 3 |
-| 1155 | Observation | SP000490 | Siklus Pemberian Makanan Tambahan | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 1156 | Observation | SP000492 | Jumlah Pemantauan PMT | SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Riwayat | 3 |
-| 1157 | QuestionnaireResponse | tanpa-URL-f2dc33 | Kuesioner tanpa URL: Dimana Tempat Balita diberikan MT | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
-| 1158 | Procedure | 236973005 | Delivery procedure | SiGizi Ibu Nifas | 1 |
-| 1159 | Procedure | 386639001 | Termination of pregnancy | SiGizi Ibu Nifas | 1 |
-| 1160 | Procedure | SP000683 | Tatalaksana Tindakan | SiGizi Ibu Nifas | 1 |
-| 1161 | Observation | SP000651 | Sumber Pembiayaan Pelayanan Kesehatan | SiGizi Kohort Ibu | 1 |
-| 1162 | Condition | 161805006 | Past pregnancy history of cesarean section | SiGizi Kohort Ibu, SIM RS Narmada INC | 2 |
-| 1163 | Procedure | 71388002 | Procedure | SIM RS Tripat ANC, SIM RS Tripat PNC | 2 |
-| 1164 | Observation | 302083008 | Finding of Apgar score | SIM RS Tripat BBL (sheet 'INC BBL') | 1 |
-| 1165 | Observation | 276654001 | Congenital malformation | SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS MPH BBL, SIM RS Siaga Medika BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 10 |
-| 1166 | Procedure | 386412000 | Resuscitation of neonate | SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 9 |
-| 1167 | Observation | 116859006 | Transfusion of blood product | SIM RS Tripat PNC | 1 |
-| 1168 | Observation | 243826008 | Antenatal care status | SIM RS Narmada INC | 1 |
-| 1169 | Condition | 422587007 | Nausea | SIM RS Narmada INC (2x) | 1 |
-| 1170 | Observation | 420209000 | History of contraceptive usage | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 1171 | Observation | SP000644 | Komplikasi KB Sebelumnya | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 1172 | Observation | SP000645 | Alasan Berhenti KB | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 1173 | Condition | 56728002 | Chronic cervicitis | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 1174 | Observation | 9269-2 | Glasgow coma score total | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 1175 | Observation | 32750006 | Inspection | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 1176 | Observation | 424679001 | pH measurement, vaginal fluid | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 1177 | Procedure | 387672006 | Cardiotochogram | SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Goetoeng ANC | 3 |
-| 1178 | Observation | 251666009 | Cardiotochogram finding | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 1179 | Observation | 169876006 | Birth head circumference | SIM RS Narmada INC | 1 |
-| 1180 | Observation | 3941000175104 | Birth abdominal circumference | SIM RS Narmada INC | 1 |
-| 1181 | Observation | 3931000175105 | Birth chest circumference | SIM RS Narmada INC | 1 |
-| 1182 | Observation | 9272-6 | 1 minute Apgar Score | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
-| 1183 | Observation | 9274-2 | 5 minute Apgar Score | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL (2x), SIM RS Nirmala BBL (2x), SIM RS PKU BBL (2x) | 6 |
-| 1184 | Observation | 9271-8 | 10 minute Apgar Score | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
-| 1185 | Observation | 249278006 | Ability to pass urine | SIM RS Narmada INC | 1 |
-| 1186 | Observation | 276397000 | Has passed meconium | SIM RS Narmada INC | 1 |
-| 1187 | Condition | 1255917009 | Maternal perinatal care | SIM RS Narmada KIA | 1 |
-| 1188 | Observation | SP000683 | Tatalaksana Tindakan | SIM RS Panti Nugroho PNC, SIM RS Siaga Medika PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS PKU ANC | 14 |
-| 1189 | Observation | SP000684 | Tatalaksana Obat | SIM RS Panti Nugroho PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS PKU ANC | 13 |
-| 1190 | Condition | 199745000 | Complication occurring during labor and delivery | SIM RS Panti Nugroho PNC, SIM RS Ummu Hani INC, SIM RS MPH INC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala INC, SIM RS Nirmala PNC | 11 |
-| 1191 | Medication | 92000653 | Ferrous Fumarate 60 mg / Folic Acid 0,4 mg Tablet Salut Gula | SIM RS Panti Nugroho PNC, SIM RS Ummu Hani PNC, SIM RS PKU PNC, SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 7 |
-| 1192 | Procedure | ED000012 | Edukasi lainnya | SIM RS Panti Nugroho PNC, SIM RS Siaga Medika PNC, SIM RS PKU PNC, SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 7 |
-| 1193 | Observation | 395264002 | Product containing tenofovir | SIM RS Panti Nugroho PNC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala PNC, SIM RS PKU ANC | 9 |
-| 1194 | Procedure | PC000003 | Manajemen Terpadu Bayi Muda (MTBM) | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 1195 | Condition | E14 | Unspecified diabetes mellitus | SIM RS Panti Nugroho Diabetes Melitus, SIM RS MPH Diabetes Melitus, SIM RS Goetoeng Diabetes Melitus | 3 |
-| 1196 | Condition | I10 | Essential (primary) hypertension | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Hipertensi, SIM RS Goetoeng Hipertensi | 3 |
-| 1197 | ServiceRequest | 15220000 | Laboratory test | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
-| 1198 | Specimen | 123038009 | Specimen | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
-| 1199 | DiagnosticReport | 15220000 | Laboratory test | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
-| 1200 | Procedure | TK000028 | Diagnostic procedure | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 7 |
-| 1201 | Procedure | 277132007 | Therapeutic procedure | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
-| 1202 | ServiceRequest | 736286003 | Hypertension clinical management plan | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Hipertensi | 2 |
-| 1203 | Condition | I64 | Stroke, not specified as haemorrhage or infarction | SIM RS Panti Nugroho Stroke | 1 |
-| 1204 | Procedure | 80051000119107 | Stroke care management | SIM RS Panti Nugroho Stroke | 1 |
-| 1205 | ServiceRequest | 736251000 | Stroke care plan | SIM RS Panti Nugroho Stroke | 1 |
-| 1206 | Condition | 609496007 | Complication occurring during pregnancy | SIM RS Ummu Hani ANC, SIM RS MPH ANC, SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC | 6 |
-| 1207 | ServiceRequest | 185389009 | Follow-up visit | SIM RS MPH PNC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 3 |
-| 1208 | Observation | 20564-1 | Oxygen saturation in Blood | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Modul Neonatus | 3 |
-| 1209 | Procedure | 408989004 | Newborn care management | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Buku KIA 3 - PNC (2x) | 3 |
-| 1210 | Immunization | 787859002 | Vaccine product | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Buku KIA 4 - Cadre (2x), Kobo Buku KIA 5 - Vaksinatorku (4x) | 4 |
-| 1211 | ServiceRequest | 736284000 | Diabetes clinical management plan | SIM RS MPH Diabetes Melitus | 1 |
-| 1212 | Observation | SP000686 | Faktor Risiko Persalinan | SIM RS Siaga Medika INC | 1 |
-| 1213 | Condition | 38341003 | Hypertensive disorder, systemic arterial | SIM RS Siaga Medika INC | 1 |
-| 1214 | Procedure | SP000821 | Konsultasi Medis | SIM RS Goetoeng ANC (3x) | 1 |
-| 1215 | Procedure | 34608000 | Alanine aminotransferase measurement | SIM RS Goetoeng ANC | 1 |
-| 1216 | Procedure | 86228006 | Uric acid measurement | SIM RS Goetoeng ANC | 1 |
-| 1217 | Procedure | 70901006 | Creatinine measurement | SIM RS Goetoeng ANC | 1 |
-| 1218 | Procedure | 27171005 | Urinalysis | SIM RS Goetoeng ANC (2x) | 1 |
-| 1219 | Procedure | 105010007 | Urea measurement | SIM RS Goetoeng ANC | 1 |
-| 1220 | Procedure | 396550006 | Blood test | SIM RS Goetoeng ANC | 1 |
-| 1221 | Procedure | 45896001 | Aspartate aminotransferase measurement | SIM RS Goetoeng ANC | 1 |
-| 1222 | Procedure | 165566005 | Whole blood clotting time procedure | SIM RS Goetoeng ANC | 1 |
-| 1223 | Procedure | 40675008 | Serologic test for syphilis | SIM RS Goetoeng ANC | 1 |
-| 1224 | Procedure | 269826008 | ABO blood grouping | SIM RS Goetoeng ANC (2x) | 1 |
-| 1225 | Procedure | 104176001 | HIV antibody test | SIM RS Goetoeng ANC | 1 |
-| 1226 | Procedure | 72406003 | Bleeding time | SIM RS Goetoeng ANC | 1 |
-| 1227 | Procedure | 47758006 | Hepatitis B surface antigen measurement | SIM RS Goetoeng ANC | 1 |
-| 1228 | Procedure | 43396009 | Hemoglobin A1c measurement | SIM RS Goetoeng ANC | 1 |
-| 1229 | Procedure | 14740000 | Triglycerides measurement | SIM RS Goetoeng ANC | 1 |
-| 1230 | Procedure | 22644003 | Low density lipoprotein measurement | SIM RS Goetoeng ANC | 1 |
-| 1231 | Procedure | 17888004 | High density lipoprotein measurement | SIM RS Goetoeng ANC | 1 |
-| 1232 | Procedure | 121868005 | Total cholesterol measurement | SIM RS Goetoeng ANC | 1 |
-| 1233 | Procedure | 410136007 | Nursing coordination management | SIM RS Goetoeng ANC (2x) | 1 |
-| 1234 | Procedure | 410175003 | Dietary regime management | SIM RS Goetoeng ANC | 1 |
-| 1235 | Procedure | SP000824 | Tindakan Non Operatif Non Medis | SIM RS Goetoeng ANC (2x) | 1 |
-| 1236 | Procedure | 182810003 | Intensive care monitoring | SIM RS Goetoeng ANC (2x) | 1 |
-| 1237 | Procedure | 424029000 | Personal hygiene case management | SIM RS Goetoeng ANC (3x) | 1 |
-| 1238 | Procedure | 410188000 | Taking patient vital signs assessment | SIM RS Goetoeng ANC (2x) | 1 |
-| 1239 | Procedure | 237433000 | Breast care procedure | SIM RS Goetoeng ANC | 1 |
-| 1240 | Procedure | 386372009 | Nutrition management | SIM RS Goetoeng ANC | 1 |
-| 1241 | Procedure | 18949003 | Change of dressing | SIM RS Goetoeng ANC (2x) | 1 |
-| 1242 | Procedure | 57.94 | Insertion of indwelling urinary catheter | SIM RS Goetoeng ANC, SIM RS Goetoeng INC | 2 |
-| 1243 | Procedure | 38.93 | Venous catheterization, not elsewhere classified | SIM RS Goetoeng ANC (2x) | 1 |
-| 1244 | Procedure | 96.39 | Other transanal enema | SIM RS Goetoeng ANC | 1 |
-| 1245 | Procedure | 99.1 | Injection or infusion of therapeutic or prophylactic substance | SIM RS Goetoeng ANC (2x) | 1 |
-| 1246 | Procedure | SP000823 | Perawatan Luka Operasi | SIM RS Goetoeng ANC | 1 |
-| 1247 | Procedure | 386761002 | Local anesthesia | SIM RS Goetoeng ANC | 1 |
-| 1248 | Procedure | 69.7 | Insertion of intrauterine contraceptive device | SIM RS Goetoeng ANC, SIM RS Goetoeng INC (3x) | 2 |
-| 1249 | Procedure | SP000819 | Pemberian Anastesi Operatif Besar Khusus | SIM RS Goetoeng ANC | 1 |
-| 1250 | Procedure | SP000825 | Operatif Besar Khusus | SIM RS Goetoeng ANC | 1 |
-| 1251 | Procedure | SP000820 | Pengawasan Pre-Eklampsia Berat | SIM RS Goetoeng ANC | 1 |
-| 1252 | Procedure | 48403009 | Insertion of infusion pump | SIM RS Goetoeng ANC (2x) | 1 |
-| 1253 | Procedure | 43060002 | Intravenous injection | SIM RS Goetoeng ANC (3x) | 1 |
-| 1254 | Procedure | 313006001 | Doppler ultrasonography of fetal heart for heart sounds | SIM RS Goetoeng ANC | 1 |
-| 1255 | Procedure | 765172009 | Doppler ultrasound | SIM RS Goetoeng ANC | 1 |
-| 1256 | Procedure | 441689006 | Measurement of total hemoglobin concentration | SIM RS Goetoeng ANC | 1 |
-| 1257 | Procedure | 234083009 | Venous puncture | SIM RS Goetoeng ANC (2x) | 1 |
-| 1258 | Procedure | 133858001 | Preoperative procedure | SIM RS Goetoeng ANC | 1 |
-| 1259 | Procedure | 99.04 | Transfusion of packed cells | SIM RS Goetoeng ANC, SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (2x) | 3 |
-| 1260 | Procedure | 5447007 | Transfusion | SIM RS Goetoeng ANC | 1 |
-| 1261 | Procedure | 89.52 | Electrocardiogram | SIM RS Goetoeng ANC (2x), SIM RS Goetoeng INC (3x), SIM RS Goetoeng BBL (2x) | 3 |
-| 1262 | Procedure | 165745004 | Rhesus blood grouping | SIM RS Goetoeng ANC | 1 |
-| 1263 | Procedure | 386432004 | Shock management | SIM RS Goetoeng ANC | 1 |
-| 1264 | Procedure | 386219007 | Control of hemorrhage in postpartum uterus | SIM RS Goetoeng ANC | 1 |
-| 1265 | Procedure | 116859006 | Transfusion of blood product | SIM RS Goetoeng ANC | 1 |
-| 1266 | Procedure | 26758005 | Albumin measurement | SIM RS Goetoeng ANC | 1 |
-| 1267 | Procedure | 99.60 | Cardiopulmonary resuscitation, not otherwise specified | SIM RS Goetoeng ANC, SIM RS Goetoeng BBL (4x) | 2 |
-| 1268 | Procedure | 278297009 | Blood gas analysis | SIM RS Goetoeng ANC | 1 |
-| 1269 | Procedure | 96.07 | Insertion of other (naso-)gastric tube | SIM RS Goetoeng ANC | 1 |
-| 1270 | Procedure | 96.6 | Enteral infusion of concentrated nutritional substances | SIM RS Goetoeng ANC | 1 |
-| 1271 | Procedure | 173830003 | Gastric lavage | SIM RS Goetoeng ANC | 1 |
-| 1272 | Procedure | 57931004 | Puncture of artery | SIM RS Goetoeng ANC | 1 |
-| 1273 | Procedure | 51241000 | Control of hemorrhage | SIM RS Goetoeng ANC | 1 |
-| 1274 | Procedure | 97.37 | Removal of tracheostomy tube | SIM RS Goetoeng ANC | 1 |
-| 1275 | Procedure | SP000826 | Tindakan Non Medis | SIM RS Goetoeng ANC (2x) | 1 |
-| 1276 | Procedure | 276026009 | Fluid balance regulation | SIM RS Goetoeng ANC | 1 |
-| 1277 | Procedure | 104177005 | Electrolyte measurement | SIM RS Goetoeng ANC | 1 |
-| 1278 | Procedure | 87.44 | Routine chest x-ray, so described | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng BBL (13x) | 3 |
-| 1279 | Procedure | 96.04 | Insertion of endotracheal tube | SIM RS Goetoeng ANC, SIM RS Goetoeng BBL (5x) | 2 |
-| 1280 | Procedure | 226007004 | Post-surgical wound care | SIM RS Goetoeng ANC | 1 |
-| 1281 | Procedure | SP000827 | Pemasangan dan Monitoring Syringe Pump | SIM RS Goetoeng ANC | 1 |
-| 1282 | Procedure | SP000822 | Konsultasi Non Medis | SIM RS Goetoeng ANC | 1 |
-| 1283 | Procedure | 360362007 | Suture of laceration of perineum | SIM RS Goetoeng ANC | 1 |
-| 1284 | Procedure | 73.1 | Other surgical induction of labor | SIM RS Goetoeng ANC | 1 |
-| 1285 | Procedure | 309878003 | Exploration of uterine cavity | SIM RS Goetoeng ANC | 1 |
-| 1286 | Procedure | SP000818 | Pemasangan IUD/ Implan | SIM RS Goetoeng ANC | 1 |
-| 1287 | Observation | SP000815 | Jenis Kasus Pasien | SIM RS Goetoeng ANC, SIM RS Goetoeng PNC | 2 |
-| 1288 | Observation | 184061005 | Patient registration status | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 4 |
-| 1289 | Condition | O61.0 | Failed medical induction of labour | SIM RS Goetoeng INC (2x) | 1 |
-| 1290 | Condition | O42 | Premature rupture of membranes | SIM RS Goetoeng INC (2x) | 1 |
-| 1291 | Procedure | 74.4 | Cesarean section of other specified type | SIM RS Goetoeng INC (2x) | 1 |
-| 1292 | Procedure | 73.4 | Medical induction of labor | SIM RS Goetoeng INC (2x) | 1 |
-| 1293 | Procedure | 90.59 | Microscopic examination of blood, Other microscopic examination | SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (4x) | 2 |
-| 1294 | Procedure | 75.32 | Fetal EKG (scalp) | SIM RS Goetoeng INC (2x) | 1 |
-| 1295 | Procedure | 91.39 | Microscopic examination of specimen from bladder, urethra, prostate,seminal vesicle, perivesical tissue, and of urine and semen, Other microscopic examination | SIM RS Goetoeng INC | 1 |
-| 1296 | Procedure | 66.39 | Other bilateral destruction or occlusion of fallopian tubes | SIM RS Goetoeng INC (2x) | 1 |
-| 1297 | Procedure | 90.52 | Microscopic examination of blood, Culture | SIM RS Goetoeng INC (2x) | 1 |
-| 1298 | Procedure | 88.09 | Other soft tissue x-ray of abdominal wall | SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (8x) | 2 |
-| 1299 | Procedure | 97.71 | Removal of intrauterine contraceptive device | SIM RS Goetoeng INC (3x) | 1 |
-| 1300 | Procedure | 65.29 | Other local excision or destruction of ovary | SIM RS Goetoeng INC (2x) | 1 |
-| 1301 | Procedure | 69.02 | Dilation and curettage following delivery or abortion | SIM RS Goetoeng INC (2x) | 1 |
-| 1302 | Procedure | 70.79 | Other repair of vagina | SIM RS Goetoeng INC | 1 |
-| 1303 | Procedure | 75.69 | Repair of other current obstetric laceration | SIM RS Goetoeng INC (3x) | 1 |
-| 1304 | Procedure | 75.51 | Repair of current obstetric laceration of cervix | SIM RS Goetoeng INC (2x) | 1 |
-| 1305 | Procedure | 90.95 | Microscopic examination of specimen from lower gastrointestinal tract and of stool, Toxicology | SIM RS Goetoeng INC | 1 |
-| 1306 | Procedure | 91.3 | Microscopic examination of specimen from bladder, urethra, prostate,seminal vesicle, perivesical tissue, and of urine and semen | SIM RS Goetoeng INC | 1 |
-| 1307 | Procedure | 73.6 | Episiotomy | SIM RS Goetoeng INC | 1 |
-| 1308 | Procedure | 72.79 | Other vacuum extraction | SIM RS Goetoeng INC | 1 |
-| 1309 | Procedure | 75.92 | Evacuation of other hematoma of vulva or vagina | SIM RS Goetoeng INC | 1 |
-| 1310 | Condition | 268910001 | Patient's condition improved | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
-| 1311 | Observation | 183797002 | Duration of inpatient stay | SIM RS Goetoeng INC, SIM RS Goetoeng BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 6 |
-| 1312 | Observation | SP000811 | Jalur Masuk Rawat Inap | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
-| 1313 | Condition | P22.0 | Respiratory distress syndrome of newborn | SIM RS Goetoeng BBL (2x) | 1 |
-| 1314 | Condition | P23.9 | Congenital pneumonia, unspecified | SIM RS Goetoeng BBL (2x) | 1 |
-| 1315 | Procedure | 96.05 | Other intubation of respiratory tract | SIM RS Goetoeng BBL (2x) | 1 |
-| 1316 | Procedure | 90.41 | Microscopic examination of specimen from trachea, bronchus, pleura,lung,and other thoracic specimen, and of sputum, Bacterial smear | SIM RS Goetoeng BBL (2x) | 1 |
-| 1317 | Procedure | 93.90 | Non-invasive mechanical ventilation | SIM RS Goetoeng BBL (5x) | 1 |
-| 1318 | Procedure | 96.71 | Continuous invasive mechanical ventilation for less than 96 consecutive hours | SIM RS Goetoeng BBL (3x) | 1 |
-| 1319 | Procedure | 96.72 | Continuous invasive mechanical ventilation for 96 consecutive hours or more | SIM RS Goetoeng BBL (2x) | 1 |
-| 1320 | Observation | SP000757 | Status Kependudukan (Khusus Papua) | SISMAL Regmal 1 | 1 |
-| 1321 | Observation | SP000760 | Pasien Beralamat (KTP) Diluar Wilayah | SISMAL Regmal 1 | 1 |
-| 1322 | Observation | 418775008 | Finding method | SISMAL Regmal 1 | 1 |
-| 1323 | Observation | 365690003 | Finding of presence of organism | SISMAL Regmal 1 | 1 |
-| 1324 | Condition | B54 | Unspecified malaria | SISMAL Validasi Indigenous | 1 |
-| 1325 | Procedure | 225368008 | Contact tracing | SISMAL Validasi Indigenous | 1 |
-| 1326 | Observation | 409496000 | Mode of transmission | SISMAL Validasi Indigenous | 1 |
-| 1327 | Observation | SP000740 | Kategori Wilayah Penularan | SISMAL Validasi Indigenous | 1 |
-| 1328 | Observation | 39007-0 | Hepatitis B virus e Ag [Presence] in Specimen | SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC | 4 |
-| 1329 | Observation | 57074-7 | Labor and delivery process Narrative | SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Buku KIA 2 - Luaran Kehamilan | 4 |
-| 1330 | Observation | 12729009 | Prolonged rupture of membranes | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1331 | Observation | 168092006 | Amniotic fluid -meconium stain | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1332 | Observation | 130955003 | Fetal distress | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1333 | Observation | 415105001 | Placental abruption | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1334 | Observation | 206376005 | Neonatal sepsis | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1335 | Observation | 392230005 | Catheterization of vein | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1336 | Observation | 40617009 | Artificial ventilation | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1337 | Observation | 281789004 | Antibiotic therapy | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1338 | Observation | 305351004 | Admission to intensive care unit | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1339 | Observation | 1023001 | Apnea | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1340 | Observation | 67909005 | Chest wall retraction | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1341 | Observation | 248568003 | Nasal flaring | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1342 | Observation | 62085005 | Grunting respiration | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1343 | Observation | 3415004 | Cyanosis | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1344 | Observation | 214264003 | Lethargy | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1345 | Observation | 247905005 | Lack of spontaneous movement | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1346 | Observation | 835279003 | Decreased reflex | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1347 | Observation | 95631006 | Neonatal drowsiness | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1348 | Observation | 103019006 | Bulging fontanelle | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1349 | Observation | 65668001 | Otorrhea | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1350 | Observation | 239095007 | Omphalitis | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1351 | Observation | 271760008 | Pustule | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1352 | Observation | 18165001 | Jaundice | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1353 | Observation | 364826005 | Finding related to ability to perform breastfeeding | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1354 | Observation | 26499-4 | Neutrophils [#/volume] in Blood | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1355 | Observation | 30341-2 | Erythrocyte [Sedimentation Rate] in Blood | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1356 | Observation | 33959-8 | Procalcitonin [Mass/volume] in Serum or Plasma | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1357 | Observation | 1988-5 | C reactive protein [Mass/volume] in Serum or Plasma | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1358 | Observation | 11337-3 | History of Hospitalization | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1359 | Observation | 11347-2 | History of Outpatient visits | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1360 | Observation | 8690-0 | History of Surgical procedures | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 1361 | Condition | B19 | Unspecified viral hepatitis | SIM RS MPH Hepatitis (2x), SIM RS Ummu Hani Hepatitis (2x), SIM RS PKU Hepatitis (2x), SIM RS Siaga Medika Hepatitis (2x) | 4 |
-| 1362 | ServiceRequest | 1285318003 | Viral hepatitis disease management program | SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 4 |
-| 1363 | DocumentReference | SP000732 | Buku KIA | Kobo Modul INC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 5 - Vaksinatorku | 3 |
-| 1364 | Observation | SP000755 | Apakah Ibu pernah melakukan pemeriksaan kehamilan ke Faskes? | Kobo Modul INC | 1 |
-| 1365 | Observation | 75204-8 | Prenatal care indicator [CDC.CS] | Kobo Modul INC | 1 |
-| 1366 | Observation | 63963-3 | Date of end of pregnancy | Kobo Modul INC, Kobo Buku KIA 2 - Luaran Kehamilan | 2 |
-| 1367 | ServiceRequest | 736282001 | Neonatal critical care plan | Kobo Modul Neonatus, Kobo Buku KIA 3 - PNC | 2 |
-| 1368 | Observation | 871562009 | Detection of severe acute respiratory syndrome coronavirus 2 | Kobo Modul PNC | 1 |
-| 1369 | QuestionnaireResponse | https://fhir.kemkes.go.id/sp/Questionnaire/Q0003 | – | Kobo Modul PNC | 1 |
-| 1370 | Observation | SP000140 | Memberikan Nasihat PNC | Kobo Modul PNC | 1 |
-| 1371 | Observation | SP000395 | Pendaftaran Pertama Formulir KoBo | Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre | 3 |
-| 1372 | Observation | 29298-7 | Reason for visit | Kobo Buku KIA 1 - ANC | 1 |
-| 1373 | Condition | 77386006 | Pregnancy | Kobo Buku KIA 1 - ANC | 1 |
-| 1374 | Condition | 289567003 | Vaginal discharge problem | Kobo Buku KIA 1 - ANC | 1 |
-| 1375 | Observation | SP000416 | Tahun Hamil | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 1376 | Observation | 161744009 | Past pregnancy history of miscarriage | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 1377 | Observation | SP000417 | Riwayat Penolong Persalinan Sebelumnya | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 1378 | Observation | 252112002 | Number of stillbirths | Kobo Buku KIA 1 - ANC | 1 |
-| 1379 | Observation | 473011001 | Allergic condition | Kobo Buku KIA 1 - ANC | 1 |
-| 1380 | Observation | 106203-3 | Allergy intolerance list | Kobo Buku KIA 1 - ANC | 1 |
-| 1381 | Procedure | 161615003 | History of surgery | Kobo Buku KIA 1 - ANC | 1 |
-| 1382 | Condition | 472968007 | History of autoimmune disorder of endocrine system | Kobo Buku KIA 1 - ANC | 1 |
-| 1383 | Observation | 74964007 | Other | Kobo Buku KIA 1 - ANC | 1 |
-| 1384 | Immunization | VG213 | COVID-19 | Kobo Buku KIA 1 - ANC | 1 |
-| 1385 | Observation | SP000422 | Status Imunisasi Tetanus | Kobo Buku KIA 1 - ANC | 1 |
-| 1386 | MedicationStatement | SP000124 | Obat anti malaria | Kobo Buku KIA 1 - ANC | 1 |
-| 1387 | Observation | 1208604004 | Caffeine intake | Kobo Buku KIA 1 - ANC | 1 |
-| 1388 | Observation | 365980008 | Finding of tobacco use and exposure | Kobo Buku KIA 1 - ANC | 1 |
-| 1389 | Observation | 1237409004 | Uses condom as protection for sex | Kobo Buku KIA 1 - ANC | 1 |
-| 1390 | Procedure | 428211000124100 | Assessment of substance use | Kobo Buku KIA 1 - ANC | 1 |
-| 1391 | Observation | SP000427 | Konsumsi Alkohol atau Obat-Obatan Terlarang | Kobo Buku KIA 1 - ANC | 1 |
-| 1392 | Condition | 16932000 | Nausea and vomiting | Kobo Buku KIA 1 - ANC | 1 |
-| 1393 | Observation | 423066003 | Finding of mouth region | Kobo Buku KIA 1 - ANC | 1 |
-| 1394 | Observation | 11412-4 | Physical findings of Respiratory system Narrative | Kobo Buku KIA 1 - ANC | 1 |
-| 1395 | Observation | 10193-1 | Physical findings of Breasts Narrative | Kobo Buku KIA 1 - ANC | 1 |
-| 1396 | Procedure | 113023007 | Examination of vagina | Kobo Buku KIA 1 - ANC | 1 |
-| 1397 | Observation | 177194007 | Manual dilation of cervix | Kobo Buku KIA 1 - ANC | 1 |
-| 1398 | Observation | SP000433 | Usia Kehamilan Saat Pengukuran Tinggi Fundus Uteri | Kobo Buku KIA 1 - ANC | 1 |
-| 1399 | Observation | 32279003 | Fetal movement finding | Kobo Buku KIA 1 - ANC | 1 |
-| 1400 | Observation | 364619008 | Measure of fetal movement | Kobo Buku KIA 1 - ANC | 1 |
-| 1401 | Observation | 88.78 | Diagnostic ultrasound of gravid uterus | Kobo Buku KIA 1 - ANC | 1 |
-| 1402 | Observation | 11878-6 | Number of fetuses by US | Kobo Buku KIA 1 - ANC | 1 |
-| 1403 | Observation | SP000673 | Letak kantong kehamilan | Kobo Buku KIA 1 - ANC | 1 |
-| 1404 | Observation | 11615-2 | Fetal Heart Activity US | Kobo Buku KIA 1 - ANC | 1 |
-| 1405 | Observation | 11877-8 | Fetal presentation US | Kobo Buku KIA 1 - ANC | 1 |
-| 1406 | Observation | 11948-7 | Fetal Heart rate US | Kobo Buku KIA 1 - ANC | 1 |
-| 1407 | Observation | 77012006 | Amniotic fluid | Kobo Buku KIA 1 - ANC | 1 |
-| 1408 | Observation | 78067005 | Placental structure | Kobo Buku KIA 1 - ANC | 1 |
-| 1409 | Observation | 11832-3 | Fetal Amniotic fluid space Maximum diameter largest pocket US | Kobo Buku KIA 1 - ANC | 1 |
-| 1410 | Observation | 425551008 | Antenatal ultrasound scan for possible abnormality | Kobo Buku KIA 1 - ANC | 1 |
-| 1411 | Observation | ANC.B9.DE60 | Hepatitis B test conducted | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 1412 | Observation | 712853001 | Antenatal screening for viral hepatitis type B | Kobo Buku KIA 1 - ANC | 1 |
-| 1413 | Observation | ANC.B9.DE96 | Syphilis test conducted | Kobo Buku KIA 1 - ANC | 1 |
-| 1414 | Observation | 169698000 | Antenatal syphilis screening | Kobo Buku KIA 1 - ANC | 1 |
-| 1415 | Observation | 117010004 | Urine culture | Kobo Buku KIA 1 - ANC | 1 |
-| 1416 | Observation | 5809-9 | Reducing substances [Presence] in Urine | Kobo Buku KIA 1 - ANC | 1 |
-| 1417 | Observation | SP000670 | Hasil Tes HIV Pasangan | Kobo Buku KIA 1 - ANC | 1 |
-| 1418 | Observation | ANC.B9.DE159 | Blood glucose test conducted | Kobo Buku KIA 1 - ANC | 1 |
-| 1419 | Observation | 1268646002 | Gestational diabetes mellitus screening | Kobo Buku KIA 1 - ANC | 1 |
-| 1420 | Procedure | 409073007 | Education | Kobo Buku KIA 1 - ANC | 1 |
-| 1421 | Procedure | 103693007 | Diagnostic procedure | Kobo Buku KIA 1 - ANC | 1 |
-| 1422 | Procedure | 182832007 | Procedure related to management of drug administration | Kobo Buku KIA 1 - ANC | 1 |
-| 1423 | Procedure | 409011003 | Antenatal care management | Kobo Buku KIA 1 - ANC | 1 |
-| 1424 | Observation | 11638-4 | [#] Births.still living | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 1425 | Observation | 79192-1 | Maternal pregnancy information Narrative | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 1426 | Observation | 302079008 | Finding of state at birth | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 1427 | Observation | 310506006 | Reason for termination of pregnancy | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 1428 | Procedure | 69.0 | Dilation and curettage of uterus | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 1429 | Observation | SP000127 | Tatalaksana Komplikasi Persalinan | Kobo Buku KIA 3 - PNC | 1 |
-| 1430 | Condition | 211063003 | Infected abrasion of perineum | Kobo Buku KIA 3 - PNC | 1 |
-| 1431 | Observation | SP000381 | Tatalaksana Komplikasi Infeksi | Kobo Buku KIA 3 - PNC | 1 |
-| 1432 | Observation | SP000382 | Tatalaksana Komplikasi Mastitis | Kobo Buku KIA 3 - PNC | 1 |
-| 1433 | Observation | SP000384 | Keadaan Ibu Saat Pulang | Kobo Buku KIA 3 - PNC | 1 |
-| 1434 | Observation | 86651-7 | Birth control method at exit Reported --at exit | Kobo Buku KIA 3 - PNC | 1 |
-| 1435 | Observation | 86653-3 | Reason for no birth control use - Reported --at exit | Kobo Buku KIA 3 - PNC | 1 |
-| 1436 | Condition | 102500002 | Good neonatal condition at birth | Kobo Buku KIA 3 - PNC | 1 |
-| 1437 | Observation | 249229001 | Finding of umbilical stump | Kobo Buku KIA 3 - PNC | 1 |
-| 1438 | Observation | 8338-6 | Body weight Measured --ante partum | Kobo Buku KIA 4 - Cadre | 1 |
-| 1439 | Observation | OC000164 | Jumlah kapsul vitamin A yang diberikan | Kobo Buku KIA 4 - Cadre | 1 |
-| 1440 | Observation | SP000647 | Mendapatkan makanan tambahan | Kobo Buku KIA 4 - Cadre | 1 |
-| 1441 | Observation | 365856005 | Screening finding | Kobo Buku KIA 4 - Cadre | 1 |
-| 1442 | Immunization | VG88 | FLU | Kobo Buku KIA 4 - Cadre | 1 |
-| 1443 | Immunization | VG21 | VARICELLA | Kobo Buku KIA 4 - Cadre | 1 |
-| 1444 | Immunization | VG85 | HepA | Kobo Buku KIA 4 - Cadre | 1 |
-| 1445 | Immunization | VG91 | TYPHOID | Kobo Buku KIA 4 - Cadre | 1 |
-| 1446 | Immunization | VG107 | DTAP | Kobo Buku KIA 4 - Cadre | 1 |
-| 1447 | Immunization | VG17 | HIB | Kobo Buku KIA 4 - Cadre | 1 |
-| 1448 | Condition | Z26.9 | Need for immunization against unspecified infectious disease | Kobo Buku KIA 5 - Vaksinatorku | 1 |
-| 1449 | Observation | 89009-5 | Encounter location [Type] | Kobo Neonatus Outcome v2 | 1 |
-| 1450 | Observation | SP001121 | Kepemilikan Nomor Telepon | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 1451 | Observation | 248982007 | Pregnancy, childbirth and puerperium finding | Kobo Neonatus Outcome v2 | 1 |
-| 1452 | Consent | SP001123 | Intervensi SPHERES | Kobo Neonatus Outcome v2 | 1 |
-| 1453 | QuestionnaireResponse | https://fhir.kemkes.go.id/sp/Questionnaire/Q00067 | – | Kobo Neonatus Outcome v2 | 1 |
-| 1454 | Observation | 21842-0 | Birthplace | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 1455 | Observation | 364586004 | State at birth | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 1456 | Observation | 427390007 | History of hepatitis B vaccination | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 1457 | Observation | SP001133 | Pernah diperiksa di fasilitas kesehatan | Kobo Neonatus Outcome v2 (6x) | 1 |
-| 1458 | Media | – | – | Kobo Neonatus Outcome v2 (2x) | 1 |
+| 1135 | Condition | 365470003 | Finding of family details and household composition | SIGA Rekap Keluarga | 1 |
+| 1136 | Observation | 54136-7 | Relationship to patient Family member | SIGA Rekap Keluarga | 1 |
+| 1137 | Observation | 780823005 | Number of dependant children | SIGA Rekap Keluarga | 1 |
+| 1138 | Observation | SP001158 | Pasangan Usia Subur | SIGA Rekap Keluarga | 1 |
+| 1139 | Observation | 86650-9 | Reason for no birth control use - Reported --at intake | SIGA Rekap Keluarga | 1 |
+| 1140 | Observation | SP001162 | Kelompok kegiatan Bina Keluarga Balita (BKB) | SIGA Rekap Keluarga | 1 |
+| 1141 | Observation | SP001163 | Kelompok kegiatan Bina Keluarga Remaja (BKR) | SIGA Rekap Keluarga | 1 |
+| 1142 | Observation | SP001164 | Kelompok kegiatan Bina Keluarga Lansia (BKL) | SIGA Rekap Keluarga | 1 |
+| 1143 | Observation | SP001165 | Kelompok kegiatan Usaha Peningkatan Pendapatan Keluarga Akseptor (UPPKA) | SIGA Rekap Keluarga | 1 |
+| 1144 | Condition | Z30.9 | Contraceptive management, unspecified | SIGA Pelayanan KB | 1 |
+| 1145 | Observation | status-peserta-kb | Status peserta KB | SIGA Pelayanan KB | 1 |
+| 1146 | Condition | 255410009 | Maternal postpartum | SIGA Pelayanan KB | 1 |
+| 1147 | Condition | 17369002 | Miscarriage | SIGA Pelayanan KB | 1 |
+| 1148 | Observation | 86651-7 | Birth control method at exit Reported --at exit | SIGA Pelayanan KB, Kobo Buku KIA 3 - PNC | 2 |
+| 1149 | Observation | 128538000 | Removal of device | SIGA Pelayanan KB | 1 |
+| 1150 | Condition | 1279829008 | Disorder due to contraceptive use | SIGA Pelayanan KB | 1 |
+| 1151 | Condition | 102955006 | Contraception failure | SIGA Pelayanan KB | 1 |
+| 1152 | Observation | SP001176 | Sumber Alokon | SIGA Pelayanan KB | 1 |
+| 1153 | Condition | 385984007 | Growth and development treatments and procedures | SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita ASI Eksklusif, SiGizi Balita MPASI, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Survey | 15 |
+| 1154 | Observation | SP000022 | KPSP | SiGizi Balita BNBA, SiGizi Balita Vitamin A | 2 |
+| 1155 | Observation | SP000037 | Pemberian MT ke- | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 1156 | Observation | SP000038 | Tahun Produksi MT | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 1157 | Observation | SP000039 | Jumlah Pemberian MT | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 1158 | Observation | SP000040 | Alasan Pemberian MT | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 1159 | Observation | SP000041 | Sumber Anggaran PMT | SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 7 |
+| 1160 | Observation | SP000043 | Pemantauan PMT ke- | SiGizi Balita Pemantauan PMT 2024 | 1 |
+| 1161 | Observation | SP000044 | Tanggal Pemantauan PMT Awal | SiGizi Balita Pemantauan PMT 2024 | 1 |
+| 1162 | Observation | SP000045 | Tanggal Pemantauan PMT Akhir | SiGizi Balita Pemantauan PMT 2024 | 1 |
+| 1163 | Observation | SP000025 | Monitoring ASI Eksklusif Bulan 1 | SiGizi Balita ASI Eksklusif | 1 |
+| 1164 | Observation | SP000026 | Monitoring ASI Eksklusif Bulan 2 | SiGizi Balita ASI Eksklusif | 1 |
+| 1165 | Observation | SP000027 | Monitoring ASI Eksklusif Bulan 3 | SiGizi Balita ASI Eksklusif | 1 |
+| 1166 | Observation | SP000028 | Monitoring ASI Eksklusif Bulan 4 | SiGizi Balita ASI Eksklusif | 1 |
+| 1167 | Observation | SP000032 | Monitoring ASI Eksklusif Bulan 5 | SiGizi Balita ASI Eksklusif | 1 |
+| 1168 | Observation | SP000033 | Monitoring ASI Eksklusif Bulan 6 | SiGizi Balita ASI Eksklusif | 1 |
+| 1169 | Observation | SP000034 | Jenis MPASI | SiGizi Balita MPASI | 1 |
+| 1170 | Observation | SP000035 | Kualitas MPASI | SiGizi Balita MPASI | 1 |
+| 1171 | Observation | SP000491 | Mitra Pemberi MT | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 1172 | Observation | SP000489 | Status Pemantauan Pemberian Makanan Tambahan | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Pantau | 3 |
+| 1173 | Observation | SP000490 | Siklus Pemberian Makanan Tambahan | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 1174 | Observation | SP000492 | Jumlah Pemantauan PMT | SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Riwayat | 3 |
+| 1175 | QuestionnaireResponse | tanpa-URL-f2dc33 | Kuesioner tanpa URL: Dimana Tempat Balita diberikan MT | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
+| 1176 | Procedure | 236973005 | Delivery procedure | SiGizi Ibu Nifas | 1 |
+| 1177 | Procedure | 386639001 | Termination of pregnancy | SiGizi Ibu Nifas | 1 |
+| 1178 | Procedure | SP000683 | Tatalaksana Tindakan | SiGizi Ibu Nifas | 1 |
+| 1179 | Observation | SP000651 | Sumber Pembiayaan Pelayanan Kesehatan | SiGizi Kohort Ibu | 1 |
+| 1180 | Condition | 161805006 | Past pregnancy history of cesarean section | SiGizi Kohort Ibu, SIM RS Narmada INC | 2 |
+| 1181 | Procedure | 71388002 | Procedure | SIM RS Tripat ANC, SIM RS Tripat PNC | 2 |
+| 1182 | Observation | 302083008 | Finding of Apgar score | SIM RS Tripat BBL (sheet 'INC BBL') | 1 |
+| 1183 | Observation | 276654001 | Congenital malformation | SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS MPH BBL, SIM RS Siaga Medika BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 10 |
+| 1184 | Procedure | 386412000 | Resuscitation of neonate | SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 9 |
+| 1185 | Observation | 116859006 | Transfusion of blood product | SIM RS Tripat PNC | 1 |
+| 1186 | Observation | 243826008 | Antenatal care status | SIM RS Narmada INC | 1 |
+| 1187 | Condition | 422587007 | Nausea | SIM RS Narmada INC (2x) | 1 |
+| 1188 | Observation | 420209000 | History of contraceptive usage | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 1189 | Observation | SP000644 | Komplikasi KB Sebelumnya | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 1190 | Observation | SP000645 | Alasan Berhenti KB | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 1191 | Condition | 56728002 | Chronic cervicitis | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 1192 | Observation | 9269-2 | Glasgow coma score total | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 1193 | Observation | 32750006 | Inspection | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 1194 | Observation | 424679001 | pH measurement, vaginal fluid | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 1195 | Procedure | 387672006 | Cardiotochogram | SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Goetoeng ANC | 3 |
+| 1196 | Observation | 251666009 | Cardiotochogram finding | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 1197 | Observation | 169876006 | Birth head circumference | SIM RS Narmada INC | 1 |
+| 1198 | Observation | 3941000175104 | Birth abdominal circumference | SIM RS Narmada INC | 1 |
+| 1199 | Observation | 3931000175105 | Birth chest circumference | SIM RS Narmada INC | 1 |
+| 1200 | Observation | 9272-6 | 1 minute Apgar Score | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
+| 1201 | Observation | 9274-2 | 5 minute Apgar Score | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL (2x), SIM RS Nirmala BBL (2x), SIM RS PKU BBL (2x) | 6 |
+| 1202 | Observation | 9271-8 | 10 minute Apgar Score | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
+| 1203 | Observation | 249278006 | Ability to pass urine | SIM RS Narmada INC | 1 |
+| 1204 | Observation | 276397000 | Has passed meconium | SIM RS Narmada INC | 1 |
+| 1205 | Condition | 1255917009 | Maternal perinatal care | SIM RS Narmada KIA | 1 |
+| 1206 | Observation | SP000683 | Tatalaksana Tindakan | SIM RS Panti Nugroho PNC, SIM RS Siaga Medika PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS PKU ANC | 14 |
+| 1207 | Observation | SP000684 | Tatalaksana Obat | SIM RS Panti Nugroho PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS PKU ANC | 13 |
+| 1208 | Condition | 199745000 | Complication occurring during labor and delivery | SIM RS Panti Nugroho PNC, SIM RS Ummu Hani INC, SIM RS MPH INC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala INC, SIM RS Nirmala PNC | 11 |
+| 1209 | Medication | 92000653 | Ferrous Fumarate 60 mg / Folic Acid 0,4 mg Tablet Salut Gula | SIM RS Panti Nugroho PNC, SIM RS Ummu Hani PNC, SIM RS PKU PNC, SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 7 |
+| 1210 | Procedure | ED000012 | Edukasi lainnya | SIM RS Panti Nugroho PNC, SIM RS Siaga Medika PNC, SIM RS PKU PNC, SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 7 |
+| 1211 | Observation | 395264002 | Product containing tenofovir | SIM RS Panti Nugroho PNC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala PNC, SIM RS PKU ANC | 9 |
+| 1212 | Procedure | PC000003 | Manajemen Terpadu Bayi Muda (MTBM) | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 1213 | Condition | E14 | Unspecified diabetes mellitus | SIM RS Panti Nugroho Diabetes Melitus, SIM RS MPH Diabetes Melitus, SIM RS Goetoeng Diabetes Melitus | 3 |
+| 1214 | Condition | I10 | Essential (primary) hypertension | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Hipertensi, SIM RS Goetoeng Hipertensi | 3 |
+| 1215 | ServiceRequest | 15220000 | Laboratory test | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
+| 1216 | Specimen | 123038009 | Specimen | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
+| 1217 | DiagnosticReport | 15220000 | Laboratory test | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
+| 1218 | Procedure | TK000028 | Diagnostic procedure | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 7 |
+| 1219 | Procedure | 277132007 | Therapeutic procedure | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
+| 1220 | ServiceRequest | 736286003 | Hypertension clinical management plan | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Hipertensi | 2 |
+| 1221 | Condition | I64 | Stroke, not specified as haemorrhage or infarction | SIM RS Panti Nugroho Stroke | 1 |
+| 1222 | Procedure | 80051000119107 | Stroke care management | SIM RS Panti Nugroho Stroke | 1 |
+| 1223 | ServiceRequest | 736251000 | Stroke care plan | SIM RS Panti Nugroho Stroke | 1 |
+| 1224 | Condition | 609496007 | Complication occurring during pregnancy | SIM RS Ummu Hani ANC, SIM RS MPH ANC, SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC | 6 |
+| 1225 | ServiceRequest | 185389009 | Follow-up visit | SIM RS MPH PNC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 3 |
+| 1226 | Observation | 20564-1 | Oxygen saturation in Blood | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Modul Neonatus | 3 |
+| 1227 | Procedure | 408989004 | Newborn care management | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Buku KIA 3 - PNC (2x) | 3 |
+| 1228 | Immunization | 787859002 | Vaccine product | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Buku KIA 4 - Cadre (2x), Kobo Buku KIA 5 - Vaksinatorku (4x) | 4 |
+| 1229 | ServiceRequest | 736284000 | Diabetes clinical management plan | SIM RS MPH Diabetes Melitus | 1 |
+| 1230 | Observation | SP000686 | Faktor Risiko Persalinan | SIM RS Siaga Medika INC | 1 |
+| 1231 | Condition | 38341003 | Hypertensive disorder, systemic arterial | SIM RS Siaga Medika INC | 1 |
+| 1232 | Procedure | SP000821 | Konsultasi Medis | SIM RS Goetoeng ANC (3x) | 1 |
+| 1233 | Procedure | 34608000 | Alanine aminotransferase measurement | SIM RS Goetoeng ANC | 1 |
+| 1234 | Procedure | 86228006 | Uric acid measurement | SIM RS Goetoeng ANC | 1 |
+| 1235 | Procedure | 70901006 | Creatinine measurement | SIM RS Goetoeng ANC | 1 |
+| 1236 | Procedure | 27171005 | Urinalysis | SIM RS Goetoeng ANC (2x) | 1 |
+| 1237 | Procedure | 105010007 | Urea measurement | SIM RS Goetoeng ANC | 1 |
+| 1238 | Procedure | 396550006 | Blood test | SIM RS Goetoeng ANC | 1 |
+| 1239 | Procedure | 45896001 | Aspartate aminotransferase measurement | SIM RS Goetoeng ANC | 1 |
+| 1240 | Procedure | 165566005 | Whole blood clotting time procedure | SIM RS Goetoeng ANC | 1 |
+| 1241 | Procedure | 40675008 | Serologic test for syphilis | SIM RS Goetoeng ANC | 1 |
+| 1242 | Procedure | 269826008 | ABO blood grouping | SIM RS Goetoeng ANC (2x) | 1 |
+| 1243 | Procedure | 104176001 | HIV antibody test | SIM RS Goetoeng ANC | 1 |
+| 1244 | Procedure | 72406003 | Bleeding time | SIM RS Goetoeng ANC | 1 |
+| 1245 | Procedure | 47758006 | Hepatitis B surface antigen measurement | SIM RS Goetoeng ANC | 1 |
+| 1246 | Procedure | 43396009 | Hemoglobin A1c measurement | SIM RS Goetoeng ANC | 1 |
+| 1247 | Procedure | 14740000 | Triglycerides measurement | SIM RS Goetoeng ANC | 1 |
+| 1248 | Procedure | 22644003 | Low density lipoprotein measurement | SIM RS Goetoeng ANC | 1 |
+| 1249 | Procedure | 17888004 | High density lipoprotein measurement | SIM RS Goetoeng ANC | 1 |
+| 1250 | Procedure | 121868005 | Total cholesterol measurement | SIM RS Goetoeng ANC | 1 |
+| 1251 | Procedure | 410136007 | Nursing coordination management | SIM RS Goetoeng ANC (2x) | 1 |
+| 1252 | Procedure | 410175003 | Dietary regime management | SIM RS Goetoeng ANC | 1 |
+| 1253 | Procedure | SP000824 | Tindakan Non Operatif Non Medis | SIM RS Goetoeng ANC (2x) | 1 |
+| 1254 | Procedure | 182810003 | Intensive care monitoring | SIM RS Goetoeng ANC (2x) | 1 |
+| 1255 | Procedure | 424029000 | Personal hygiene case management | SIM RS Goetoeng ANC (3x) | 1 |
+| 1256 | Procedure | 410188000 | Taking patient vital signs assessment | SIM RS Goetoeng ANC (2x) | 1 |
+| 1257 | Procedure | 237433000 | Breast care procedure | SIM RS Goetoeng ANC | 1 |
+| 1258 | Procedure | 386372009 | Nutrition management | SIM RS Goetoeng ANC | 1 |
+| 1259 | Procedure | 18949003 | Change of dressing | SIM RS Goetoeng ANC (2x) | 1 |
+| 1260 | Procedure | 57.94 | Insertion of indwelling urinary catheter | SIM RS Goetoeng ANC, SIM RS Goetoeng INC | 2 |
+| 1261 | Procedure | 38.93 | Venous catheterization, not elsewhere classified | SIM RS Goetoeng ANC (2x) | 1 |
+| 1262 | Procedure | 96.39 | Other transanal enema | SIM RS Goetoeng ANC | 1 |
+| 1263 | Procedure | 99.1 | Injection or infusion of therapeutic or prophylactic substance | SIM RS Goetoeng ANC (2x) | 1 |
+| 1264 | Procedure | SP000823 | Perawatan Luka Operasi | SIM RS Goetoeng ANC | 1 |
+| 1265 | Procedure | 386761002 | Local anesthesia | SIM RS Goetoeng ANC | 1 |
+| 1266 | Procedure | 69.7 | Insertion of intrauterine contraceptive device | SIM RS Goetoeng ANC, SIM RS Goetoeng INC (3x) | 2 |
+| 1267 | Procedure | SP000819 | Pemberian Anastesi Operatif Besar Khusus | SIM RS Goetoeng ANC | 1 |
+| 1268 | Procedure | SP000825 | Operatif Besar Khusus | SIM RS Goetoeng ANC | 1 |
+| 1269 | Procedure | SP000820 | Pengawasan Pre-Eklampsia Berat | SIM RS Goetoeng ANC | 1 |
+| 1270 | Procedure | 48403009 | Insertion of infusion pump | SIM RS Goetoeng ANC (2x) | 1 |
+| 1271 | Procedure | 43060002 | Intravenous injection | SIM RS Goetoeng ANC (3x) | 1 |
+| 1272 | Procedure | 313006001 | Doppler ultrasonography of fetal heart for heart sounds | SIM RS Goetoeng ANC | 1 |
+| 1273 | Procedure | 765172009 | Doppler ultrasound | SIM RS Goetoeng ANC | 1 |
+| 1274 | Procedure | 441689006 | Measurement of total hemoglobin concentration | SIM RS Goetoeng ANC | 1 |
+| 1275 | Procedure | 234083009 | Venous puncture | SIM RS Goetoeng ANC (2x) | 1 |
+| 1276 | Procedure | 133858001 | Preoperative procedure | SIM RS Goetoeng ANC | 1 |
+| 1277 | Procedure | 99.04 | Transfusion of packed cells | SIM RS Goetoeng ANC, SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (2x) | 3 |
+| 1278 | Procedure | 5447007 | Transfusion | SIM RS Goetoeng ANC | 1 |
+| 1279 | Procedure | 89.52 | Electrocardiogram | SIM RS Goetoeng ANC (2x), SIM RS Goetoeng INC (3x), SIM RS Goetoeng BBL (2x) | 3 |
+| 1280 | Procedure | 165745004 | Rhesus blood grouping | SIM RS Goetoeng ANC | 1 |
+| 1281 | Procedure | 386432004 | Shock management | SIM RS Goetoeng ANC | 1 |
+| 1282 | Procedure | 386219007 | Control of hemorrhage in postpartum uterus | SIM RS Goetoeng ANC | 1 |
+| 1283 | Procedure | 116859006 | Transfusion of blood product | SIM RS Goetoeng ANC | 1 |
+| 1284 | Procedure | 26758005 | Albumin measurement | SIM RS Goetoeng ANC | 1 |
+| 1285 | Procedure | 99.60 | Cardiopulmonary resuscitation, not otherwise specified | SIM RS Goetoeng ANC, SIM RS Goetoeng BBL (4x) | 2 |
+| 1286 | Procedure | 278297009 | Blood gas analysis | SIM RS Goetoeng ANC | 1 |
+| 1287 | Procedure | 96.07 | Insertion of other (naso-)gastric tube | SIM RS Goetoeng ANC | 1 |
+| 1288 | Procedure | 96.6 | Enteral infusion of concentrated nutritional substances | SIM RS Goetoeng ANC | 1 |
+| 1289 | Procedure | 173830003 | Gastric lavage | SIM RS Goetoeng ANC | 1 |
+| 1290 | Procedure | 57931004 | Puncture of artery | SIM RS Goetoeng ANC | 1 |
+| 1291 | Procedure | 51241000 | Control of hemorrhage | SIM RS Goetoeng ANC | 1 |
+| 1292 | Procedure | 97.37 | Removal of tracheostomy tube | SIM RS Goetoeng ANC | 1 |
+| 1293 | Procedure | SP000826 | Tindakan Non Medis | SIM RS Goetoeng ANC (2x) | 1 |
+| 1294 | Procedure | 276026009 | Fluid balance regulation | SIM RS Goetoeng ANC | 1 |
+| 1295 | Procedure | 104177005 | Electrolyte measurement | SIM RS Goetoeng ANC | 1 |
+| 1296 | Procedure | 87.44 | Routine chest x-ray, so described | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng BBL (13x) | 3 |
+| 1297 | Procedure | 96.04 | Insertion of endotracheal tube | SIM RS Goetoeng ANC, SIM RS Goetoeng BBL (5x) | 2 |
+| 1298 | Procedure | 226007004 | Post-surgical wound care | SIM RS Goetoeng ANC | 1 |
+| 1299 | Procedure | SP000827 | Pemasangan dan Monitoring Syringe Pump | SIM RS Goetoeng ANC | 1 |
+| 1300 | Procedure | SP000822 | Konsultasi Non Medis | SIM RS Goetoeng ANC | 1 |
+| 1301 | Procedure | 360362007 | Suture of laceration of perineum | SIM RS Goetoeng ANC | 1 |
+| 1302 | Procedure | 73.1 | Other surgical induction of labor | SIM RS Goetoeng ANC | 1 |
+| 1303 | Procedure | 309878003 | Exploration of uterine cavity | SIM RS Goetoeng ANC | 1 |
+| 1304 | Procedure | SP000818 | Pemasangan IUD/ Implan | SIM RS Goetoeng ANC | 1 |
+| 1305 | Observation | SP000815 | Jenis Kasus Pasien | SIM RS Goetoeng ANC, SIM RS Goetoeng PNC | 2 |
+| 1306 | Observation | 184061005 | Patient registration status | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 4 |
+| 1307 | Condition | O61.0 | Failed medical induction of labour | SIM RS Goetoeng INC (2x) | 1 |
+| 1308 | Condition | O42 | Premature rupture of membranes | SIM RS Goetoeng INC (2x) | 1 |
+| 1309 | Procedure | 74.4 | Cesarean section of other specified type | SIM RS Goetoeng INC (2x) | 1 |
+| 1310 | Procedure | 73.4 | Medical induction of labor | SIM RS Goetoeng INC (2x) | 1 |
+| 1311 | Procedure | 90.59 | Microscopic examination of blood, Other microscopic examination | SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (4x) | 2 |
+| 1312 | Procedure | 75.32 | Fetal EKG (scalp) | SIM RS Goetoeng INC (2x) | 1 |
+| 1313 | Procedure | 91.39 | Microscopic examination of specimen from bladder, urethra, prostate,seminal vesicle, perivesical tissue, and of urine and semen, Other microscopic examination | SIM RS Goetoeng INC | 1 |
+| 1314 | Procedure | 66.39 | Other bilateral destruction or occlusion of fallopian tubes | SIM RS Goetoeng INC (2x) | 1 |
+| 1315 | Procedure | 90.52 | Microscopic examination of blood, Culture | SIM RS Goetoeng INC (2x) | 1 |
+| 1316 | Procedure | 88.09 | Other soft tissue x-ray of abdominal wall | SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (8x) | 2 |
+| 1317 | Procedure | 97.71 | Removal of intrauterine contraceptive device | SIM RS Goetoeng INC (3x) | 1 |
+| 1318 | Procedure | 65.29 | Other local excision or destruction of ovary | SIM RS Goetoeng INC (2x) | 1 |
+| 1319 | Procedure | 69.02 | Dilation and curettage following delivery or abortion | SIM RS Goetoeng INC (2x) | 1 |
+| 1320 | Procedure | 70.79 | Other repair of vagina | SIM RS Goetoeng INC | 1 |
+| 1321 | Procedure | 75.69 | Repair of other current obstetric laceration | SIM RS Goetoeng INC (3x) | 1 |
+| 1322 | Procedure | 75.51 | Repair of current obstetric laceration of cervix | SIM RS Goetoeng INC (2x) | 1 |
+| 1323 | Procedure | 90.95 | Microscopic examination of specimen from lower gastrointestinal tract and of stool, Toxicology | SIM RS Goetoeng INC | 1 |
+| 1324 | Procedure | 91.3 | Microscopic examination of specimen from bladder, urethra, prostate,seminal vesicle, perivesical tissue, and of urine and semen | SIM RS Goetoeng INC | 1 |
+| 1325 | Procedure | 73.6 | Episiotomy | SIM RS Goetoeng INC | 1 |
+| 1326 | Procedure | 72.79 | Other vacuum extraction | SIM RS Goetoeng INC | 1 |
+| 1327 | Procedure | 75.92 | Evacuation of other hematoma of vulva or vagina | SIM RS Goetoeng INC | 1 |
+| 1328 | Condition | 268910001 | Patient's condition improved | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
+| 1329 | Observation | 183797002 | Duration of inpatient stay | SIM RS Goetoeng INC, SIM RS Goetoeng BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 6 |
+| 1330 | Observation | SP000811 | Jalur Masuk Rawat Inap | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
+| 1331 | Condition | P22.0 | Respiratory distress syndrome of newborn | SIM RS Goetoeng BBL (2x) | 1 |
+| 1332 | Condition | P23.9 | Congenital pneumonia, unspecified | SIM RS Goetoeng BBL (2x) | 1 |
+| 1333 | Procedure | 96.05 | Other intubation of respiratory tract | SIM RS Goetoeng BBL (2x) | 1 |
+| 1334 | Procedure | 90.41 | Microscopic examination of specimen from trachea, bronchus, pleura,lung,and other thoracic specimen, and of sputum, Bacterial smear | SIM RS Goetoeng BBL (2x) | 1 |
+| 1335 | Procedure | 93.90 | Non-invasive mechanical ventilation | SIM RS Goetoeng BBL (5x) | 1 |
+| 1336 | Procedure | 96.71 | Continuous invasive mechanical ventilation for less than 96 consecutive hours | SIM RS Goetoeng BBL (3x) | 1 |
+| 1337 | Procedure | 96.72 | Continuous invasive mechanical ventilation for 96 consecutive hours or more | SIM RS Goetoeng BBL (2x) | 1 |
+| 1338 | Observation | SP000757 | Status Kependudukan (Khusus Papua) | SISMAL Regmal 1 | 1 |
+| 1339 | Observation | SP000760 | Pasien Beralamat (KTP) Diluar Wilayah | SISMAL Regmal 1 | 1 |
+| 1340 | Observation | 418775008 | Finding method | SISMAL Regmal 1 | 1 |
+| 1341 | Observation | 365690003 | Finding of presence of organism | SISMAL Regmal 1 | 1 |
+| 1342 | Condition | B54 | Unspecified malaria | SISMAL Validasi Indigenous | 1 |
+| 1343 | Procedure | 225368008 | Contact tracing | SISMAL Validasi Indigenous | 1 |
+| 1344 | Observation | 409496000 | Mode of transmission | SISMAL Validasi Indigenous | 1 |
+| 1345 | Observation | SP000740 | Kategori Wilayah Penularan | SISMAL Validasi Indigenous | 1 |
+| 1346 | Observation | 39007-0 | Hepatitis B virus e Ag [Presence] in Specimen | SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC | 4 |
+| 1347 | Observation | 57074-7 | Labor and delivery process Narrative | SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Buku KIA 2 - Luaran Kehamilan | 4 |
+| 1348 | Observation | 12729009 | Prolonged rupture of membranes | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1349 | Observation | 168092006 | Amniotic fluid -meconium stain | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1350 | Observation | 130955003 | Fetal distress | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1351 | Observation | 415105001 | Placental abruption | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1352 | Observation | 206376005 | Neonatal sepsis | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1353 | Observation | 392230005 | Catheterization of vein | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1354 | Observation | 40617009 | Artificial ventilation | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1355 | Observation | 281789004 | Antibiotic therapy | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1356 | Observation | 305351004 | Admission to intensive care unit | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1357 | Observation | 1023001 | Apnea | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1358 | Observation | 67909005 | Chest wall retraction | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1359 | Observation | 248568003 | Nasal flaring | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1360 | Observation | 62085005 | Grunting respiration | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1361 | Observation | 3415004 | Cyanosis | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1362 | Observation | 214264003 | Lethargy | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1363 | Observation | 247905005 | Lack of spontaneous movement | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1364 | Observation | 835279003 | Decreased reflex | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1365 | Observation | 95631006 | Neonatal drowsiness | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1366 | Observation | 103019006 | Bulging fontanelle | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1367 | Observation | 65668001 | Otorrhea | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1368 | Observation | 239095007 | Omphalitis | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1369 | Observation | 271760008 | Pustule | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1370 | Observation | 18165001 | Jaundice | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1371 | Observation | 364826005 | Finding related to ability to perform breastfeeding | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1372 | Observation | 26499-4 | Neutrophils [#/volume] in Blood | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1373 | Observation | 30341-2 | Erythrocyte [Sedimentation Rate] in Blood | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1374 | Observation | 33959-8 | Procalcitonin [Mass/volume] in Serum or Plasma | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1375 | Observation | 1988-5 | C reactive protein [Mass/volume] in Serum or Plasma | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1376 | Observation | 11337-3 | History of Hospitalization | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1377 | Observation | 11347-2 | History of Outpatient visits | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1378 | Observation | 8690-0 | History of Surgical procedures | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 1379 | Condition | B19 | Unspecified viral hepatitis | SIM RS MPH Hepatitis (2x), SIM RS Ummu Hani Hepatitis (2x), SIM RS PKU Hepatitis (2x), SIM RS Siaga Medika Hepatitis (2x) | 4 |
+| 1380 | ServiceRequest | 1285318003 | Viral hepatitis disease management program | SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 4 |
+| 1381 | DocumentReference | SP000732 | Buku KIA | Kobo Modul INC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 5 - Vaksinatorku | 3 |
+| 1382 | Observation | SP000755 | Apakah Ibu pernah melakukan pemeriksaan kehamilan ke Faskes? | Kobo Modul INC | 1 |
+| 1383 | Observation | 75204-8 | Prenatal care indicator [CDC.CS] | Kobo Modul INC | 1 |
+| 1384 | Observation | 63963-3 | Date of end of pregnancy | Kobo Modul INC, Kobo Buku KIA 2 - Luaran Kehamilan | 2 |
+| 1385 | ServiceRequest | 736282001 | Neonatal critical care plan | Kobo Modul Neonatus, Kobo Buku KIA 3 - PNC | 2 |
+| 1386 | Observation | 871562009 | Detection of severe acute respiratory syndrome coronavirus 2 | Kobo Modul PNC | 1 |
+| 1387 | QuestionnaireResponse | https://fhir.kemkes.go.id/sp/Questionnaire/Q0003 | – | Kobo Modul PNC | 1 |
+| 1388 | Observation | SP000140 | Memberikan Nasihat PNC | Kobo Modul PNC | 1 |
+| 1389 | Observation | SP000395 | Pendaftaran Pertama Formulir KoBo | Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre | 3 |
+| 1390 | Observation | 29298-7 | Reason for visit | Kobo Buku KIA 1 - ANC | 1 |
+| 1391 | Condition | 77386006 | Pregnancy | Kobo Buku KIA 1 - ANC | 1 |
+| 1392 | Condition | 289567003 | Vaginal discharge problem | Kobo Buku KIA 1 - ANC | 1 |
+| 1393 | Observation | SP000416 | Tahun Hamil | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 1394 | Observation | 161744009 | Past pregnancy history of miscarriage | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 1395 | Observation | SP000417 | Riwayat Penolong Persalinan Sebelumnya | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 1396 | Observation | 252112002 | Number of stillbirths | Kobo Buku KIA 1 - ANC | 1 |
+| 1397 | Observation | 473011001 | Allergic condition | Kobo Buku KIA 1 - ANC | 1 |
+| 1398 | Observation | 106203-3 | Allergy intolerance list | Kobo Buku KIA 1 - ANC | 1 |
+| 1399 | Procedure | 161615003 | History of surgery | Kobo Buku KIA 1 - ANC | 1 |
+| 1400 | Condition | 472968007 | History of autoimmune disorder of endocrine system | Kobo Buku KIA 1 - ANC | 1 |
+| 1401 | Observation | 74964007 | Other | Kobo Buku KIA 1 - ANC | 1 |
+| 1402 | Immunization | VG213 | COVID-19 | Kobo Buku KIA 1 - ANC | 1 |
+| 1403 | Observation | SP000422 | Status Imunisasi Tetanus | Kobo Buku KIA 1 - ANC | 1 |
+| 1404 | MedicationStatement | SP000124 | Obat anti malaria | Kobo Buku KIA 1 - ANC | 1 |
+| 1405 | Observation | 1208604004 | Caffeine intake | Kobo Buku KIA 1 - ANC | 1 |
+| 1406 | Observation | 365980008 | Finding of tobacco use and exposure | Kobo Buku KIA 1 - ANC | 1 |
+| 1407 | Observation | 1237409004 | Uses condom as protection for sex | Kobo Buku KIA 1 - ANC | 1 |
+| 1408 | Procedure | 428211000124100 | Assessment of substance use | Kobo Buku KIA 1 - ANC | 1 |
+| 1409 | Observation | SP000427 | Konsumsi Alkohol atau Obat-Obatan Terlarang | Kobo Buku KIA 1 - ANC | 1 |
+| 1410 | Condition | 16932000 | Nausea and vomiting | Kobo Buku KIA 1 - ANC | 1 |
+| 1411 | Observation | 423066003 | Finding of mouth region | Kobo Buku KIA 1 - ANC | 1 |
+| 1412 | Observation | 11412-4 | Physical findings of Respiratory system Narrative | Kobo Buku KIA 1 - ANC | 1 |
+| 1413 | Observation | 10193-1 | Physical findings of Breasts Narrative | Kobo Buku KIA 1 - ANC | 1 |
+| 1414 | Procedure | 113023007 | Examination of vagina | Kobo Buku KIA 1 - ANC | 1 |
+| 1415 | Observation | 177194007 | Manual dilation of cervix | Kobo Buku KIA 1 - ANC | 1 |
+| 1416 | Observation | SP000433 | Usia Kehamilan Saat Pengukuran Tinggi Fundus Uteri | Kobo Buku KIA 1 - ANC | 1 |
+| 1417 | Observation | 32279003 | Fetal movement finding | Kobo Buku KIA 1 - ANC | 1 |
+| 1418 | Observation | 364619008 | Measure of fetal movement | Kobo Buku KIA 1 - ANC | 1 |
+| 1419 | Observation | 88.78 | Diagnostic ultrasound of gravid uterus | Kobo Buku KIA 1 - ANC | 1 |
+| 1420 | Observation | 11878-6 | Number of fetuses by US | Kobo Buku KIA 1 - ANC | 1 |
+| 1421 | Observation | SP000673 | Letak kantong kehamilan | Kobo Buku KIA 1 - ANC | 1 |
+| 1422 | Observation | 11615-2 | Fetal Heart Activity US | Kobo Buku KIA 1 - ANC | 1 |
+| 1423 | Observation | 11877-8 | Fetal presentation US | Kobo Buku KIA 1 - ANC | 1 |
+| 1424 | Observation | 11948-7 | Fetal Heart rate US | Kobo Buku KIA 1 - ANC | 1 |
+| 1425 | Observation | 77012006 | Amniotic fluid | Kobo Buku KIA 1 - ANC | 1 |
+| 1426 | Observation | 78067005 | Placental structure | Kobo Buku KIA 1 - ANC | 1 |
+| 1427 | Observation | 11832-3 | Fetal Amniotic fluid space Maximum diameter largest pocket US | Kobo Buku KIA 1 - ANC | 1 |
+| 1428 | Observation | 425551008 | Antenatal ultrasound scan for possible abnormality | Kobo Buku KIA 1 - ANC | 1 |
+| 1429 | Observation | ANC.B9.DE60 | Hepatitis B test conducted | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 1430 | Observation | 712853001 | Antenatal screening for viral hepatitis type B | Kobo Buku KIA 1 - ANC | 1 |
+| 1431 | Observation | ANC.B9.DE96 | Syphilis test conducted | Kobo Buku KIA 1 - ANC | 1 |
+| 1432 | Observation | 169698000 | Antenatal syphilis screening | Kobo Buku KIA 1 - ANC | 1 |
+| 1433 | Observation | 117010004 | Urine culture | Kobo Buku KIA 1 - ANC | 1 |
+| 1434 | Observation | 5809-9 | Reducing substances [Presence] in Urine | Kobo Buku KIA 1 - ANC | 1 |
+| 1435 | Observation | SP000670 | Hasil Tes HIV Pasangan | Kobo Buku KIA 1 - ANC | 1 |
+| 1436 | Observation | ANC.B9.DE159 | Blood glucose test conducted | Kobo Buku KIA 1 - ANC | 1 |
+| 1437 | Observation | 1268646002 | Gestational diabetes mellitus screening | Kobo Buku KIA 1 - ANC | 1 |
+| 1438 | Procedure | 409073007 | Education | Kobo Buku KIA 1 - ANC | 1 |
+| 1439 | Procedure | 103693007 | Diagnostic procedure | Kobo Buku KIA 1 - ANC | 1 |
+| 1440 | Procedure | 182832007 | Procedure related to management of drug administration | Kobo Buku KIA 1 - ANC | 1 |
+| 1441 | Procedure | 409011003 | Antenatal care management | Kobo Buku KIA 1 - ANC | 1 |
+| 1442 | Observation | 11638-4 | [#] Births.still living | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 1443 | Observation | 79192-1 | Maternal pregnancy information Narrative | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 1444 | Observation | 302079008 | Finding of state at birth | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 1445 | Observation | 310506006 | Reason for termination of pregnancy | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 1446 | Procedure | 69.0 | Dilation and curettage of uterus | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 1447 | Observation | SP000127 | Tatalaksana Komplikasi Persalinan | Kobo Buku KIA 3 - PNC | 1 |
+| 1448 | Condition | 211063003 | Infected abrasion of perineum | Kobo Buku KIA 3 - PNC | 1 |
+| 1449 | Observation | SP000381 | Tatalaksana Komplikasi Infeksi | Kobo Buku KIA 3 - PNC | 1 |
+| 1450 | Observation | SP000382 | Tatalaksana Komplikasi Mastitis | Kobo Buku KIA 3 - PNC | 1 |
+| 1451 | Observation | SP000384 | Keadaan Ibu Saat Pulang | Kobo Buku KIA 3 - PNC | 1 |
+| 1452 | Observation | 86653-3 | Reason for no birth control use - Reported --at exit | Kobo Buku KIA 3 - PNC | 1 |
+| 1453 | Condition | 102500002 | Good neonatal condition at birth | Kobo Buku KIA 3 - PNC | 1 |
+| 1454 | Observation | 249229001 | Finding of umbilical stump | Kobo Buku KIA 3 - PNC | 1 |
+| 1455 | Observation | 8338-6 | Body weight Measured --ante partum | Kobo Buku KIA 4 - Cadre | 1 |
+| 1456 | Observation | OC000164 | Jumlah kapsul vitamin A yang diberikan | Kobo Buku KIA 4 - Cadre | 1 |
+| 1457 | Observation | SP000647 | Mendapatkan makanan tambahan | Kobo Buku KIA 4 - Cadre | 1 |
+| 1458 | Observation | 365856005 | Screening finding | Kobo Buku KIA 4 - Cadre | 1 |
+| 1459 | Immunization | VG88 | FLU | Kobo Buku KIA 4 - Cadre | 1 |
+| 1460 | Immunization | VG21 | VARICELLA | Kobo Buku KIA 4 - Cadre | 1 |
+| 1461 | Immunization | VG85 | HepA | Kobo Buku KIA 4 - Cadre | 1 |
+| 1462 | Immunization | VG91 | TYPHOID | Kobo Buku KIA 4 - Cadre | 1 |
+| 1463 | Immunization | VG107 | DTAP | Kobo Buku KIA 4 - Cadre | 1 |
+| 1464 | Immunization | VG17 | HIB | Kobo Buku KIA 4 - Cadre | 1 |
+| 1465 | Condition | Z26.9 | Need for immunization against unspecified infectious disease | Kobo Buku KIA 5 - Vaksinatorku | 1 |
+| 1466 | Observation | 89009-5 | Encounter location [Type] | Kobo Neonatus Outcome v2 | 1 |
+| 1467 | Observation | SP001121 | Kepemilikan Nomor Telepon | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 1468 | Observation | 248982007 | Pregnancy, childbirth and puerperium finding | Kobo Neonatus Outcome v2 | 1 |
+| 1469 | Consent | SP001123 | Intervensi SPHERES | Kobo Neonatus Outcome v2 | 1 |
+| 1470 | QuestionnaireResponse | https://fhir.kemkes.go.id/sp/Questionnaire/Q00067 | – | Kobo Neonatus Outcome v2 | 1 |
+| 1471 | Observation | 21842-0 | Birthplace | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 1472 | Observation | 364586004 | State at birth | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 1473 | Observation | 427390007 | History of hepatitis B vaccination | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 1474 | Observation | SP001133 | Pernah diperiksa di fasilitas kesehatan | Kobo Neonatus Outcome v2 (6x) | 1 |
+| 1475 | Media | – | – | Kobo Neonatus Outcome v2 (2x) | 1 |
 
 Variabel dictionary / BQ per payload: lihat `output/<form>.md` (link di [`output.md`](output.md)).

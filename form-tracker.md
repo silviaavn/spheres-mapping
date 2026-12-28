@@ -2,9 +2,9 @@
 
 Versi editable (sumber utama): Sheet [Daftar Sumber Data Puskesmas - Mapping FHIR](https://claude.ai/artifact/HRNvr5haWkiSyVHUVakRgj). File ini salinan dari Sheet. Status review di-update di Sheet **dan** di file ini setiap form selesai (lihat `aturan.md`, checklist langkah 6).
 
-Angka code per form diperbarui 2026-11-25 (aturan hitung baru: code SP custom di path coded mana pun, dataAbsentReason, path QuestionnaireResponse valid; path disamakan ke FHIR R4). Total non-unik 7344 payload / 19546 code (Informed Consent #78 dan Master Data tidak masuk total form). Pada 2026-11-26 pembeda payload diperluas (QuestionnaireResponse per kuesioner, CarePlan per `CarePlan.title`, Medication/MedicationStatement/Composition/Consent/DocumentReference per code) dan akhiran `.0` dihapus dari kolom Code (7136 sel); angka per form tidak berubah, **total unik jadi 1458 payload / 3952 code** (rincian per resource: `output.md`).
+Angka code per form diperbarui 2026-11-25 (aturan hitung baru: code SP custom di path coded mana pun, dataAbsentReason, path QuestionnaireResponse valid; path disamakan ke FHIR R4). Total non-unik 7344 payload / 19546 code (Informed Consent #78 dan Master Data tidak masuk total form). Pada 2026-11-26 pembeda payload diperluas (QuestionnaireResponse per kuesioner, CarePlan per `CarePlan.title`, Medication/MedicationStatement/Composition/Consent/DocumentReference per code) dan akhiran `.0` dihapus dari kolom Code (7136 sel); angka per form tidak berubah, **total unik jadi 1458 payload / 3952 code** (rincian per resource: `output.md`). Pada 2026-12-28 ditambah 2 form SIGA (#300–301): total non-unik 7376 payload / 19620 code, **total unik 1475 payload / 3998 code**.
 
-Total: 254 laporan · Masih diperlukan: 235 · Dimapping ke FHIR: 227 · Sudah direview: 8
+Total: 256 laporan · Masih diperlukan: 237 · Dimapping ke FHIR: 229 · Sudah direview: 8
 
 ⚠️ = payload dan code sudah dihitung, tapi **belum ada comprehensive review** (belum ada daftar variabel BQ, file mentah, atau pembahasan dengan tim). Tidak dihitung di "Sudah direview". Kolom Catatan di Sheet (G73, G74) berisi catatan yang sama. Saat ini:
 
@@ -171,6 +171,8 @@ Total: 254 laporan · Masih diperlukan: 235 · Dimapping ke FHIR: 227 · Sudah d
 | 297 | SKI - Sahabat Sehat Household Survey | 14 / 102 |
 | 298 | SKI - Individu Bagian B (Penyakit) | 12 / 62 |
 | 299 | SKI - Kesehatan Bayi Balita | 5 / 4 |
+| 300 | SIGA - Rekap Keluarga | 16 / 44 |
+| 301 | SIGA - Pelayanan KB | 16 / 30 |
 
 Lihat `revisi.md` bagian ePuskesmas (asumsi EA1–EA10) dan bagian Tumbuh Kembang tambahan (EB1–EB6) dan MPDN (asumsi MA1–MA10, temuan MG/MB/MI), dan SiGizi (17 form, asumsi/temuan SG1–SG14). Kolom Status review di Sheet perlu disamakan (belum diubah di Sheet, termasuk #43, #44, #46–#49, #74, #77, #78 yang baru ⚠️).
 
@@ -191,6 +193,8 @@ Form CKG punya beberapa versi dictionary. **Versi terbaru dipakai** (di tabel �
 | 48 | CKG Lansia | 2025 | `CKG Lansia 2025` | 80 / 361 |  |
 
 SISMAL (Malaria): hanya form yang punya mapping yang dicatat di tracker (#64, #275); jenis form SISMAL lain tidak dimasukkan.
+
+Baris #300–301 = form SIGA Rekap Keluarga dan Pelayanan KB (2 CSV PHDT), ditambahkan 2026-12-28 (nomor lanjut dari #299; berbeda dari #126–127 SIGA Balita BKB).
 
 Baris #297–299 = form SKI (`PHDT_Data_SKI.xlsx`), nomor saya pilih sendiri, perlu ditambahkan manual di Google Sheet. Baris #284–290 = sheet KuApps BidanKu di luar PYD (Tambah Pasien dst.), ditambahkan 2026-11-25 (nomor lanjut dari #283; di Google Sheet perlu ditambahkan manual).
 
@@ -454,3 +458,5 @@ Catatan: Balita v2 = `Sheet9` adalah asumsi (perlu konfirmasi). Lansia 27 April 
 | 297 | SKI - Sahabat Sehat Household Survey | ✅ | ✅ | ⚠️ belum comprehensive review |  |  |
 | 298 | SKI - Individu Bagian B (Penyakit) | ✅ | ✅ | ⚠️ belum comprehensive review |  |  |
 | 299 | SKI - Kesehatan Bayi Balita | ✅ | ✅ | ⚠️ belum comprehensive review |  |  |
+| 300 | SIGA - Rekap Keluarga | ✅ | ✅ | ⚠️ belum comprehensive review |  |  |
+| 301 | SIGA - Pelayanan KB | ✅ | ✅ | ⚠️ belum comprehensive review |  |  |

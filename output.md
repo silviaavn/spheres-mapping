@@ -1,6 +1,6 @@
 # Output Hitungan Payload & Code — Form Kobo & PHDT
 
-Terakhir diperbarui: 2026-11-25
+Terakhir diperbarui: 2026-12-28
 Aturan hitung: lihat [`aturan.md`](aturan.md) · Temuan & catatan pipeline: [`revisi.md`](revisi.md)
 Form yang sudah dihitung (detail per form, bisa ditelusuri per baris):
 - **Master Data (Prerequisite)** → [`output/master-data-prerequisite.md`](output/master-data-prerequisite.md) (sumber: [`mapping/phdt-data-dictionary-master-data-prerequisite.csv`](mapping/phdt-data-dictionary-master-data-prerequisite.csv); 15 kode custom SP untuk Organization.type dan PractitionerRole.code/specialty dari master SPHERES Custom Value Set; tidak ada baris tracker)
@@ -87,6 +87,8 @@ Form yang sudah dihitung (detail per form, bisa ditelusuri per baris):
 - **SKI - Sahabat Sehat Household Survey** (tracker #297) → [`output/ski-household-survey.md`](output/ski-household-survey.md) (sumber: [`mapping/phdt-data-dictionary-ski-household-survey.csv`](mapping/phdt-data-dictionary-ski-household-survey.csv), sheet `Sahabat Sehat Household Survey` di `PHDT_Data_SKI.xlsx`, ⚠️ belum comprehensive review)
 - **SKI - Individu Bagian B (Penyakit)** (tracker #298) → [`output/ski-individu-penyakit.md`](output/ski-individu-penyakit.md) (sumber: [`mapping/phdt-data-dictionary-ski-individu-penyakit.csv`](mapping/phdt-data-dictionary-ski-individu-penyakit.csv), sheet `FIX_SKI Individu_Bagian B`, ⚠️ belum comprehensive review)
 - **SKI - Kesehatan Bayi Balita** (tracker #299) → [`output/ski-bayi-balita.md`](output/ski-bayi-balita.md) (sumber: [`mapping/phdt-data-dictionary-ski-bayi-balita.csv`](mapping/phdt-data-dictionary-ski-bayi-balita.csv), sheet `Kesehatan Bayi Balita`, ⚠️ belum comprehensive review)
+- **SIGA Rekap Keluarga** (tracker #300) → [`output/siga-rekap-keluarga.md`](output/siga-rekap-keluarga.md) (sumber: [`mapping/phdt-data-dictionary-siga-rekap-keluarga.csv`](mapping/phdt-data-dictionary-siga-rekap-keluarga.csv), file `PHDT_Data_Dictionary_-_SIGA_-_Rekap_Keluarga.csv`, ⚠️ belum comprehensive review)
+- **SIGA Pelayanan KB** (tracker #301) → [`output/siga-pelayanan-kb.md`](output/siga-pelayanan-kb.md) (sumber: [`mapping/phdt-data-dictionary-siga-pelayanan-kb.csv`](mapping/phdt-data-dictionary-siga-pelayanan-kb.csv), file `PHDT_Data_Dictionary_-_SIGA_-_Pelayanan_KB.csv`, ⚠️ belum comprehensive review)
 - **SIM RS - Tripat ANC** (tracker #228) → [`output/rs-tripat-anc.md`](output/rs-tripat-anc.md) (sumber: [`mapping/phdt-data-dictionary-rs-tripat-anc.csv`](mapping/phdt-data-dictionary-rs-tripat-anc.csv), sheet `Mapping ANC Tripat` di `PHDT_Data_Rumah_Sakit.xlsx`, ⚠️ belum comprehensive review)
 - **SIM RS - Tripat BBL (sheet 'INC BBL')** (tracker #231) → [`output/rs-tripat-bbl.md`](output/rs-tripat-bbl.md) (sumber: [`mapping/phdt-data-dictionary-rs-tripat-bbl.csv`](mapping/phdt-data-dictionary-rs-tripat-bbl.csv), sheet `Mapping INC BBL Tripat` di `PHDT_Data_Rumah_Sakit.xlsx`, ⚠️ belum comprehensive review)
 - **SIM RS - Tripat PNC** (tracker #230) → [`output/rs-tripat-pnc.md`](output/rs-tripat-pnc.md) (sumber: [`mapping/phdt-data-dictionary-rs-tripat-pnc.csv`](mapping/phdt-data-dictionary-rs-tripat-pnc.csv), sheet `Mapping PNC Tripat` di `PHDT_Data_Rumah_Sakit.xlsx`, ⚠️ belum comprehensive review)
@@ -284,6 +286,8 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | SKI - Sahabat Sehat Household Survey | 58 | 14 | 102 | 44 |
 | SKI - Individu Bagian B (Penyakit) | 55 | 12 | 62 | 31 |
 | SKI - Kesehatan Bayi Balita | 70 | 5 | 4 | 4 |
+| SIGA Rekap Keluarga | 34 | 16 | 44 | 11 |
+| SIGA Pelayanan KB | 24 | 16 | 30 | 12 |
 | SiGizi Balita BNBA | 33 | 24 | 50 | 10 |
 | SiGizi Balita Vitamin A | 14 | 22 | 51 | 9 |
 | SiGizi Balita Mendapat PMT 2024 | 30 | 15 | 45 | 14 |
@@ -368,17 +372,17 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | Kobo Neonatus Outcome v2 | 208 | 89 | 276 | 52 |
 | Kobo DDTK | 20 | 11 | 10 | 0 |
 | Master Data (Prerequisite) | 84 | 0 | 84 | 84 |
-| **Total (non-unik)** | **11085** | **7344** | **19546** | **2908** |
-| **Total unik** | – | **1458** | **3952** | **1082** |
-| Selisih (dipakai ulang) | – | 5886 | 15594 | 1826 |
+| **Total (non-unik)** | **11143** | **7376** | **19620** | **2931** |
+| **Total unik** | – | **1475** | **3998** | **1103** |
+| Selisih (dipakai ulang) | – | 5901 | 15622 | 1828 |
 
 | CodeSystem | Jumlah |
 |---|---|
-| http://snomed.info/sct | 1434 |
-| http://terminology.kemkes.go.id/sp | 1073 |
-| http://loinc.org | 501 |
+| http://snomed.info/sct | 1443 |
+| http://terminology.kemkes.go.id/sp | 1094 |
+| http://loinc.org | 508 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term | 337 |
-| http://hl7.org/fhir/sid/icd-10 | 120 |
+| http://hl7.org/fhir/sid/icd-10 | 121 |
 |  | 83 |
 | http://terminology.kemkes.go.id | 61 |
 | http://hl7.org/fhir/sid/icd-9-cm | 53 |
@@ -393,14 +397,15 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | http://terminology.kemkes.go.id/CodeSystem/icd-10-pm | 13 |
 | http://terminology.hl7.org/CodeSystem/data-absent-reason | 10 |
 | http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation | 10 |
+| http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | 9 |
 | http://terminology.kemkes.go.id/CodeSystem/location-type | 7 |
 | http://terminology.kemkes.go.id/CodeSystem/episodeofcare/ANC | 7 |
 | https://loinc.org | 7 |
 | http://sys-ids.kemkes.go.id/kf | 7 |
-| http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | 7 |
 | http://terminology.hl7.org/CodeSystem/admit-source | 6 |
 | http://terminology.kemkes.go.id/CodeSystem/organization-type/sp | 6 |
 | http://terminology.kemkes.go.id/CodeSystem/episodeofcare-type | 5 |
+| https://fhir.kemkes.go.id/id/siga | 4 |
 | http://terminology.kemkes.go.id/CodeSystem/organization-ownership | 3 |
 | http://terminology.kemkes.go.id/CodeSystem/composition-type | 3 |
 | hhttp://terminology.kemkes.go.id/CodeSystem/organization-type | 3 |
@@ -408,6 +413,7 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | http://terminology.kemkes.go.id/CodeSystem/tb-case-definition | 2 |
 | https://terminology.kemkes.go.id/CodeSystem/episodeofcare-type | 2 |
 | http://hl7.org/fhir/administrative-gender | 2 |
+| http://terminology.hl7.org/CodeSystem/v3-RoleCode | 2 |
 | http://terminology.kemkes.go.id/CodeSystem/data-absent-reason | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/kptl | 1 |
 | http://terminology.hl7. org/CodeSystem/admit -source | 1 |
@@ -423,7 +429,7 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | https://www.ncbi.nlm.nih.gov/gene | 1 |
 | Viral Consensus Genome Sequence | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term" | 1 |
-| **Total** | **3952** |
+| **Total** | **3998** |
 
 ---
 
@@ -433,11 +439,11 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 
 | CodeSystem | Jumlah |
 |---|---|
-| http://snomed.info/sct | 1434 |
-| http://terminology.kemkes.go.id/sp | 1073 |
-| http://loinc.org | 501 |
+| http://snomed.info/sct | 1443 |
+| http://terminology.kemkes.go.id/sp | 1094 |
+| http://loinc.org | 508 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term | 337 |
-| http://hl7.org/fhir/sid/icd-10 | 120 |
+| http://hl7.org/fhir/sid/icd-10 | 121 |
 |  | 83 |
 | http://terminology.kemkes.go.id | 61 |
 | http://hl7.org/fhir/sid/icd-9-cm | 53 |
@@ -452,14 +458,15 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 | http://terminology.kemkes.go.id/CodeSystem/icd-10-pm | 13 |
 | http://terminology.hl7.org/CodeSystem/data-absent-reason | 10 |
 | http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation | 10 |
+| http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | 9 |
 | http://terminology.kemkes.go.id/CodeSystem/location-type | 7 |
 | http://terminology.kemkes.go.id/CodeSystem/episodeofcare/ANC | 7 |
 | https://loinc.org | 7 |
 | http://sys-ids.kemkes.go.id/kf | 7 |
-| http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | 7 |
 | http://terminology.hl7.org/CodeSystem/admit-source | 6 |
 | http://terminology.kemkes.go.id/CodeSystem/organization-type/sp | 6 |
 | http://terminology.kemkes.go.id/CodeSystem/episodeofcare-type | 5 |
+| https://fhir.kemkes.go.id/id/siga | 4 |
 | http://terminology.kemkes.go.id/CodeSystem/organization-ownership | 3 |
 | http://terminology.kemkes.go.id/CodeSystem/composition-type | 3 |
 | hhttp://terminology.kemkes.go.id/CodeSystem/organization-type | 3 |
@@ -467,6 +474,7 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 | http://terminology.kemkes.go.id/CodeSystem/tb-case-definition | 2 |
 | https://terminology.kemkes.go.id/CodeSystem/episodeofcare-type | 2 |
 | http://hl7.org/fhir/administrative-gender | 2 |
+| http://terminology.hl7.org/CodeSystem/v3-RoleCode | 2 |
 | http://terminology.kemkes.go.id/CodeSystem/data-absent-reason | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/kptl | 1 |
 | http://terminology.hl7. org/CodeSystem/admit -source | 1 |
@@ -482,7 +490,7 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 | https://www.ncbi.nlm.nih.gov/gene | 1 |
 | Viral Consensus Genome Sequence | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term" | 1 |
-| **Total** | **3952** |
+| **Total** | **3998** |
 
 ---
 
@@ -490,25 +498,25 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 
 Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuensi-payload.md`](frekuensi-payload.md).
 
-| Form | Observation | Procedure | Condition | ServiceRequest | DiagnosticReport | Specimen | Immunization | QuestionnaireResponse | PractitionerRole | Encounter | Patient | Practitioner | EpisodeOfCare | RelatedPerson | MedicationDispense | MedicationRequest | MedicationStatement | CarePlan | Coverage | Medication | Composition | FamilyMemberHistory | AllergyIntolerance | Consent | DocumentReference | Organization | Location | Goal | Media | Group | Account | ClinicalImpression | BodyStructure | Total |
+| Form | Observation | Procedure | Condition | ServiceRequest | DiagnosticReport | Specimen | Immunization | QuestionnaireResponse | PractitionerRole | Encounter | Patient | Practitioner | EpisodeOfCare | RelatedPerson | MedicationDispense | MedicationRequest | MedicationStatement | Coverage | CarePlan | Medication | Composition | FamilyMemberHistory | AllergyIntolerance | Consent | DocumentReference | Organization | Location | Goal | Group | Media | Account | ClinicalImpression | BodyStructure | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Maternal Outcome | 5 | – | 1 | – | – | – | – | – | 1 | 1 | 1 | 1 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 12 |
 | Raffle | 1 | – | 1 | – | – | – | – | – | – | 1 | 1 | 2 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | 8 |
 | SiGizi ANC | 30 | 3 | 1 | 6 | 6 | 6 | 1 | – | 1 | 1 | 1 | – | 1 | – | 2 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 61 |
-| SITB TB 06 | 17 | 2 | 2 | 9 | 9 | 8 | – | 1 | – | 1 | 1 | – | 3 | – | – | – | – | 1 | – | – | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 56 |
+| SITB TB 06 | 17 | 2 | 2 | 9 | 9 | 8 | – | 1 | – | 1 | 1 | – | 3 | – | – | – | – | – | 1 | – | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 56 |
 | SITB TB 03 SO | 23 | 4 | 1 | 9 | 9 | 9 | – | 1 | – | 1 | 1 | – | 1 | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | 62 |
 | SITB TB 03 RO | 18 | 3 | 1 | 7 | 7 | 7 | – | 1 | – | 1 | 1 | – | 1 | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | 50 |
 | SITB TB 04 | 17 | – | 1 | 16 | 16 | 16 | – | – | – | 1 | 1 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 69 |
-| SITB TB 16K | 14 | – | 1 | 1 | – | – | – | 1 | 1 | 1 | 1 | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 1 | – | – | – | 24 |
+| SITB TB 16K | 14 | – | 1 | 1 | – | – | – | 1 | 1 | 1 | 1 | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | 24 |
 | MPDN Kematian Bayi | 16 | – | – | – | – | – | – | – | – | – | 2 | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | 19 |
 | MPDN Kematian Ibu | 7 | – | 1 | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | 10 |
-| ePus Pelayanan Pasien | 24 | 2 | 9 | 1 | – | – | – | – | – | 1 | 1 | 1 | – | – | 1 | 1 | – | 3 | 1 | – | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | 47 |
-| ePus Kunjungan Ibu Hamil | 46 | 5 | 4 | 17 | 16 | 16 | 2 | – | – | 1 | 1 | – | 1 | – | 1 | 1 | 2 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 114 |
-| ePus Laboratorium | 92 | – | – | 74 | 73 | 65 | – | – | 2 | 1 | 1 | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 309 |
-| ePus Rujukan Eksternal | – | – | 1 | 1 | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 5 |
+| ePus Pelayanan Pasien | 24 | 2 | 9 | 1 | – | – | – | – | – | 1 | 1 | 1 | – | – | 1 | 1 | – | 1 | 3 | – | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | 47 |
+| ePus Kunjungan Ibu Hamil | 46 | 5 | 4 | 17 | 16 | 16 | 2 | – | – | 1 | 1 | – | 1 | – | 1 | 1 | 2 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 114 |
+| ePus Laboratorium | 92 | – | – | 74 | 73 | 65 | – | – | 2 | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 309 |
+| ePus Rujukan Eksternal | – | – | 1 | 1 | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 5 |
 | ePus ANC | 82 | 3 | 3 | 19 | 19 | 6 | 3 | – | 14 | 1 | 1 | 1 | 1 | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 155 |
 | ePus INC | 49 | 9 | 3 | 1 | – | – | – | 1 | 1 | 1 | 1 | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 69 |
-| ePus PNC | 50 | 9 | 4 | 3 | 2 | 1 | – | – | 2 | 1 | 1 | 1 | 1 | – | 2 | 2 | 1 | 1 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | 82 |
+| ePus PNC | 50 | 9 | 4 | 3 | 2 | 1 | – | – | 2 | 1 | 1 | 1 | 1 | – | 2 | 2 | 1 | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | 82 |
 | ePus MTBS | 53 | 14 | 7 | 9 | 8 | 8 | 17 | 1 | – | 1 | 1 | 1 | – | 1 | 2 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 125 |
 | ePus MTBM | 35 | 8 | 4 | 1 | – | – | 3 | 1 | – | 1 | 1 | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 57 |
 | ePus Tumbang Anak | 14 | 1 | 2 | – | – | – | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 19 |
@@ -520,8 +528,8 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | ePus Tumbang M-CHAT-R | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 1 |
 | Dapodik PAUD | 32 | – | 4 | – | – | – | – | – | – | 1 | 1 | – | – | 3 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 1 | – | – | 42 |
 | ePus Tumbang GPPH | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 1 |
-| SITB TB 01 | 25 | 1 | 1 | – | – | – | – | 1 | – | 1 | 1 | – | 2 | 2 | – | – | 2 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 37 |
-| SITB TB 02 | 1 | – | 1 | 2 | – | – | – | 1 | – | 1 | 1 | – | – | – | 2 | 2 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | 1 | – | 13 |
+| SITB TB 01 | 25 | 1 | 1 | – | – | – | – | 1 | – | 1 | 1 | – | 2 | 2 | – | – | 2 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 37 |
+| SITB TB 02 | 1 | – | 1 | 2 | – | – | – | 1 | – | 1 | 1 | – | – | – | 2 | 2 | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | 1 | – | 13 |
 | ELSMIL Ibu Hamil | 28 | – | 2 | 2 | 1 | 1 | – | – | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 36 |
 | ELSMIL Pasca Persalinan | 22 | – | 1 | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 24 |
 | ELSMIL Baduta | 29 | – | – | – | – | – | 1 | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 31 |
@@ -535,16 +543,16 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | SIHEPI Rekap 3e | 44 | 1 | 1 | 4 | 3 | 3 | 5 | – | – | 1 | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 65 |
 | eKohort ANC | 20 | 1 | 1 | 5 | 5 | 5 | 2 | – | – | 1 | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 43 |
 | eKohort INC | 46 | 4 | 2 | 1 | – | – | – | – | – | 1 | 1 | 3 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 58 |
-| Buku KIA Identitas dan ANC | 158 | 9 | 3 | 4 | 3 | 3 | 3 | – | – | 1 | 1 | 2 | – | 9 | 1 | 1 | – | 3 | 5 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 206 |
-| Buku KIA INC | 28 | 6 | 2 | 1 | – | – | 1 | – | – | 1 | 1 | 1 | 3 | 3 | – | – | – | 7 | 1 | – | 4 | – | – | – | – | – | – | – | – | – | – | – | 1 | 60 |
+| Buku KIA Identitas dan ANC | 158 | 9 | 3 | 4 | 3 | 3 | 3 | – | – | 1 | 1 | 2 | – | 9 | 1 | 1 | – | 5 | 3 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 206 |
+| Buku KIA INC | 28 | 6 | 2 | 1 | – | – | 1 | – | – | 1 | 1 | 1 | 3 | 3 | – | – | – | 1 | 7 | – | 4 | – | – | – | – | – | – | – | – | – | – | – | 1 | 60 |
 | Buku KIA PNC | 7 | 4 | 1 | – | – | – | – | – | – | 1 | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 14 |
 | Buku KIA Anak | 90 | 44 | 5 | 4 | – | – | 22 | 22 | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 189 |
-| SITB TB 15 | 8 | – | 1 | – | – | – | – | 1 | – | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 13 |
-| SITB TB 15P | 15 | – | 1 | 1 | – | – | – | 1 | – | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 21 |
+| SITB TB 15 | 8 | – | 1 | – | – | – | – | 1 | – | 1 | 1 | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 13 |
+| SITB TB 15P | 15 | – | 1 | 1 | – | – | – | 1 | – | 1 | 1 | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 21 |
 | ASIK Kohort Bayi | – | – | – | – | – | – | 18 | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 19 |
 | ASIK Kohort Baduta | – | – | – | – | – | – | 3 | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 4 |
 | ASIK Kohort WUS | 5 | – | – | – | – | – | 6 | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 12 |
-| KuApps BidanKu ANC | 113 | 6 | 5 | 10 | 10 | 9 | 3 | 9 | – | 1 | – | – | – | – | 13 | 3 | 4 | 1 | – | 2 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | 190 |
+| KuApps BidanKu ANC | 113 | 6 | 5 | 10 | 10 | 9 | 3 | 9 | – | 1 | – | – | – | – | 13 | 3 | 4 | – | 1 | 2 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | 190 |
 | KuApps BidanKu PNC | 35 | 6 | 6 | – | – | – | – | – | – | 1 | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 49 |
 | KuApps BidanKu BBL | 35 | 6 | 2 | – | – | – | – | 2 | – | 1 | – | – | 1 | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | 48 |
 | KuApps BidanKu Bayi | 61 | 7 | 3 | 1 | – | – | – | 24 | – | 1 | – | – | – | – | 1 | 1 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 101 |
@@ -558,7 +566,7 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | Genomics TB | 1 | – | 1 | 1 | 1 | 1 | – | – | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 8 |
 | Genomics Klebsiella | 2 | – | 1 | 1 | 2 | 1 | – | – | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 10 |
 | Genomics Dengue | 4 | – | 1 | 1 | 2 | 1 | – | – | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 12 |
-| KuApps BidanKu Tambah Pasien | 6 | – | – | 1 | – | – | – | – | – | – | 1 | – | – | 1 | – | – | – | – | 1 | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | 11 |
+| KuApps BidanKu Tambah Pasien | 6 | – | – | 1 | – | – | – | – | – | – | 1 | – | – | 1 | – | – | – | 1 | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | 11 |
 | KuApps BidanKu Daftar Kehamilan | 12 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 12 |
 | KuApps BidanKu Luaran Kehamilan | 25 | 2 | 1 | 1 | – | – | – | – | – | 1 | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 31 |
 | KuApps BidanKu PHBS | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 1 |
@@ -568,13 +576,15 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | Kobo SDIDTK | 14 | 4 | 3 | 1 | – | – | – | 8 | – | 1 | 1 | 1 | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 35 |
 | MMS - Pemantauan Distribusi dan Konsumsi | 10 | – | – | – | – | – | – | – | 1 | – | 1 | 1 | – | 1 | 2 | 2 | 3 | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | 22 |
 | MMS - Informed Consent | 2 | – | – | – | – | – | – | 1 | – | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | 3 | – | – | – | – | – | – | – | – | – | 8 |
-| MMS - Master Database Responden | 10 | – | – | – | – | – | – | – | 1 | – | 1 | 1 | – | 2 | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 16 |
+| MMS - Master Database Responden | 10 | – | – | – | – | – | – | – | 1 | – | 1 | 1 | – | 2 | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 16 |
 | MMS - Survei Sosio Ekonomi | 13 | – | – | – | – | – | – | 6 | – | – | 1 | 1 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 22 |
 | MMS - Survei Demografi (Listing Responden) | 5 | – | 1 | – | – | – | – | – | 1 | 1 | 1 | – | – | 2 | – | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | 12 |
 | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 42 | – | 2 | – | – | – | – | – | 1 | – | 1 | 1 | – | 1 | – | – | – | – | – | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | 50 |
 | SKI - Sahabat Sehat Household Survey | 3 | 1 | 5 | – | – | – | – | 1 | – | 1 | 1 | 1 | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 14 |
 | SKI - Individu Bagian B (Penyakit) | 1 | 3 | 3 | – | – | – | – | 1 | – | 1 | 1 | 1 | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 12 |
 | SKI - Kesehatan Bayi Balita | – | – | 1 | – | – | – | – | 1 | – | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 5 |
+| SIGA Rekap Keluarga | 11 | – | 1 | – | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | 16 |
+| SIGA Pelayanan KB | 5 | – | 5 | – | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 3 | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | 16 |
 | SiGizi Balita BNBA | 14 | 1 | 1 | – | – | – | – | 1 | – | 1 | 1 | – | – | 1 | 2 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 24 |
 | SiGizi Balita Vitamin A | 13 | 1 | 1 | – | – | – | – | – | – | 1 | 1 | – | – | 1 | 2 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 22 |
 | SiGizi Balita Mendapat PMT 2024 | 12 | – | 1 | – | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 15 |
@@ -601,8 +611,8 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | SIM RS Panti Nugroho INC | 23 | 3 | 2 | 1 | – | – | – | – | 1 | 1 | 1 | 2 | 2 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 37 |
 | SIM RS Panti Nugroho PNC | 38 | 10 | 6 | 1 | – | – | – | – | 1 | 1 | 1 | 1 | 1 | – | 3 | 2 | – | – | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | 67 |
 | SIM RS Panti Nugroho BBL | 14 | 7 | 1 | – | – | – | 2 | – | 1 | 1 | 1 | 1 | 1 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 31 |
-| SIM RS Panti Nugroho Diabetes Melitus | 3 | – | 1 | – | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 7 |
-| SIM RS Panti Nugroho Hipertensi | 7 | 2 | 3 | 2 | 1 | 1 | – | – | 1 | 1 | 1 | 1 | – | – | – | – | 2 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 23 |
+| SIM RS Panti Nugroho Diabetes Melitus | 3 | – | 1 | – | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 7 |
+| SIM RS Panti Nugroho Hipertensi | 7 | 2 | 3 | 2 | 1 | 1 | – | – | 1 | 1 | 1 | 1 | – | – | – | – | 2 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 23 |
 | SIM RS Panti Nugroho Stroke | 5 | 2 | 3 | 2 | 1 | 1 | – | – | 1 | 1 | 1 | 1 | – | – | – | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 20 |
 | SIM RS Ummu Hani ANC | 11 | 1 | 3 | – | – | – | 1 | – | 2 | 1 | 1 | 2 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 23 |
 | SIM RS Ummu Hani INC | 23 | 4 | 2 | 1 | – | – | – | – | 3 | 1 | 1 | 3 | 2 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 41 |
@@ -620,10 +630,10 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | SIM RS Siaga Medika BBL | 22 | 4 | 1 | 1 | – | – | 2 | 1 | – | 1 | 1 | – | 1 | 2 | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | 37 |
 | SIM RS PKU INC | 46 | 8 | 5 | 1 | – | – | – | – | 1 | 1 | 1 | 1 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 66 |
 | SIM RS PKU PNC | 38 | 10 | 6 | 1 | – | – | – | – | 1 | 1 | 1 | 1 | 1 | – | 3 | 2 | – | – | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | 67 |
-| SIM RS Goetoeng ANC | 3 | 97 | 2 | 1 | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 106 |
-| SIM RS Goetoeng INC | 5 | 48 | 6 | 1 | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | – | 1 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | 64 |
-| SIM RS Goetoeng PNC | 4 | – | 1 | – | – | – | – | – | – | 1 | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 9 |
-| SIM RS Goetoeng BBL | 5 | 52 | 6 | – | – | – | – | – | – | 1 | 1 | – | 1 | – | – | – | – | – | 1 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | 68 |
+| SIM RS Goetoeng ANC | 3 | 97 | 2 | 1 | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 106 |
+| SIM RS Goetoeng INC | 5 | 48 | 6 | 1 | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | 1 | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | 64 |
+| SIM RS Goetoeng PNC | 4 | – | 1 | – | – | – | – | – | – | 1 | 1 | 1 | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 9 |
+| SIM RS Goetoeng BBL | 5 | 52 | 6 | – | – | – | – | – | – | 1 | 1 | – | 1 | – | – | – | – | 1 | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | 68 |
 | SIM RS Goetoeng Diabetes Melitus | 3 | – | 1 | – | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 6 |
 | SIM RS Goetoeng Hipertensi | 2 | – | 1 | – | – | – | – | – | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 5 |
 | SISMAL Regmal 1 | 14 | – | 1 | 1 | – | – | – | – | 1 | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 20 |
@@ -649,18 +659,18 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | Kobo Modul ANC | 47 | 3 | 2 | 6 | 6 | 6 | 3 | – | 7 | 1 | 1 | 1 | 1 | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 86 |
 | Kobo Modul INC | 56 | 9 | 3 | 1 | – | – | – | 1 | 2 | 1 | 1 | 2 | 2 | 1 | – | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | 80 |
 | Kobo Modul Neonatus | 29 | 9 | 1 | 1 | – | – | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | – | – | 50 |
-| Kobo Modul PNC | 52 | 10 | 8 | 5 | 2 | 1 | – | 1 | 4 | 1 | 1 | 2 | 1 | – | 4 | 3 | – | 1 | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | 98 |
-| Kobo Buku KIA 1 - ANC | 125 | 14 | 6 | 1 | – | – | 3 | – | 2 | 1 | 1 | 1 | – | – | 1 | 1 | 1 | 3 | 2 | – | – | 3 | 1 | – | 1 | – | – | – | – | – | – | – | – | 167 |
+| Kobo Modul PNC | 52 | 10 | 8 | 5 | 2 | 1 | – | 1 | 4 | 1 | 1 | 2 | 1 | – | 4 | 3 | – | – | 1 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | 98 |
+| Kobo Buku KIA 1 - ANC | 125 | 14 | 6 | 1 | – | – | 3 | – | 2 | 1 | 1 | 1 | – | – | 1 | 1 | 1 | 2 | 3 | – | – | 3 | 1 | – | 1 | – | – | – | – | – | – | – | – | 167 |
 | Kobo Buku KIA 2 - Luaran Kehamilan | 29 | 1 | 2 | – | – | – | – | – | 2 | 1 | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 38 |
-| Kobo Buku KIA 3 - PNC | 45 | 9 | 7 | 4 | – | – | 1 | – | 1 | 1 | 1 | 1 | 2 | – | 1 | 1 | – | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 75 |
+| Kobo Buku KIA 3 - PNC | 45 | 9 | 7 | 4 | – | – | 1 | – | 1 | 1 | 1 | 1 | 2 | – | 1 | 1 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 75 |
 | Kobo Buku KIA 4 - Cadre | 16 | 1 | 1 | – | – | – | 15 | – | 2 | 1 | 1 | 3 | – | 4 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 44 |
 | Kobo Buku KIA 5 - Vaksinatorku | 5 | – | 1 | – | – | – | 25 | – | 1 | 1 | 1 | 1 | – | 4 | – | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | – | – | – | 40 |
 | Kobo Neonatus Outcome | 8 | – | – | – | – | – | – | – | 1 | – | 1 | 1 | 1 | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 14 |
-| Kobo Neonatus Outcome v2 | 60 | 6 | 3 | – | – | – | 3 | 1 | 4 | 1 | 1 | 4 | – | 3 | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | 2 | – | – | – | – | 89 |
+| Kobo Neonatus Outcome v2 | 60 | 6 | 3 | – | – | – | 3 | 1 | 4 | 1 | 1 | 4 | – | 3 | – | – | – | – | – | – | – | – | – | 1 | – | – | – | – | – | 2 | – | – | – | 89 |
 | Kobo DDTK | 4 | – | 1 | – | – | – | – | – | 1 | 1 | 1 | 1 | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 11 |
 | Master Data (Prerequisite) | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 0 |
-| **Total (non-unik)** | **4054** | **665** | **378** | **341** | **276** | **233** | **209** | **189** | **164** | **150** | **143** | **109** | **89** | **81** | **62** | **46** | **40** | **26** | **23** | **18** | **10** | **7** | **7** | **5** | **4** | **3** | **3** | **3** | **2** | **1** | **1** | **1** | **1** | **7344** |
-| **Total unik** | **841** | **184** | **81** | **33** | **109** | **7** | **17** | **122** | **1** | **1** | **1** | **1** | **6** | **1** | **8** | **9** | **6** | **7** | **1** | **4** | **3** | **1** | **1** | **3** | **2** | **1** | **1** | **1** | **1** | **1** | **1** | **1** | **1** | **1458** |
+| **Total (non-unik)** | **4070** | **665** | **384** | **341** | **276** | **233** | **209** | **189** | **164** | **152** | **145** | **109** | **89** | **81** | **62** | **46** | **40** | **27** | **26** | **18** | **10** | **7** | **7** | **6** | **4** | **3** | **3** | **3** | **2** | **2** | **1** | **1** | **1** | **7376** |
+| **Total unik** | **852** | **184** | **87** | **33** | **109** | **7** | **17** | **122** | **1** | **1** | **1** | **1** | **6** | **1** | **8** | **9** | **6** | **1** | **7** | **4** | **3** | **1** | **1** | **3** | **2** | **1** | **1** | **1** | **1** | **1** | **1** | **1** | **1** | **1475** |
 
 ---
 
@@ -670,11 +680,11 @@ Unique payload = resource + code pembeda. Pembeda: `QuestionnaireResponse.questi
 
 | Resource | Unique payload | Unique code |
 |---|---|---|
-| Observation | 841 | 2680 |
+| Observation | 852 | 2720 |
 | Procedure | 184 | 227 |
 | QuestionnaireResponse | 122 | 476 |
 | DiagnosticReport | 109 | 135 |
-| Condition | 81 | 427 |
+| Condition | 87 | 433 |
 | ServiceRequest | 33 | 153 |
 | Immunization | 17 | 43 |
 | MedicationRequest | 9 | 11 |
@@ -691,20 +701,20 @@ Unique payload = resource + code pembeda. Pembeda: `QuestionnaireResponse.questi
 | PractitionerRole | 1 | 32 |
 | Organization | 1 | 9 |
 | Patient | 1 | 2 |
+| Coverage | 1 | 1 |
 | Location | 1 | 1 |
 | Account | 1 | 0 |
 | AllergyIntolerance | 1 | 0 |
 | BodyStructure | 1 | 0 |
 | ClinicalImpression | 1 | 0 |
-| Coverage | 1 | 0 |
 | FamilyMemberHistory | 1 | 0 |
 | Goal | 1 | 0 |
 | Group | 1 | 0 |
 | Media | 1 | 0 |
 | Practitioner | 1 | 0 |
 | RelatedPerson | 1 | 0 |
-| **Total unik global** | **1458** | **3952** |
-| Jumlah kolom code per resource (ada code dipakai >1 resource) | – | 4418 |
+| **Total unik global** | **1475** | **3998** |
+| Jumlah kolom code per resource (ada code dipakai >1 resource) | – | 4465 |
 
 ---
 
@@ -772,12 +782,14 @@ Perbedaan antar versi:
 - **SIM RS template Spheres**: sheet TRACKER di file RS mencatat RS yang memakai Excel template Spheres. RS tanpa sheet mapping sendiri memakai angka template: ANC/INC/PNC = template ANC/INC/PNC, BBL = template BBL (neo) untuk Harapan Ibu dan BBL (INC) untuk At tin, Nirmala, PKU, Hepatitis = template HepB. Panti Nugroho Hepatitis, Nirmala Hepatitis, dan Harapan Ibu Hepatitis tidak dihitung (notes: form SIHEPI baru). Margono dan Goetoeng (selain sheet yang sudah ada) belum kirim data.
 - **Kobo SDIDTK (#103) dan MMS (6 form, #291–296, baru)**: SDIDTK dari `Kobo_-_Data_Dictionary_-_Copy_of_SDIDTK.csv` (35 payload, 68 code); MMS dari `MMS_Data_Dictionary.xlsx`, 6 sheet = 6 form (Distribusi dan Konsumsi 22/51, Informed Consent 8/5, Master Responden 16/33, Sosio Ekonomi 22/200, Demografi 12/20, Konfirmasi Kelahiran 50/193). ⚠️ belum comprehensive review, tanpa daftar variabel BQ (baris tanpa variabel BQ di "Variabel di luar payload" adalah isian kondisional/pendukung tanpa mapping, bukan variabel BQ). Nomor #291–296 saya pilih sendiri, melanjutkan #283. Dibuat dengan `scripts/kuapps_prepare.py` (MMS) dan `scripts/phdt2_prepare.py` (SDIDTK).
 - **SKI (3 form, baru) dan SITB TB 16K revised**: SKI dari `PHDT_Data_SKI.xlsx` (Household Survey 14 payload / 102 code, Individu Bagian B 12 / 62, Bayi Balita 5 / 4), ⚠️ belum comprehensive review, tanpa daftar BQ dan file mentah. Sheet `FIX_SKI Ruta_Bagian 1_Identitas` (235 variabel) belum ada mapping FHIR, dilewati. Blok QuestionnaireResponse tanpa baris `questionnaire` dianggap lanjutan dari QR sebelumnya (tidak dihitung terpisah). TB 16K diganti dengan file revised: 24 payload / 38 code (sebelumnya 21 / 35). Nomor #297–299 saya pilih sendiri. Asumsi KS1–KS4: `revisi.md`.
+- **SIGA (2 form, baru)**: Rekap Keluarga 16 payload / 44 code dan Pelayanan KB 16 / 30, dari 2 CSV PHDT (⚠️ belum comprehensive review, belum ada schema BQ dan file mentah; nama BQ diambil dari kolom `Nama Column Raw`). Rekap Keluarga: 1 Coverage (pilihan jawaban `kesertaan_jkn` = alternatif). Pelayanan KB: 3 Coverage (3 kolom asuransi terpisah, bisa terisi bersamaan) dan 3 Observation tindakan KB (8659-5, 86651-7, 128538000). `Group.code`, `Coverage.type` HL7, dan `Consent.category` tidak dihitung sebagai code. Asumsi/temuan: `revisi.md` bagian SIGA.
 - **Master Data (Prerequisite)**: 15 kode custom SP untuk data master (PractitionerRole 8: Pengelola SIK, Cleaning Service, Vaksinator, PJ SITB, PJ KIA, Kader Madya/Purwa/Utama; Organization.type 7: 6 jenis satuan PAUD + Kelurahan), diambil dari `SPHERES_Custom_Value_Set_FHIR`. Dihitung sebagai **code** (kode custom dihitung di path coded mana pun), **0 payload** karena Organization/PractitionerRole master data tidak dibuat dari form. Tidak ada baris tracker. Dibuat manual (`mapping/phdt-data-dictionary-master-data-prerequisite.csv`).
 
 ---
 
 ## Log perubahan output
 
+- 2026-12-28: Tambah 2 form SIGA: Rekap Keluarga (#300) 16 payload / 44 code dan Pelayanan KB (#301) 16 / 30. Total non-unik 7344 / 19546 → **7376 / 19620**; unik 1458 / 3952 → **1475 / 3998**; Code SP unik 1082 → 1103. ⚠️ belum comprehensive review.
 - 2026-11-26: Pembeda payload diperluas: QuestionnaireResponse dibedakan per URL kuesioner (tanpa URL: per isi pertanyaan), CarePlan per `CarePlan.title`, dan Medication, MedicationStatement, Composition, Consent, DocumentReference per code-nya (PractitionerRole tetap 1). Akhiran ".0" dihapus dari kolom Code (7136 sel di 95 dictionary; mis. 312851005.0 → 312851005). Total unik: payload 1430 → 1458, code 4402 → 3952; non-unik tidak berubah. Ditambah bagian "Unique payload dan unique code per resource". ⚠️ belum comprehensive review.
 - 2026-11-25 (7): Code SP sekarang juga menghitung CodeSystem `organization-type/sp` (6 kode master PAUD: SP000385–388, SP000457, SP000458). `special-needs` (Dapodik PAUD) tetap kode bernama, dihitung sebagai Code SP. Code SP unik 1004 → 1010.
 - 2026-11-25 (8): Master Data (Prerequisite) ditambah 69 kode SP master (dari daftar master Kemkes, frekuensi 0 di form; Resource/Path sesuai daftar, 5 kode frekuensi harian/MMS tanpa elemen). Master Data jadi 84 code / 0 payload. Total non-unik 19546 code; unik 4410 code, Code SP unik 1010 → 1079.

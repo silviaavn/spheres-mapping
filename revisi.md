@@ -1,6 +1,6 @@
 # Revisi Data Dictionary — Form Kobo & PHDT
 
-Terakhir diperbarui: 2026-11-24
+Terakhir diperbarui: 2026-12-28
 File dictionary terbaru: Maternal Outcome → `mapping/kobo-data-dictionary-maternal-outcome.csv`; Raffle → `mapping/kobo-data-dictionary-raffle.csv`; SiGizi ANC → `mapping/phdt-data-dictionary-sigizi-anc.csv`; SITB TB 06 / TB 03 SO / TB 03 RO / TB 04 / TB 16K → `mapping/phdt-data-dictionary-sitb-<form>.csv`; MPDN Kematian Bayi / Kematian Ibu → `mapping/phdt-data-dictionary-mpdn-kematian-<bayi|ibu>.csv` (nomor baris di bawah mengikuti CSV asli; di `mapping/` nomor barisnya sudah berbeda karena ada baris tambahan/dihapus. Untuk nomor baris terbaru lihat `output/raffle.md`)
 
 > Maternal Outcome: nomor baris di bawah mengikuti Kobo_3. Di file `mapping/`, baris setelah 11 bergeser +1 karena ada baris baru `Practitioner.identifier.value`.
@@ -781,6 +781,8 @@ Perubahan di dictionary yang harus diikuti di pipeline (ingestion BQ / FHIR conv
 | P44 | SISMAL Regmal 1, Validasi Indigenous | Kolom `Variables` kadang berisi tipe data (`number`/`string`/`date`) bukan nama variabel; ServiceRequest Regmal 1 kolomnya bergeser 1 kolom (sudah dirapikan). Path salah ketik (`valuecodeableConcept`, `valueinteger`) sudah dibetulkan di CSV | Converter: pakai CSV hasil perbaikan, bukan sheet asli |
 | P45 | SISMAL Indigenous | Location "Alamat Asal Penularan" dibuat dari form (bukan lookup), `Location.type.coding` menjadi penentu | Converter: buat Location baru; kode `Location.type` menunggu SM-4 |
 | P46 | Semua form (±290 file di `mapping/`) | Path diseragamkan ke FHIR R4 (typo/huruf besar-kecil, ±1.400 baris). Perubahan yang mengubah struktur: `Specimen.collectedDateTime` → `Specimen.collection.collectedDateTime`; `Encounter.location.reference/display` → `Encounter.location.location.reference/display`; `QuestionnaireResponse.authoredOn` → `authored`; `Observation.valueDate` → `valueDateTime`; `Observation.valueString/valueBoolean/...coding` → tanpa `.coding`; `AllergyIntolerance.category.coding` → `AllergyIntolerance.category`; `Immunization.primarySource.coding` → `primarySource`; `DiagnosticReport.conclusion.coding` → `conclusionCode.coding`; `DocumentReference.format` → `content.format`; `Group.member.reference` → `Group.member.entity.reference`; `Condition.performer` → `Condition.asserter`; `Condition.effectiveDateTime/issued` → `onsetDateTime/recordedDate`; `MedicationDispense.quantity.coding` → `quantity.code`; jawaban QR `valueCodeableConcept` → `valueCoding`; tempat lahir → `Patient.extension:birthPlace.valueAddress.text` | Converter/ingestion: ikuti path baru. Daftar lengkap lama → baru ada di riwayat commit; baris dictionary dengan kolom Code/Display/CodeSystem bergeser (Path hilang) sudah dikembalikan (`kobo-modul-neonatus`, ASIK Skrining PTM, BidanKu usekre/bayi, SIM RS Panti Nugroho ANC, ELSMIL Baduta) |
+| P47 | SIGA Rekap Keluarga | `XX` = tidak ada info, resource/component tidak dibuat. Data tingkat keluarga (jumlah anak, PUS, BKB/BKR/BKL/UPPKA) hanya dari baris KK, subject = Group. Status hamil → Patient istri (dicari lewat `kki` + `no_keluarga` + `periode_lapor`; tidak ada atau >1 → tandai). `nik` dummy dibuang | Converter: aturan di kolom Keterangan (Logic) dan Definisi Operasional. Code metode KB 8659-8 → **8659-5** | open |
+| P48 | SIGA Pelayanan KB | Kolom Code dan Logic tindakan KB tidak sama (SI-6). Coverage dibuat per kolom asuransi yang bernilai 1 | Converter: tunggu keputusan SI-5, SI-6, SI-7 | open |
 
 ## SIM RS (PHDT_Data_Rumah_Sakit.xlsx)
 
@@ -960,6 +962,7 @@ Perubahan di dictionary yang harus diikuti di pipeline (ingestion BQ / FHIR conv
 - KM3: baris "Variabel di luar payload" tanpa variabel BQ (mis. Asal Puskesmas, Posyandu, Tanggal lahir diketahui?) adalah isian kondisional atau lookup, bukan variabel BQ; tidak ditambah payload.
 
 ## Log perubahan revisi
+- 2026-12-28: Tambah bagian SIGA (Rekap Keluarga 16/44, Pelayanan KB 16/30): perbaikan SI-1–SI-4, temuan SI-5–SI-16, catatan pipeline P47–P48. ⚠️ belum comprehensive review.
 - 2026-11-25 (4): Tambah SKI (3 sheet) dan ganti TB 16K dengan versi revised. Lihat bagian SKI.
 - 2026-11-24: Tambah bagian SISMAL (Regmal 1 20/54, Validasi Indigenous 7/12): asumsi SM1–SM4, temuan SM-1–SM-5, catatan pipeline P44–P45. Verifikasi Uji Silang tidak dihitung (isi salinan TB-TPT). ⚠️ belum comprehensive review.
 - 2026-11-24: Tambah bagian ASIK CKG (5 form, banyak versi), Informed Consent, SiHepi Rekap 3e, eKohort ANC / INC: 9 form dipakai + 5 versi lain (asumsi CK1–CK5, IC1, EK1–EK2, SH1; temuan CK-1–CK-4, IC-1, EK-1–EK-3, SH-1). ⚠️ belum comprehensive review.
@@ -1009,3 +1012,44 @@ Perubahan di dictionary yang harus diikuti di pipeline (ingestion BQ / FHIR conv
 - **KS3**: file TB 16K revised tidak punya info coretan. Dibaca apa adanya: blok Practitioner/PractitionerRole kader dan ekstensi alamat Patient yang dulu dicoret sekarang dihitung; Organization/Location = lookup (tidak dihitung); blok `Memenuhi syarat TPT` bertanda FALSE di kolom BQ dikeluarkan. Nama BQ diisi ulang dari versi lama. Hasil 24 payload / 38 code. Mohon dikonfirmasi.
 - **KS4**: KuApps BidanKu ANC (4 baris `questionnaire` vs 9 payload QR) dan Bayi (23 vs 24) belum disamakan dengan aturan QR di atas; belum diubah.
 - Path `Encounter.location.*` dan `Group.member.reference` disesuaikan ke FHIR R4 (`location.location`, `member.entity`).
+
+## SIGA (2 CSV PHDT): Rekap Keluarga, Pelayanan KB (2026-12-28)
+
+Sumber: `PHDT_Data_Dictionary_-_SIGA_-_Rekap_Keluarga.csv` (#300), `PHDT_Data_Dictionary_-_SIGA_-_Pelayanan_KB.csv` (#301). Diproses `scripts/siga_prepare.py`. Kolom `Logic` disimpan di kolom `Keterangan`. Nomor baris di bawah = nomor baris di `mapping/`.
+
+> **Belum comprehensive review.** Belum ada schema BQ dan file mentah.
+
+| Form | Slug | Payload | Code (unik) | Code SP | Variabel raw |
+|---|---|---|---|---|---|
+| SIGA Rekap Keluarga | `siga-rekap-keluarga` | 16 | 44 (39) | 11 | 34 |
+| SIGA Pelayanan KB | `siga-pelayanan-kb` | 16 | 30 (30) | 12 | 24 |
+
+- Rekap Keluarga: Observation 11, Patient, Group, Encounter, Condition, Coverage masing-masing 1.
+- Pelayanan KB: Observation 5, Condition 5, Coverage 3, Patient, Encounter, Consent masing-masing 1.
+- Semua variabel di dictionary masuk payload. Semua Path valid FHIR R4. Check digit LOINC (selain SI-1) dan SNOMED valid; ini tidak membuktikan artinya cocok.
+
+**Sudah diperbaiki di `mapping/`**
+
+| # | Form | Baris | Perbaikan |
+|---|---|---|---|
+| SI-1 | Rekap Keluarga | 144 | Metode kontrasepsi: LOINC `8659-8` → `8659-5` (check digit salah; 7 form lain dan Pelayanan KB memakai 8659-5) |
+| SI-2 | Rekap Keluarga | 40–45 | Kolom Resource kosong untuk `mutasi`, `bulan_tahun_lapor`, `periode_lapor` → diisi `Encounter` (sesuai Path) |
+| SI-3 | Pelayanan KB | 138 | `LA6369-8` Self-pay = LOINC answer; CodeSystem `https://fhir.kemkes.go.id/id/siga` → `http://loinc.org` |
+| SI-4 | Rekap Keluarga | 40 | Typo `Mutasl` → `Mutasi` |
+
+**Asumsi dan temuan**
+
+| # | Form | Temuan | Status |
+|---|---|---|---|
+| SI-5 | Pelayanan KB | Blok Tindakan KB (84–106) punya 3 `Observation.code` (8659-5 pemberian, 86651-7 pemasangan, 128538000 pencabutan) tapi 1 daftar value → dihitung **3 payload**. Logic lama menggabung jadi 1 Observation. Kolom `tindakan_pencabutan_pemasangan` diambil dari Logic untuk baris 87 (asumsi). Nama kolom **pencabutan** (baris 88) tidak ada di dictionary | open |
+| SI-6 | Pelayanan KB | Tindakan KB: kolom Code ≠ Logic. Suntikan 1/2/3: SP001170–172 vs LA6525-5. Pil 4/5: LA27908-5 / LA27909-3 vs LA6524-8. Implan 7/8: 438455008 / 428516004 vs SP000097. Kode 17 (IUD Post Partum, SP001173) tidak ada di Logic. Yang dihitung = kolom Code | open |
+| SI-7 | Pelayanan KB | Sumber Alokon (133–144): Definisi Operasional "1 Observation dengan 3 component", tapi Path `Observation.valueCodeableConcept` (hanya boleh 1). Kalau >1 sumber bernilai 1, tidak muat. Usul: `component.code` + `component.valueBoolean`. Belum diubah; jumlah code tetap 4 | open |
+| SI-8 | Keduanya | 4 code lokal belum punya nomor SP, masih memakai CodeSystem `https://fhir.kemkes.go.id/id/siga`: `status-peserta-kb`, `tradisional`, `bukan-peserta-kb`, `tidak-berlaku`. Usul: beri nomor SP baru | open |
+| SI-9 | Rekap Keluarga | `Coverage.class.value` (pbi / non-pbi, baris 116 & 118) tanpa `Coverage.class.type`, padahal wajib di FHIR R4 | open |
+| SI-10 | Rekap Keluarga | `mutasi`, `bulan_tahun_lapor`, `periode_lapor` dipetakan ke `Encounter.identifier`, padahal bukan nomor identitas (nilainya sama untuk banyak Encounter). Usul: extension custom di Encounter | open |
+| SI-11 | Rekap Keluarga | Tidak ada `Patient.gender`. Bisa diturunkan dari NIK valid (digit 7–8 > 40 = perempuan) atau `hubungan_dengan_kk` = Istri | open |
+| SI-12 | Rekap Keluarga | Jalur pelayanan `L` → LA4489-6 Unknown. Pastikan arti `L`; kalau "Lainnya", code-nya bukan Unknown | open |
+| SI-13 | Keduanya | MOP dan kondom dipakai suami. Pelayanan KB: subject selalu istri. Rekap Keluarga baris 157: subject hanya "Patient", belum disebut istri atau suami | open |
+| SI-14 | Pelayanan KB | `kasus_komplikasi_berat` dan `kasus_kegagalan` belum punya syarat "dibuat jika = 1" (pasca persalinan / keguguran sudah) | open |
+| SI-15 | Keduanya | `Nama Column BQ` diisi dari `Nama Column Raw`; perlu dicocokkan dengan schema BQ. `uuid` disebut di Definisi Operasional Rekap Keluarga tapi tidak ada barisnya (dianggap metadata pipeline) | open |
+| SI-16 | Keduanya | Coverage: Rekap Keluarga 1 payload (pilihan alternatif 1 kolom), Pelayanan KB 3 payload (3 kolom, bisa terisi bersamaan) | asumsi |
