@@ -47,7 +47,7 @@ Identitas Pasien,,,,,,,,,,Patient,Patient.identifier.use,official,Tidak Ada,Tida
 ,,tanggal_pelayanan,tanggal_pelayanan,,datetime,YYYY-MM-DDThh:mm:ss+07:00,,,,Condition,Condition.onsetDateTime,Tidak Ada,Tidak Ada,Tidak Ada,Logic: value = str(value)[:10] + 'T00:00:00+07:00',,
 Pelayanan KB,Status Peserta,status_peserta_kb,status_peserta_kb,Status Peserta KB,code,final,,Arti kode dari formulir R/I/KB/20,,Observation,Observation.status,final,Tidak Ada,Tidak Ada,,,1
 ,,,,,—,,,,,Observation,Observation.category.coding,survey,Survey,http://terminology.hl7.org/CodeSystem/observation-category,,,
-,,,,,—,,,,,Observation,Observation.code.coding,status-peserta-kb,Status peserta KB,https://fhir.kemkes.go.id/id/siga,,1,
+,,,,,—,,,,,Observation,Observation.code.coding,243816001,Contraception status,http://snomed.info/sct,,1,
 ,,status_peserta_kb,status_peserta_kb,,—,,1,,,Observation,Observation.valueCodeableConcept.coding,SP001166,Peserta KB Baru,http://terminology.kemkes.go.id/sp,,1,
 ,,status_peserta_kb,status_peserta_kb,,—,,2,,,Observation,Observation.valueCodeableConcept.coding,SP001167,Peserta KB Ganti Cara,http://terminology.kemkes.go.id/sp,,1,
 ,,status_peserta_kb,status_peserta_kb,,—,,3,,,Observation,Observation.valueCodeableConcept.coding,SP001168,Peserta KB Ulangan,http://terminology.kemkes.go.id/sp,,1,

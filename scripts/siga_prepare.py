@@ -17,7 +17,9 @@ FORMS = {
      (165, "Definisi Operasional", "[CUSTOM CODE]", "")]
     + [(n, "Resource", "", "Encounter") for n in range(43, 49)], []),
  # 93, 94: Observation tindakan (Pemasangan, Pencabutan) punya Observation.code sendiri; 135, 140: Coverage per jenis penjamin
- "siga-pelayanan-kb": ("SIGA Pelayanan KB", [], [93, 94, 135, 140]),
+ "siga-pelayanan-kb": ("SIGA Pelayanan KB",
+    [(52, "Code", "status-peserta-kb", "243816001"), (52, "Display", "Status peserta KB", "Contraception status"),
+     (52, "CodeSystem", "https://fhir.kemkes.go.id/id/siga", "http://snomed.info/sct")], [93, 94, 135, 140]),
 }
 repo = sys.argv[3]
 for (slug, (nama, fixes, splits)), src in zip(FORMS.items(), sys.argv[1:3]):

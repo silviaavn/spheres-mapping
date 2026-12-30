@@ -24,7 +24,7 @@ File terkait: [`output.md`](../output.md) (konsolidasi semua form) · [`frekuens
 | 1 | 2–17 | Patient | – | – | `nik_istri` → `Patient.identifier.value` (2)<br>`nama_istri` → `Patient.name.text` (5)<br>`tanggal_lahir_istri` → `Patient.birthDate` (8)<br>`no_handphone` → `Patient.telecom.value` (9)<br>`alamat` → `Patient.address.line` (12)<br>`nama_suami` → `Patient.contact.name.text` (15) |
 | 2 | 18–40 | Encounter | – | – | `tanggal_pelayanan` → `Encounter.period.start` (19)<br>`tanggal_pelayanan` → `Encounter.period.end` (20)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.start` (22)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.end` (23)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.start` (25)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.end` (26)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.start` (28)<br>`tanggal_pelayanan` → `Encounter.statusHistory.period.end` (29)<br>`pelayanan_bergerak` → `Encounter.class` (30)<br>`pelayanan_bergerak` → `Encounter.class` (31)<br>`nama_istri` → `Encounter.subject.display` (33)<br>`nama_fasyankes_jejaring` → `Encounter.serviceProvider.reference` (37) |
 | 3 | 41–47 | Condition | Z30.9 | Contraceptive management, unspecified | `tanggal_pelayanan` → `Condition.recordedDate` (46)<br>`tanggal_pelayanan` → `Condition.onsetDateTime` (47) |
-| 4 | 48–60 | Observation | status-peserta-kb | Status peserta KB | `status_peserta_kb` → `Observation.status` (48)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (51)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (52)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (53)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (54)<br>`nama_istri` → `Observation.subject.display` (56)<br>`tanggal_pelayanan` → `Observation.effectiveDateTime` (58)<br>`ingestion_timestamp` → `Observation.issued` (59) |
+| 4 | 48–60 | Observation | 243816001 | Contraception status | `status_peserta_kb` → `Observation.status` (48)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (51)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (52)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (53)<br>`status_peserta_kb` → `Observation.valueCodeableConcept.coding` (54)<br>`nama_istri` → `Observation.subject.display` (56)<br>`tanggal_pelayanan` → `Observation.effectiveDateTime` (58)<br>`ingestion_timestamp` → `Observation.issued` (59) |
 | 5 | 61–69 | Consent | – | – | `informed_choice_consent` → `Consent.category.coding` (61)<br>`informed_choice_consent` → `Consent.status` (62)<br>`nama_istri` → `Consent.patient.reference` (64)<br>`tanggal_pelayanan` → `Consent.dateTime` (65) |
 | 6 | 70–76 | Condition | 255410009 | Maternal postpartum | `pasca_persalinan` → `Condition.clinicalStatus.coding` (70)<br>`nama_istri` → `Condition.subject.reference` (73)<br>`tanggal_pelayanan` → `Condition.onsetDateTime` (75)<br>`ingestion_timestamp` → `Condition.recordedDate` (76) |
 | 7 | 77–83 | Condition | 17369002 | Miscarriage | `pasca_keguguran` → `Condition.clinicalStatus.coding` (77)<br>`nama_istri` → `Condition.subject.reference` (80)<br>`tanggal_pelayanan` → `Condition.onsetDateTime` (82)<br>`ingestion_timestamp` → `Condition.recordedDate` (83) |
@@ -55,7 +55,7 @@ File terkait: [`output.md`](../output.md) (konsolidasi semua form) · [`frekuens
 | # | Baris | Resource | Path | Code | Display | CodeSystem |
 |---|---|---|---|---|---|---|
 | 1 | 43 | Condition | `Condition.code.coding` | Z30.9 | Contraceptive management, unspecified | http://hl7.org/fhir/sid/icd-10 |
-| 2 | 50 | Observation | `Observation.code.coding` | status-peserta-kb | Status peserta KB | https://fhir.kemkes.go.id/id/siga |
+| 2 | 50 | Observation | `Observation.code.coding` | 243816001 | Contraception status | http://snomed.info/sct |
 | 3 | 51 | Observation | `Observation.valueCodeableConcept.coding` | SP001166 | Peserta KB Baru | http://terminology.kemkes.go.id/sp |
 | 4 | 52 | Observation | `Observation.valueCodeableConcept.coding` | SP001167 | Peserta KB Ganti Cara | http://terminology.kemkes.go.id/sp |
 | 5 | 53 | Observation | `Observation.valueCodeableConcept.coding` | SP001168 | Peserta KB Ulangan | http://terminology.kemkes.go.id/sp |
@@ -90,10 +90,9 @@ File terkait: [`output.md`](../output.md) (konsolidasi semua form) · [`frekuens
 | CodeSystem | Jumlah |
 |---|---|
 | http://terminology.kemkes.go.id/sp | 12 |
-| http://snomed.info/sct | 9 |
+| http://snomed.info/sct | 10 |
 | http://loinc.org | 7 |
 | http://hl7.org/fhir/sid/icd-10 | 1 |
-| https://fhir.kemkes.go.id/id/siga | 1 |
 | **Total** | **30** |
 
 ## Variabel di luar payload

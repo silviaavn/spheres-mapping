@@ -373,8 +373,8 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | Kobo DDTK | 20 | 11 | 10 | 0 |
 | Master Data (Prerequisite) | 84 | 0 | 84 | 84 |
 | **Total (non-unik)** | **10932** | **7376** | **19200** | **2497** |
-| **Total unik** | – | **1470** | **3928** | **1026** |
-| Selisih (dipakai ulang) | – | 5906 | 15272 | 1471 |
+| **Total unik** | – | **1469** | **3927** | **1026** |
+| Selisih (dipakai ulang) | – | 5907 | 15273 | 1471 |
 
 | CodeSystem | Jumlah |
 |---|---|
@@ -428,9 +428,8 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | OV000394 | 1 |
 | https://www.ncbi.nlm.nih.gov/gene | 1 |
 | Viral Consensus Genome Sequence | 1 |
-| https://fhir.kemkes.go.id/id/siga | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term" | 1 |
-| **Total** | **3928** |
+| **Total** | **3927** |
 
 ---
 
@@ -490,9 +489,8 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 | OV000394 | 1 |
 | https://www.ncbi.nlm.nih.gov/gene | 1 |
 | Viral Consensus Genome Sequence | 1 |
-| https://fhir.kemkes.go.id/id/siga | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term" | 1 |
-| **Total** | **3928** |
+| **Total** | **3927** |
 
 ---
 
@@ -672,7 +670,7 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | Kobo DDTK | 4 | – | 1 | – | – | – | – | – | 1 | 1 | 1 | 1 | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 11 |
 | Master Data (Prerequisite) | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 0 |
 | **Total (non-unik)** | **4074** | **665** | **384** | **341** | **276** | **233** | **209** | **179** | **164** | **152** | **145** | **109** | **89** | **81** | **62** | **46** | **40** | **27** | **26** | **18** | **10** | **8** | **7** | **7** | **6** | **4** | **3** | **3** | **3** | **2** | **1** | **1** | **1** | **7376** |
-| **Total unik** | **854** | **184** | **87** | **33** | **109** | **7** | **17** | **115** | **1** | **1** | **1** | **1** | **6** | **1** | **8** | **9** | **6** | **1** | **7** | **4** | **3** | **3** | **1** | **1** | **1** | **2** | **1** | **1** | **1** | **1** | **1** | **1** | **1** | **1470** |
+| **Total unik** | **853** | **184** | **87** | **33** | **109** | **7** | **17** | **115** | **1** | **1** | **1** | **1** | **6** | **1** | **8** | **9** | **6** | **1** | **7** | **4** | **3** | **3** | **1** | **1** | **1** | **2** | **1** | **1** | **1** | **1** | **1** | **1** | **1** | **1469** |
 
 ---
 
@@ -682,7 +680,7 @@ Unique payload = resource + code pembeda. Pembeda: `QuestionnaireResponse.questi
 
 | Resource | Unique payload | Unique code |
 |---|---|---|
-| Observation | 854 | 2728 |
+| Observation | 853 | 2727 |
 | Procedure | 184 | 227 |
 | QuestionnaireResponse | 115 | 394 |
 | DiagnosticReport | 109 | 135 |
@@ -715,8 +713,8 @@ Unique payload = resource + code pembeda. Pembeda: `QuestionnaireResponse.questi
 | Media | 1 | 0 |
 | Practitioner | 1 | 0 |
 | RelatedPerson | 1 | 0 |
-| **Total unik global** | **1470** | **3928** |
-| Jumlah kolom code per resource (ada code dipakai >1 resource) | – | 4394 |
+| **Total unik global** | **1469** | **3927** |
+| Jumlah kolom code per resource (ada code dipakai >1 resource) | – | 4393 |
 
 ---
 
@@ -791,6 +789,7 @@ Perbedaan antar versi:
 
 ## Log perubahan output
 
+- 2026-12-30 (2): SIGA Pelayanan KB: `Observation.code` Status Peserta KB `status-peserta-kb` → SNOMED `243816001` Contraception status. Angka per form tetap (16/30). Total unik payload 1470 → **1469**, code 3928 → **3927** (code sudah dipakai di KuApps BidanKu Dewasa).
 - 2026-12-30: Kuapps Spheres HT dan DM diganti dengan versi update kader, **hanya baris `active` = TRUE yang dihitung** (728 baris FALSE dilewati: kuesioner matriks lama). HT 132 → 26 variabel, payload 10 → 10 (isi berubah: Condition, 4 Observation, Consent, 2 Media, 1 QuestionnaireResponse), code 243 → 33; DM 133 → 27, 10 → 10, 245 → 35. Total non-unik payload 7376 (tetap), code 19620 → 19200. Total unik payload 1475 → **1470**, code 3997 → **3928**, Code SP unik 1103 → 1026.
 - 2026-12-28 (2): SIGA diganti dengan CSV versi `_2`. Payload/code per form tetap (16/44 dan 16/30); variabel Pelayanan KB 24 → 25; code unik 3998 → **3997** (3 code lokal metode KB diganti code LOINC / HL7).
 - 2026-12-28: Tambah 2 form SIGA: Rekap Keluarga (#300) 16 payload / 44 code dan Pelayanan KB (#301) 16 / 30. Total non-unik 7344 / 19546 → **7376 / 19620**; unik 1458 / 3952 → **1475 / 3998**; Code SP unik 1082 → 1103. ⚠️ belum comprehensive review.
