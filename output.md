@@ -1,6 +1,6 @@
 # Output Hitungan Payload & Code — Form Kobo & PHDT
 
-Terakhir diperbarui: 2026-12-28
+Terakhir diperbarui: 2026-12-30
 Aturan hitung: lihat [`aturan.md`](aturan.md) · Temuan & catatan pipeline: [`revisi.md`](revisi.md)
 Form yang sudah dihitung (detail per form, bisa ditelusuri per baris):
 - **Master Data (Prerequisite)** → [`output/master-data-prerequisite.md`](output/master-data-prerequisite.md) (sumber: [`mapping/phdt-data-dictionary-master-data-prerequisite.csv`](mapping/phdt-data-dictionary-master-data-prerequisite.csv); 15 kode custom SP untuk Organization.type dan PractitionerRole.code/specialty dari master SPHERES Custom Value Set; tidak ada baris tracker)
