@@ -263,8 +263,8 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | KuApps BidanKu Anak Usia Sekolah dan Remaja | 47 | 31 | 83 | 2 |
 | KuApps BidanKu Dewasa | 72 | 39 | 122 | 25 |
 | KuApps BidanKu Lansia | 84 | 29 | 121 | 11 |
-| Kuapps Spheres HT | 143 | 15 | 258 | 236 |
-| Kuapps Spheres DM | 144 | 15 | 260 | 238 |
+| Kuapps Spheres HT | 26 | 10 | 33 | 14 |
+| Kuapps Spheres DM | 27 | 10 | 35 | 16 |
 | Kuapps Spheres TB | 25 | 5 | 49 | 21 |
 | Genomics TB | 34 | 8 | 43 | 4 |
 | Genomics Klebsiella | 33 | 10 | 31 | 9 |
@@ -372,14 +372,14 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | Kobo Neonatus Outcome v2 | 208 | 89 | 276 | 52 |
 | Kobo DDTK | 20 | 11 | 10 | 0 |
 | Master Data (Prerequisite) | 84 | 0 | 84 | 84 |
-| **Total (non-unik)** | **11166** | **7386** | **19650** | **2941** |
-| **Total unik** | – | **1477** | **4009** | **1107** |
-| Selisih (dipakai ulang) | – | 5909 | 15641 | 1834 |
+| **Total (non-unik)** | **10932** | **7376** | **19200** | **2497** |
+| **Total unik** | – | **1470** | **3928** | **1026** |
+| Selisih (dipakai ulang) | – | 5906 | 15272 | 1471 |
 
 | CodeSystem | Jumlah |
 |---|---|
 | http://snomed.info/sct | 1443 |
-| http://terminology.kemkes.go.id/sp | 1098 |
+| http://terminology.kemkes.go.id/sp | 1017 |
 | http://loinc.org | 514 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term | 337 |
 | http://hl7.org/fhir/sid/icd-10 | 121 |
@@ -430,7 +430,7 @@ Baris **ePus ...** = 11 form ePuskesmas dari `PHDT_ePus.xlsx` (⚠️ belum comp
 | Viral Consensus Genome Sequence | 1 |
 | https://fhir.kemkes.go.id/id/siga | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term" | 1 |
-| **Total** | **4009** |
+| **Total** | **3928** |
 
 ---
 
@@ -441,7 +441,7 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 | CodeSystem | Jumlah |
 |---|---|
 | http://snomed.info/sct | 1443 |
-| http://terminology.kemkes.go.id/sp | 1098 |
+| http://terminology.kemkes.go.id/sp | 1017 |
 | http://loinc.org | 514 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term | 337 |
 | http://hl7.org/fhir/sid/icd-10 | 121 |
@@ -492,7 +492,7 @@ Daftar code satu per baris: lihat [`frekuensi-code.md`](frekuensi-code.md).
 | Viral Consensus Genome Sequence | 1 |
 | https://fhir.kemkes.go.id/id/siga | 1 |
 | http://terminology.kemkes.go.id/CodeSystem/clinical-term" | 1 |
-| **Total** | **4009** |
+| **Total** | **3928** |
 
 ---
 
@@ -562,8 +562,8 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | KuApps BidanKu Anak Usia Sekolah dan Remaja | 21 | 2 | 3 | – | – | – | – | 2 | – | – | – | – | – | – | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 31 |
 | KuApps BidanKu Dewasa | 32 | 1 | 2 | – | – | – | 1 | 3 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 39 |
 | KuApps BidanKu Lansia | 21 | 1 | 3 | – | – | – | – | 4 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 29 |
-| Kuapps Spheres HT | 4 | – | 1 | – | – | – | – | 6 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | 1 | – | – | 2 | – | – | – | – | – | – | – | – | 15 |
-| Kuapps Spheres DM | 4 | – | 1 | – | – | – | – | 6 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | 1 | – | – | 2 | – | – | – | – | – | – | – | – | 15 |
+| Kuapps Spheres HT | 4 | – | 1 | – | – | – | – | 1 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | 1 | – | – | 2 | – | – | – | – | – | – | – | – | 10 |
+| Kuapps Spheres DM | 4 | – | 1 | – | – | – | – | 1 | – | 1 | – | – | – | – | – | – | – | – | – | – | – | 1 | – | – | 2 | – | – | – | – | – | – | – | – | 10 |
 | Kuapps Spheres TB | – | – | 1 | – | – | – | – | 2 | – | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 5 |
 | Genomics TB | 1 | – | 1 | 1 | 1 | 1 | – | – | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 8 |
 | Genomics Klebsiella | 2 | – | 1 | 1 | 2 | 1 | – | – | 1 | 1 | 1 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 10 |
@@ -671,8 +671,8 @@ Baris = form, kolom = resource FHIR. Code pembeda tiap payload: lihat [`frekuens
 | Kobo Neonatus Outcome v2 | 60 | 6 | 3 | – | – | – | 3 | 1 | 4 | 1 | 1 | 4 | – | 3 | – | – | – | – | – | – | – | 1 | – | – | 2 | – | – | – | – | – | – | – | – | 89 |
 | Kobo DDTK | 4 | – | 1 | – | – | – | – | – | 1 | 1 | 1 | 1 | – | 2 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 11 |
 | Master Data (Prerequisite) | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | 0 |
-| **Total (non-unik)** | **4074** | **665** | **384** | **341** | **276** | **233** | **209** | **189** | **164** | **152** | **145** | **109** | **89** | **81** | **62** | **46** | **40** | **27** | **26** | **18** | **10** | **8** | **7** | **7** | **6** | **4** | **3** | **3** | **3** | **2** | **1** | **1** | **1** | **7386** |
-| **Total unik** | **854** | **184** | **87** | **33** | **109** | **7** | **17** | **122** | **1** | **1** | **1** | **1** | **6** | **1** | **8** | **9** | **6** | **1** | **7** | **4** | **3** | **3** | **1** | **1** | **1** | **2** | **1** | **1** | **1** | **1** | **1** | **1** | **1** | **1477** |
+| **Total (non-unik)** | **4074** | **665** | **384** | **341** | **276** | **233** | **209** | **179** | **164** | **152** | **145** | **109** | **89** | **81** | **62** | **46** | **40** | **27** | **26** | **18** | **10** | **8** | **7** | **7** | **6** | **4** | **3** | **3** | **3** | **2** | **1** | **1** | **1** | **7376** |
+| **Total unik** | **854** | **184** | **87** | **33** | **109** | **7** | **17** | **115** | **1** | **1** | **1** | **1** | **6** | **1** | **8** | **9** | **6** | **1** | **7** | **4** | **3** | **3** | **1** | **1** | **1** | **2** | **1** | **1** | **1** | **1** | **1** | **1** | **1** | **1470** |
 
 ---
 
@@ -684,7 +684,7 @@ Unique payload = resource + code pembeda. Pembeda: `QuestionnaireResponse.questi
 |---|---|---|
 | Observation | 854 | 2728 |
 | Procedure | 184 | 227 |
-| QuestionnaireResponse | 122 | 476 |
+| QuestionnaireResponse | 115 | 394 |
 | DiagnosticReport | 109 | 135 |
 | Condition | 87 | 433 |
 | ServiceRequest | 33 | 153 |
@@ -715,8 +715,8 @@ Unique payload = resource + code pembeda. Pembeda: `QuestionnaireResponse.questi
 | Media | 1 | 0 |
 | Practitioner | 1 | 0 |
 | RelatedPerson | 1 | 0 |
-| **Total unik global** | **1477** | **4009** |
-| Jumlah kolom code per resource (ada code dipakai >1 resource) | – | 4476 |
+| **Total unik global** | **1470** | **3928** |
+| Jumlah kolom code per resource (ada code dipakai >1 resource) | – | 4394 |
 
 ---
 
@@ -791,7 +791,7 @@ Perbedaan antar versi:
 
 ## Log perubahan output
 
-- 2026-12-30: Kuapps Spheres HT dan DM diganti dengan versi update kader: HT 132 → 143 variabel, payload 10 → 15, code 243 → 258; DM 133 → 144, 10 → 15, 245 → 260. Total non-unik payload 7376 → 7386, code 19620 → 19650. Total unik payload 1475 → **1477**, code 3997 → **4009**, Code SP unik 1103 → 1107.
+- 2026-12-30: Kuapps Spheres HT dan DM diganti dengan versi update kader, **hanya baris `active` = TRUE yang dihitung** (728 baris FALSE dilewati: kuesioner matriks lama). HT 132 → 26 variabel, payload 10 → 10 (isi berubah: Condition, 4 Observation, Consent, 2 Media, 1 QuestionnaireResponse), code 243 → 33; DM 133 → 27, 10 → 10, 245 → 35. Total non-unik payload 7376 (tetap), code 19620 → 19200. Total unik payload 1475 → **1470**, code 3997 → **3928**, Code SP unik 1103 → 1026.
 - 2026-12-28 (2): SIGA diganti dengan CSV versi `_2`. Payload/code per form tetap (16/44 dan 16/30); variabel Pelayanan KB 24 → 25; code unik 3998 → **3997** (3 code lokal metode KB diganti code LOINC / HL7).
 - 2026-12-28: Tambah 2 form SIGA: Rekap Keluarga (#300) 16 payload / 44 code dan Pelayanan KB (#301) 16 / 30. Total non-unik 7344 / 19546 → **7376 / 19620**; unik 1458 / 3952 → **1475 / 3998**; Code SP unik 1082 → 1103. ⚠️ belum comprehensive review.
 - 2026-11-26: Pembeda payload diperluas: QuestionnaireResponse dibedakan per URL kuesioner (tanpa URL: per isi pertanyaan), CarePlan per `CarePlan.title`, dan Medication, MedicationStatement, Composition, Consent, DocumentReference per code-nya (PractitionerRole tetap 1). Akhiran ".0" dihapus dari kolom Code (7136 sel di 95 dictionary; mis. 312851005.0 → 312851005). Total unik: payload 1430 → 1458, code 4402 → 3952; non-unik tidak berubah. Ditambah bagian "Unique payload dan unique code per resource". ⚠️ belum comprehensive review.

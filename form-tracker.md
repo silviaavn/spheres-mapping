@@ -2,7 +2,7 @@
 
 Versi editable (sumber utama): Sheet [Daftar Sumber Data Puskesmas - Mapping FHIR](https://claude.ai/artifact/HRNvr5haWkiSyVHUVakRgj). File ini salinan dari Sheet. Status review di-update di Sheet **dan** di file ini setiap form selesai (lihat `aturan.md`, checklist langkah 6).
 
-Angka code per form diperbarui 2026-11-25 (aturan hitung baru: code SP custom di path coded mana pun, dataAbsentReason, path QuestionnaireResponse valid; path disamakan ke FHIR R4). Total non-unik 7344 payload / 19546 code (Informed Consent #78 dan Master Data tidak masuk total form). Pada 2026-11-26 pembeda payload diperluas (QuestionnaireResponse per kuesioner, CarePlan per `CarePlan.title`, Medication/MedicationStatement/Composition/Consent/DocumentReference per code) dan akhiran `.0` dihapus dari kolom Code (7136 sel); angka per form tidak berubah, **total unik jadi 1458 payload / 3952 code** (rincian per resource: `output.md`). Pada 2026-12-28 ditambah 2 form SIGA (#300–301). Pada 2026-12-30 Kuapps Spheres HT dan DM diganti dengan versi update kader (#114 15 / 258, #115 15 / 260): total non-unik 7386 payload / 19650 code, **total unik 1477 payload / 4009 code**.
+Angka code per form diperbarui 2026-11-25 (aturan hitung baru: code SP custom di path coded mana pun, dataAbsentReason, path QuestionnaireResponse valid; path disamakan ke FHIR R4). Total non-unik 7344 payload / 19546 code (Informed Consent #78 dan Master Data tidak masuk total form). Pada 2026-11-26 pembeda payload diperluas (QuestionnaireResponse per kuesioner, CarePlan per `CarePlan.title`, Medication/MedicationStatement/Composition/Consent/DocumentReference per code) dan akhiran `.0` dihapus dari kolom Code (7136 sel); angka per form tidak berubah, **total unik jadi 1458 payload / 3952 code** (rincian per resource: `output.md`). Pada 2026-12-28 ditambah 2 form SIGA (#300–301). Pada 2026-12-30 Kuapps Spheres HT dan DM diganti dengan versi update kader (hanya baris active = TRUE; #114 10 / 33, #115 10 / 35): total non-unik 7376 payload / 19200 code, **total unik 1470 payload / 3928 code**.
 
 Total: 256 laporan · Masih diperlukan: 237 · Dimapping ke FHIR: 229 · Sudah direview: 8
 
@@ -91,8 +91,8 @@ Total: 256 laporan · Masih diperlukan: 237 · Dimapping ke FHIR: 229 · Sudah d
 | 111 | KuApps BidanKu - Anak Usia Sekolah dan Remaja | 31 / 83 |
 | 112 | KuApps BidanKu - Dewasa | 39 / 122 |
 | 113 | KuApps BidanKu - Lansia | 29 / 121 |
-| 114 | Kuapps Spheres - HT | 15 / 258 |
-| 115 | Kuapps Spheres - DM | 15 / 260 |
+| 114 | Kuapps Spheres - HT | 10 / 33 |
+| 115 | Kuapps Spheres - DM | 10 / 35 |
 | 116 | Kuapps Spheres - TB | 5 / 49 |
 | 118 | Genomics - TB | 8 / 43 |
 | 119 | Genomics - Klebsiella | 10 / 31 |

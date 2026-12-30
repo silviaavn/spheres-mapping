@@ -944,21 +944,21 @@ Perubahan di dictionary yang harus diikuti di pipeline (ingestion BQ / FHIR conv
 
 ## Kuapps Spheres HT / DM versi update kader (2026-12-30)
 
-Sumber: `Mapping_KuApps_SPHERES_-_Form_Caregap_HT.csv` dan `..._DM.csv` (versi update dari form kader, menggantikan versi lama #114 dan #115). Diproses `scripts/kuapps_prepare.py` lalu path diseragamkan ke R4 (P46).
+Sumber: `Mapping_KuApps_SPHERES_-_Form_Caregap_HT.csv` dan `..._DM.csv` (versi update dari form kader, menggantikan versi lama #114 dan #115). Diproses `scripts/kuapps_prepare.py`, path diseragamkan ke R4 (P46). **Kolom `active`: hanya baris TRUE yang dipakai** (HT 158 dari 886 baris, DM 162 dari 890). Baris FALSE (728 per form) = kuesioner matriks versi lama, tidak dihitung.
 
 | Form | Variabel (lama → baru) | Payload | Code | Code SP |
 |---|---|---|---|---|
-| HT | 132 → 143 | 10 → 15 | 243 → 258 | 231 → 236 |
-| DM | 133 → 144 | 10 → 15 | 245 → 260 | 233 → 238 |
+| HT | 132 → 26 | 10 → 10 | 243 → 33 | 231 → 14 |
+| DM | 133 → 27 | 10 → 10 | 245 → 35 | 233 → 16 |
 
-Yang baru: Jenis Kunjungan, Jenis Tugas (Diagnosis/Treatment/Follow-up Gap), "Apakah kunjungan rumah bisa dilakukan?" (Observation SP001154), "Apakah mengetahui alamat baru?" (Observation SP001004) dengan Provinsi, Kabupaten/Kota, Kecamatan, Kelurahan (Observation.component), Foto Bersama Responden dan Foto Rumah (2 Media), serta teks persetujuan (Consent SP001123). DM: "Tanggal Meninggal" berganti nama jadi "Tanggal meninggal".
+Payload sekarang: Encounter, Condition, Observation ×4 (kunjungan rumah SP001154, kondisi responden, alamat baru SP001004, penyebab kematian), Consent, Media ×2 (foto bersama responden, foto rumah), QuestionnaireResponse ×1 (rencana pemeriksaan ke faskes). Sebelumnya QR ada 6 (kuesioner matriks Q00059–Q00064); sekarang semuanya FALSE. "Jenis Survei" (Condition.code.text) juga FALSE, digantikan Jenis Kunjungan (Encounter.extension) dan Jenis Tugas (Encounter.reasonCode SP001151–153).
 
 | ID | Form | Temuan | Status |
 |---|---|---|---|
 | KS-1 | HT, DM | `Encoounter.reasonCode.coding` (typo) dibetulkan jadi `Encounter.reasonCode.coding`; `Encounter.location.reference/display` jadi `Encounter.location.location.reference/display` (R4) | done |
-| KS-2 | HT, DM | "Pindah" dipetakan ke C192586 dengan CodeSystem `http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl`; CodeSystem ini tidak dipakai form lain | open |
-| KS-3 | HT, DM | "Apakah mengetahui alamat baru?" memakai `Observation.valueBoolean`, tapi baris pilihan jawaban memakai `valueCodeableConcept` (SP001004 "Pindah keluar kabupaten"); perlu dipilih satu | open |
-| KS-4 | HT, DM | Condition "Jenis Survei" sekarang `Condition.code.text` (sebelumnya `.coding`), code pembeda tetap 390906007 | asumsi |
+| KS-2 | HT, DM | "Pindah" dipetakan ke C192586 CodeSystem `Thesaurus.owl` | done: dipakai (dikonfirmasi user 2026-12-30) |
+| KS-3 | HT, DM | "Apakah mengetahui alamat baru?": jawaban "Iya, di dalam Kabupaten" memakai `valueBoolean` (code `false`), diubah ke `valueCodeableConcept.coding` seperti "Iya, di luar Kabupaten" (dikonfirmasi user). Code `true` / `false` tanpa CodeSystem, belum jadi code resmi | open (perlu code dan CodeSystem untuk 2 jawaban ini) |
+| KS-4 | HT, DM | Baris FALSE di sumber tidak ikut dihitung; baris pemisah kosong di blok Media hilang, penanda payload Media dipasang ulang di `Media.status` | done |
 
 ## Kobo SDIDTK (#103) dan MMS (#291–296)
 
@@ -981,7 +981,7 @@ Yang baru: Jenis Kunjungan, Jenis Tugas (Diagnosis/Treatment/Follow-up Gap), "Ap
 
 ## Log perubahan revisi
 
-- 2026-12-30: Kuapps Spheres HT dan DM diganti dengan versi update kader (HT 143 variabel, 15 payload, 258 code; DM 144, 15, 260). Temuan KS-1 sampai KS-4.- 2026-12-28 (2): SIGA versi `_2`: SI-5, SI-6, SI-12, SI-14 done; SI-8 tinggal 1 code; SI-7 diperbarui; tambah SI-17–SI-19.
+- 2026-12-30: Kuapps Spheres HT dan DM diganti dengan versi update kader (hanya baris active = TRUE: HT 26 variabel, 10 payload, 33 code; DM 27, 10, 35). Temuan KS-1 sampai KS-4.- 2026-12-28 (2): SIGA versi `_2`: SI-5, SI-6, SI-12, SI-14 done; SI-8 tinggal 1 code; SI-7 diperbarui; tambah SI-17–SI-19.
 - 2026-12-28: Tambah bagian SIGA (Rekap Keluarga 16/44, Pelayanan KB 16/30): perbaikan SI-1–SI-4, temuan SI-5–SI-16, catatan pipeline P47–P48. ⚠️ belum comprehensive review.
 - 2026-11-25 (4): Tambah SKI (3 sheet) dan ganti TB 16K dengan versi revised. Lihat bagian SKI.
 - 2026-11-24: Tambah bagian SISMAL (Regmal 1 20/54, Validasi Indigenous 7/12): asumsi SM1–SM4, temuan SM-1–SM-5, catatan pipeline P44–P45. Verifikasi Uji Silang tidak dihitung (isi salinan TB-TPT). ⚠️ belum comprehensive review.
