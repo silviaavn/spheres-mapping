@@ -91,8 +91,8 @@ Total: 256 laporan · Masih diperlukan: 237 · Dimapping ke FHIR: 229 · Sudah d
 | 111 | KuApps BidanKu - Anak Usia Sekolah dan Remaja | 31 / 83 |
 | 112 | KuApps BidanKu - Dewasa | 39 / 122 |
 | 113 | KuApps BidanKu - Lansia | 29 / 121 |
-| 114 | Kuapps Spheres - HT | 10 / 243 |
-| 115 | Kuapps Spheres - DM | 10 / 245 |
+| 114 | Kuapps Spheres - HT | 15 / 258 |
+| 115 | Kuapps Spheres - DM | 15 / 260 |
 | 116 | Kuapps Spheres - TB | 5 / 49 |
 | 118 | Genomics - TB | 8 / 43 |
 | 119 | Genomics - Klebsiella | 10 / 31 |

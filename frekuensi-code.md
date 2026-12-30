@@ -280,7 +280,7 @@ Frekuensi = di berapa form code (code + CodeSystem) dipakai; angka (Nx) = muncul
 | 272 | 82810-3 | Pregnancy status | loinc | SITB TB 03 SO, SITB TB 03 RO, SITB TB 01, ASIK Kohort WUS (5x), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SIGA Rekap Keluarga, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SISMAL Regmal 1, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Buku KIA 2 - Luaran Kehamilan | 15 |
 | 273 | LA15173-0 | Pregnant | loinc | SITB TB 03 SO, SITB TB 03 RO, SITB TB 01, ASIK Kohort WUS (5x), SIGA Rekap Keluarga, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SISMAL Regmal 1, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Buku KIA 2 - Luaran Kehamilan | 14 |
 | 274 | LA26683-5 | Not Pregnant | loinc | SITB TB 03 SO, SITB TB 03 RO, SITB TB 01, ASIK Kohort WUS (5x), SIGA Rekap Keluarga, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SISMAL Regmal 1, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis, Kobo Buku KIA 2 - Luaran Kehamilan | 14 |
-| 275 | unknown | Unknown | http://terminology.hl7.org/CodeSystem/data-absent-reason | SITB TB 03 SO (2x), SITB TB 03 RO, ePus ANC, ePus INC, SITB TB 01, Buku KIA Anak, KuApps BidanKu Daftar Kehamilan, KuApps BidanKu Luaran Kehamilan, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi (2x), SiGizi Balita BNBA (2x), SiGizi Balita Vitamin A (2x), SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita MPASI (2x), SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi Kohort Ibu (2x), SIM RS Panti Nugroho INC, SIM RS Ummu Hani INC, SIM RS MPH INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu BBL, SIM RS At tin INC, SIM RS At tin BBL, SIM RS Nirmala INC, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul INC, Kobo Buku KIA 1 - ANC (8x), Kobo Buku KIA 3 - PNC, Kobo Neonatus Outcome v2 (27x) | 37 |
+| 275 | unknown | Unknown | http://terminology.hl7.org/CodeSystem/data-absent-reason | SITB TB 03 SO (2x), SITB TB 03 RO, ePus ANC, ePus INC, SITB TB 01, Buku KIA Anak, Kuapps Spheres HT, Kuapps Spheres DM, KuApps BidanKu Daftar Kehamilan, KuApps BidanKu Luaran Kehamilan, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi (2x), SiGizi Balita BNBA (2x), SiGizi Balita Vitamin A (2x), SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita MPASI (2x), SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi Kohort Ibu (2x), SIM RS Panti Nugroho INC, SIM RS Ummu Hani INC, SIM RS MPH INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu BBL, SIM RS At tin INC, SIM RS At tin BBL, SIM RS Nirmala INC, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul INC, Kobo Buku KIA 1 - ANC (8x), Kobo Buku KIA 3 - PNC, Kobo Neonatus Outcome v2 (27x) | 39 |
 | 276 | CP000006 | Paduan OAT | kemkes clinical-term | SITB TB 03 SO, SITB TB 03 RO, SITB TB 01, SITB TB 02 | 4 |
 | 277 | CP000007 | OAT Kategori 1 | kemkes clinical-term | SITB TB 03 SO, SITB TB 03 RO, SITB TB 01 | 3 |
 | 278 | CP000008 | OAT Kategori 2 | kemkes clinical-term | SITB TB 03 SO, SITB TB 03 RO, SITB TB 01 | 3 |
@@ -2563,1443 +2563,1455 @@ Frekuensi = di berapa form code (code + CodeSystem) dipakai; angka (Nx) = muncul
 | 2555 | SP000711 | Rencana mengganti kontrasepsi | kemkes sp | KuApps BidanKu Dewasa | 1 |
 | 2556 | SP000712 | Tanggal rencana mulai mengganti kontrasepsi | kemkes sp | KuApps BidanKu Dewasa | 1 |
 | 2557 | 304492001 | Activities of daily living assessment | snomed | KuApps BidanKu Lansia | 1 |
-| 2558 | 390906007 | Follow-up encounter | snomed | Kuapps Spheres HT, Kuapps Spheres DM, Kuapps Spheres TB | 3 |
-| 2559 | 418138009 | Patient condition finding | snomed | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2560 | SP001004 | Pindah keluar kabupaten | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2561 | SP001005 | Data ditemukan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2562 | SP001006 | Tidak ditemukan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2563 | SP001007 | Ya, ke Posbindu | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2564 | SP001008 | Ya, ke Klinik Swasta | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2565 | SP001009 | Ya, ke Rumah Sakit | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2566 | SP001010 | Ya, di kegiatan Prolanis | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2567 | SP001011 | Pasien ternyata rutin kontrol ke PKM | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2568 | SP001012 | Tidak | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2569 | SP001013 | Responden punya dan minum obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2570 | SP001014 | Responden tidak pernah atau tidak lagi minum obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2571 | SP001015 | Obat bisa difoto seluruhnya | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
-| 2572 | SP001016 | Obat bisa difoto sebagian | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
-| 2573 | SP001017 | Obat disimpan oleh anggota keluarga lain | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
-| 2574 | SP001018 | Obat hilang | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
-| 2575 | SP001019 | Obat habis | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
-| 2576 | SP001020 | Lupa menyimpan dimana | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
-| 2577 | SP001021 | Suspek punya dan minum obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2578 | SP001022 | Suspek tidak pernah atau tidak lagi minum obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2579 | SP001023 | Pasien dirujuk ke Rumah Sakit | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2580 | SP001024 | Berobat di Puskesmas (tidak pernah rujuk) | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2581 | SP001025 | Periksa di klinik mandiri | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2582 | SP001026 | Rujuk balik ke Puskesmas dari RS (PRB) | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2583 | SP001027 | Surat rujukan hilang | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
-| 2584 | SP001028 | Surat rujukan disimpan oleh anggota keluarga | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
-| 2585 | SP000407 | Privasi | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x), Kobo Buku KIA 1 - ANC | 3 |
-| 2586 | SP001029 | Beli obat sendiri | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2587 | SP001030 | Punya obat di rumah | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2588 | SP001031 | Obat tidak tersedia di RS | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2589 | SP001032 | Mengambil obat di apotek luar RS | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2590 | SP001033 | Terapi belum membutuhkan obat | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2591 | SP001034 | Obat dihentikan | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2592 | SP001035 | Obat diganti | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2593 | SP001036 | Sengaja tidak mengambil obat | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2594 | SP001037 | Kendala administrasi | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2595 | SP001038 | Tidak tahu | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
-| 2596 | SP001039 | Seluruh obat dari Puskesmas | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2597 | SP001040 | Sebagian obat dari Puskesmas, sebagian apotek luar | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2598 | SP001041 | Seluruh obat dari apotek luar | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2599 | SP001042 | Tidak mendapat obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2600 | SP001043 | Metformin | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2601 | SP001044 | Glimepiride | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2602 | SP001045 | Injeksi Insulin | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2603 | SP001046 | Amlodipine | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2604 | SP001047 | Captopril | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2605 | SP001048 | Cadesartan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2606 | SP001049 | Bisoprolol | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2607 | SP001050 | Spironolakton | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2608 | SP001051 | 500 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2609 | SP001052 | 850 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2610 | SP001053 | 0.5 tablet 1 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2611 | SP001054 | 1 tablet 1 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2612 | SP001055 | 1.5 tablet 1 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2613 | SP001056 | 2 tablet 1 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2614 | SP001057 | 0.5 tablet 2 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2615 | SP001058 | 1 tablet 2 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2616 | SP001059 | 1.5 tablet 2 kali | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2617 | SP001060 | 2 tablet 2 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2618 | SP001061 | 0.5 tablet 3 kali | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2619 | SP001062 | 1 tablet 3 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2620 | SP001063 | 1.5 tablet 3 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2621 | SP001064 | 2 tablet 3 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
-| 2622 | SP001065 | 1 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2623 | SP001066 | 2 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2624 | SP001067 | 3 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2625 | SP001068 | 4 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
-| 2626 | SP001069 | 100 unit/mL, 3 mL | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2627 | SP001070 | 1 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2628 | SP001071 | 2 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2629 | SP001072 | 3 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2630 | SP001073 | 4 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2631 | SP001074 | 5 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2632 | SP001075 | 6 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2633 | SP001076 | 5 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
-| 2634 | SP001077 | 10 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
-| 2635 | SP001078 | 12.5 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2636 | SP001079 | 25 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
-| 2637 | SP001080 | 50 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
-| 2638 | SP001081 | 8 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2639 | SP001082 | 16 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2640 | SP001083 | 32 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2641 | SP001084 | 2.5 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2642 | SP001085 | 100 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2643 | SP001086 | Bisa | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2644 | SP001087 | Tidak, responden stroke | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2645 | SP001088 | Tidak, responden lansia | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2646 | SP001089 | Tidak, responden memiliki gangguan penglihatan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2647 | SP001090 | Tidak, respondedn ODGJ | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2648 | SP001091 | Tidak, responden memiliki gangguan kognitif (contoh: Demensia) | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
-| 2649 | SP001092 | Responden paham | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM (2x) | 2 |
-| 2650 | SP001093 | Responden memiliki pertanyaan lanjutan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM (2x) | 2 |
-| 2651 | SP001108 | Kader | kemkes sp | Kuapps Spheres TB (6x) | 1 |
-| 2652 | SP001109 | Pribadi | kemkes sp | Kuapps Spheres TB (2x) | 1 |
-| 2653 | 40683002 | Parent | snomed | Kuapps Spheres TB (4x), MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 4 |
-| 2654 | 67822003 | Child | snomed | Kuapps Spheres TB (4x) | 1 |
-| 2655 | 427568008 | Neighbor | snomed | Kuapps Spheres TB (4x) | 1 |
-| 2656 | SP001110 | Tidak ada nomor HP pribadi/suami/istri/orang tua/anak/kader/tetangga | kemkes sp | Kuapps Spheres TB (2x), Kobo Neonatus Outcome v2 | 2 |
-| 2657 | 86372007 | Grandchild | snomed | Kuapps Spheres TB (4x) | 1 |
-| 2658 | SP001111 | Nomor HP tervalidasi dapat terhubung | kemkes sp | Kuapps Spheres TB (2x), Kobo Neonatus Outcome v2 | 2 |
-| 2659 | SP001112 | Nomor HP tervalidasi tidak dapat terhubung | kemkes sp | Kuapps Spheres TB (2x), Kobo Neonatus Outcome v2 | 2 |
-| 2660 | SP001113 | Tidak ada nomor HP yang terhubung | kemkes sp | Kuapps Spheres TB (2x), Kobo Neonatus Outcome v2 | 2 |
-| 2661 | SP001114 | Tahap awal | kemkes sp | Kuapps Spheres TB | 1 |
-| 2662 | SP001115 | Tahap lanjutan | kemkes sp | Kuapps Spheres TB | 1 |
-| 2663 | SP001116 | Pasien dewasa mengambil obat sendiri | kemkes sp | Kuapps Spheres TB | 1 |
-| 2664 | SP001117 | Pasien dewasa mengambil obat diwakilkan | kemkes sp | Kuapps Spheres TB | 1 |
-| 2665 | SP001118 | Pasien anak diwakilkan | kemkes sp | Kuapps Spheres TB | 1 |
-| 2666 | LA13834-9 | 1-2 times per week | loinc | Kuapps Spheres TB | 1 |
-| 2667 | LA13853-9 | 3-4 times per week | loinc | Kuapps Spheres TB | 1 |
-| 2668 | LA13860-4 | 5-6 times per week | loinc | Kuapps Spheres TB | 1 |
-| 2669 | 69548-6 | Genetic variant assessment | loinc | Genomics TB (2x), Genomics Klebsiella (3x), Genomics Dengue (2x) | 3 |
-| 2670 | LA9634-2 | Absent | loinc | Genomics TB, Genomics Klebsiella, Genomics Dengue, Kobo Buku KIA 1 - ANC | 4 |
-| 2671 | LA18198-4 | No Call | loinc | Genomics TB, Genomics Klebsiella, Genomics Dengue | 3 |
-| 2672 | LA9633-4 | Present | loinc | Genomics TB, Genomics Klebsiella, Genomics Dengue, Kobo Buku KIA 1 - ANC | 4 |
-| 2673 | 48005-3 | Amino acid change (pHGVS) | loinc | Genomics TB, Genomics Dengue | 2 |
-| 2674 | 81290-9 | Genomic DNA change (gHGVS) | loinc | Genomics TB | 1 |
-| 2675 | 48013-7 | Genomic reference sequence [ID] | loinc | Genomics TB | 1 |
-| 2676 | 82121-5 | Allelic read depth | loinc | Genomics TB | 1 |
-| 2677 | 48018-6 | Gene studied [ID] | loinc | Genomics TB, Genomics Klebsiella, Genomics Dengue | 3 |
-| 2678 | 887081 | gyrB | https://www.ncbi.nlm.nih.gov/gene | Genomics TB | 1 |
-| 2679 | 81254-5 | Genomic allele start-end | loinc | Genomics TB | 1 |
-| 2680 | 51961-1 | Genetic variation's effect on drug efficacy | loinc | Genomics TB, Genomics Klebsiella | 2 |
-| 2681 | 40877002 | Product containing streptomycin | snomed | Genomics TB | 1 |
-| 2682 | 1010205001 | Medicinal product containing fluoroquinolone and acting as antibacterial agent | snomed | Genomics TB, Genomics Klebsiella | 2 |
-| 2683 | 96087006 | Product containing levofloxacin | snomed | Genomics TB | 1 |
-| 2684 | 371296007 | Product containing moxifloxacin | snomed | Genomics TB | 1 |
-| 2685 | 96086002 | Product containing ofloxacin | snomed | Genomics TB | 1 |
-| 2686 | 7577004 | Product containing ciprofloxacin | snomed | Genomics TB | 1 |
-| 2687 | 371238005 | Product containing gatifloxacin | snomed | Genomics TB | 1 |
-| 2688 | 48836000 | Product containing amikacin | snomed | Genomics TB | 1 |
-| 2689 | 71451001 | Product containing kanamycin | snomed | Genomics TB | 1 |
-| 2690 | 14170004 | Product containing capreomycin | snomed | Genomics TB | 1 |
-| 2691 | 414148003 | Product containing ethionamide | snomed | Genomics TB | 1 |
-| 2692 | 125695009 | Product containing linezolid | snomed | Genomics TB | 1 |
-| 2693 | 714087008 | Product containing bedaquiline | snomed | Genomics TB | 1 |
-| 2694 | 72924009 | Product containing clofazimine | snomed | Genomics TB | 1 |
-| 2695 | 48019-4 | DNA change type | loinc | Genomics TB | 1 |
-| 2696 | 53037-8 | Genetic variation clinical significance [Imp] | loinc | Genomics TB | 1 |
-| 2697 | LA26333-7 | Uncertain significance | loinc | Genomics TB | 1 |
-| 2698 | SP000478 | Assoc w R | kemkes sp | Genomics TB | 1 |
-| 2699 | SP000479 | Assoc w R - Interim | kemkes sp | Genomics TB | 1 |
-| 2700 | SP000480 | Not assoc w R - Interim | kemkes sp | Genomics TB | 1 |
-| 2701 | SP000481 | Not assoc w R | kemkes sp | Genomics TB | 1 |
-| 2702 | 614-8 | Mycobacterial strain [Type] in Isolate by Mycobacterial subtyping | loinc | Genomics TB | 1 |
-| 2703 | 90246-0 | Bacterial whole genome [Nucleotide sequence] in Isolate by Sequencing | loinc | Genomics TB | 1 |
-| 2704 | SP000678 | Klebsiella pneumoniae capsular type [Identifier] by genomic analysis | kemkes sp | Genomics Klebsiella | 1 |
-| 2705 | SP000679 | Klebsiella pneumoniae clonal complex [Identifier] by genomic analysis | kemkes sp | Genomics Klebsiella | 1 |
-| 2706 | SP000680 | Klebsiella pneumoniae virulence score [Numeric] by genomic analysis | kemkes sp | Genomics Klebsiella | 1 |
-| 2707 | 765422000 | Product containing beta-lactam | snomed | Genomics Klebsiella | 1 |
-| 2708 | 324116004 | Product containing aminoglycoside | snomed | Genomics Klebsiella | 1 |
-| 2709 | 763878009 | Product containing macrolide | snomed | Genomics Klebsiella | 1 |
-| 2710 | 66261008 | Product containing tetracycline | snomed | Genomics Klebsiella | 1 |
-| 2711 | 763875007 | Product containing sulfonamide | snomed | Genomics Klebsiella | 1 |
-| 2712 | 32792001 | Product containing trimethoprim | snomed | Genomics Klebsiella | 1 |
-| 2713 | 57191001 | Product containing chloramphenicol | snomed | Genomics Klebsiella | 1 |
-| 2714 | 73074003 | Product containing colistin | snomed | Genomics Klebsiella | 1 |
-| 2715 | 350134005 | Product containing carbapenem | snomed | Genomics Klebsiella | 1 |
-| 2716 | 612-2 | Bacterial strain [Type] in Isolate by Bacteria subtyping | loinc | Genomics Klebsiella | 1 |
-| 2717 | SP000681 | Extensively drug resistant klebsiella | kemkes sp | Genomics Klebsiella | 1 |
-| 2718 | SP000682 | Core genome MLST [Type] in Isolate by Sequencing | kemkes sp | Genomics Klebsiella (2x), Genomics Dengue (2x) | 2 |
-| 2719 | SP000690 | Loci called | kemkes sp | Genomics Klebsiella, Genomics Dengue | 2 |
-| 2720 | SP000691 | Total loci in scheme | kemkes sp | Genomics Klebsiella, Genomics Dengue | 2 |
-| 2721 | SP000692 | Call rate | kemkes sp | Genomics Klebsiella, Genomics Dengue | 2 |
-| 2722 | 86206-0 | Whole genome sequence analysis in Blood or Tissue by Molecular genetics method | loinc | Genomics Dengue | 1 |
-| 2723 | valuestring |  | Viral Consensus Genome Sequence | Genomics Dengue | 1 |
-| 2724 | 31343-7 | Dengue virus Ab [Presence] in Specimen | loinc | Genomics Dengue | 1 |
-| 2725 | Serotype |  |  | Genomics Dengue | 1 |
-| 2726 | Genotype |  |  | Genomics Dengue | 1 |
-| 2727 | Confidence |  |  | Genomics Dengue | 1 |
-| 2728 | 81247-9 | Master HL7 genetic variant reporting panel | loinc | Genomics Dengue | 1 |
-| 2729 | 14679004 | Occupation | kemkes clinical-term | KuApps BidanKu Tambah Pasien | 1 |
-| 2730 | 87520-3 | Coverage type | loinc | KuApps BidanKu Tambah Pasien | 1 |
-| 2731 | SP000652 | Jaminan Kesehatan Nasional (JKN) | kemkes sp | KuApps BidanKu Tambah Pasien, SiGizi Kohort Ibu | 2 |
-| 2732 | SP000926 | Jamkesda | kemkes sp | KuApps BidanKu Tambah Pasien | 1 |
-| 2733 | SP000927 | Jampersal | kemkes sp | KuApps BidanKu Tambah Pasien | 1 |
-| 2734 | SP000462 | Ibu hamil sudah membuat rencana cara pergi ke rumah sakit untuk persalinan | kemkes sp | KuApps BidanKu Daftar Kehamilan | 1 |
-| 2735 | SP000497 | Rencana moda transportasi yang akan digunakan untuk persalinan di fasilitas kesehatan | kemkes sp | KuApps BidanKu Daftar Kehamilan | 1 |
-| 2736 | 870595007 | Walking | snomed | KuApps BidanKu Daftar Kehamilan | 1 |
-| 2737 | 22674006 | Motor bus, device | snomed | KuApps BidanKu Daftar Kehamilan | 1 |
-| 2738 | SP000463 | Ibu hamil punya dukungan keluarga untuk rencana persalinan | kemkes sp | KuApps BidanKu Daftar Kehamilan | 1 |
-| 2739 | SP000464 | Ibu hamil sudah memiliki persiapan untuk melakukan ASI Eksklusif selama 6 bulan | kemkes sp | KuApps BidanKu Daftar Kehamilan | 1 |
-| 2740 | 360875003 | Moving to new residence | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2741 | 1290152008 | Singleton pregnancy | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2742 | 11636-8 | [#] Births.live | loinc | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2743 | 415105001 | Placental abruption | snomed | KuApps BidanKu Luaran Kehamilan (2x), SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
-| 2744 | 270500004 | Prolapsed cord | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2745 | 15028002 | Abnormal fetal presentation | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2746 | SP000724 | Tanggal Abortus | kemkes sp | KuApps BidanKu Luaran Kehamilan, SiGizi Ibu Nifas | 2 |
-| 2747 | SP000890 | Penyebab abortus | kemkes sp | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2748 | 70591005 | Fetal disorder | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2749 | 17382005 | Cervical incompetence | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2750 | 37849005 | Congenital uterine anomaly | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2751 | 417746004 | Traumatic injury | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2752 | 34801009 | Ectopic pregnancy | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2753 | 417044008 | Hydatidiform mole, benign | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2754 | 35999006 | Blighted ovum | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2755 | LA33555-6 | Dilation of cervix uteri and curettage for termination of pregnancy | loinc | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2756 | SP000515 | Tempat kuretase | kemkes sp | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
-| 2757 | 57062-2 | [#] Births.stillborn | loinc | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2758 | N | Neonatal death | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
-| 2759 | P07 | Disorders related to short gestation and low birth weight, not elsewhere classified | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
-| 2760 | P21 | Birth asphyxia | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
-| 2761 | N6 | Infection | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (4x) | 2 |
-| 2762 | N1 | Congenital malformations, deformations and chromosomal abnormalities | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
-| 2763 | 237361005 | Antepartum fetal death | snomed | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SiGizi Kohort Ibu | 3 |
-| 2764 | 237362003 | Intrapartum fetal death | snomed | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
-| 2765 | SP000460 | Komplikasi terkait aborsi | kemkes sp | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2766 | 34430009 | Rupture of uterus | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
-| 2767 | SP000943 | > 3 porsi | kemkes sp | KuApps BidanKu PHBS | 1 |
-| 2768 | SP000944 | 3 porsi | kemkes sp | KuApps BidanKu PHBS | 1 |
-| 2769 | SP000945 | < 3 porsi | kemkes sp | KuApps BidanKu PHBS | 1 |
-| 2770 | SP000956 | Rp. 2,000,000 - Rp. 2,999,999 | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
-| 2771 | SP000957 | Rp. 3,000,000 - Rp. 4,999,999 | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
-| 2772 | SP000958 | Rp. 5,000,000 - Rp. 9,999,999 | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
-| 2773 | SP000959 | ≥ Rp 10.000.000 | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
-| 2774 | SP000971 | Closet | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
-| 2775 | 178 | OPV | http://hl7.org/fhir/sid/cvx | KuApps BidanKu Imunisasi (4x), Kobo Buku KIA 5 - Vaksinatorku (4x) | 2 |
-| 2776 | 119 | rotavirus, monovalent | http://hl7.org/fhir/sid/cvx | KuApps BidanKu Imunisasi (3x) | 1 |
-| 2777 | 134 | Japanese Encephalitis IM | http://hl7.org/fhir/sid/cvx | KuApps BidanKu Imunisasi (2x) | 1 |
-| 2778 | SP000402 | Kepemilikan Nomor Induk Kependudukan | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x), Kobo Neonatus Outcome v2 (3x) | 6 |
-| 2779 | SP000403 | Alasan Tidak Ada Nomor Induk Kependudukan | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (2x), MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (2x), Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x) | 8 |
-| 2780 | SP000404 | Tidak Punya Kartu Tanda Penduduk | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (2x), MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x) | 8 |
-| 2781 | SP000405 | Tidak Membawa Kartu Tanda Penduduk | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (2x), MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x) | 8 |
-| 2782 | SP000406 | Kartu Tanda Penduduk Hilang | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (2x), MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x) | 8 |
-| 2783 | 397644002 | Right to privacy maintained | snomed | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (3x), MMS - Survei Demografi (Listing Responden) (2x), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x), Kobo Neonatus Outcome v2 (2x) | 8 |
-| 2784 | SP000519 | Tipe Intervensi Puskesmas | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
-| 2785 | SP000520 | Blister Digital | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
-| 2786 | SP000521 | Blister Non Digital | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
-| 2787 | SP000522 | Botol Digital | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
-| 2788 | SP000523 | Botol Non Digital | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
-| 2789 | 280147009 | Type of activity | snomed | MMS - Pemantauan Distribusi dan Konsumsi (2x) | 1 |
-| 2790 | SP000445 | Pemantauan Distribusi MMS Botol | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2791 | SP000446 | Pemantauan Distribusi MMS Blister | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2792 | SP000469 | Jenis Pemantauan Kalsium | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2793 | SP000470 | Pemantauan Distribusi Kalsium | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2794 | SP000471 | Pemantauan Konsumsi Kalsium | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2795 | 92006039 | MMS Multivitamin Ibu Hamil Tablet Salut Selaput | http://sys-ids.kemkes.go.id/kf | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2796 | 93022220 | Calcium Lactate 500 mg Tablet (MERSIFARMA TIRMAKU MERCUSANA) | http://sys-ids.kemkes.go.id/kf | MMS - Pemantauan Distribusi dan Konsumsi (3x) | 1 |
-| 2797 | SP000640 | Konsumsi kalsium setiap hari | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2798 | SP000642 | Alasan tidak mengonsumsi kalsium | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2799 | 1303576005 | Forgets to take medication | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2800 | 182844005 | Drug not taken - dislike taste | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2801 | SP000636 | Malas mengonsumsi | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi (2x) | 1 |
-| 2802 | SP000637 | Minum vitamin lain | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi (2x) | 1 |
-| 2803 | 275929009 | Tablets too large to swallow | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2804 | 182856006 | Drug not available due to being out of stock | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2805 | 419219000 | Nausea and vomiting caused by drug | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2806 | SP000639 | Bau tidak enak | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi (2x) | 1 |
-| 2807 | 182863006 | Drug not taken - dislike form |  | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2808 | SP000638 | Warna MMS berubah | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2809 | 102877006 | Nulliparous |  | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2810 | 105651000119100 | Past pregnancy history of pre-eclampsia |  | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2811 | 55464009 | Systemic lupus erythematosus | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2812 | 167275009 | Urine protein test = + | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2813 | 1303255001 | Medium risk pregnancy | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2814 | 47200007 | High risk pregnancy | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
-| 2815 | SP000829 | IC Keikutsertaan Program MMS | kemkes sp | MMS - Informed Consent | 1 |
-| 2816 | SP000830 | IC Pengambilan Sampel Darah | kemkes sp | MMS - Informed Consent | 1 |
-| 2817 | 313334002 | Blood sample taken | snomed | MMS - Informed Consent | 1 |
-| 2818 | 385652002 | Started | snomed | MMS - Informed Consent | 1 |
-| 2819 | 399488007 | Midline | snomed | MMS - Informed Consent | 1 |
-| 2820 | 261782000 | End | snomed | MMS - Informed Consent | 1 |
-| 2821 | 3157-5 | Volume of Blood | loinc | MMS - Informed Consent | 1 |
-| 2822 | SP000408 | Kepemilikan BPJS | kemkes sp | MMS - Master Database Responden, Kobo Buku KIA 1 - ANC | 2 |
-| 2823 | 734005006 | Telephone number | snomed | MMS - Master Database Responden, MMS - Survei Demografi (Listing Responden) | 2 |
-| 2824 | SP000516 | Tidak punya HP | kemkes sp | MMS - Master Database Responden, MMS - Survei Demografi (Listing Responden), Kobo Neonatus Outcome v2 (2x) | 3 |
-| 2825 | SP000517 | HP hilang | kemkes sp | MMS - Master Database Responden, MMS - Survei Demografi (Listing Responden), Kobo Neonatus Outcome v2 (2x) | 3 |
-| 2826 | SP000409 | Rekan Serumah | kemkes sp | MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 3 |
-| 2827 | 113163005 | Friend | snomed | MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 3 |
-| 2828 | 105529008 | Lives alone | snomed | MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 3 |
-| 2829 | 702479006 | At high risk of sexually transmitted infection | snomed | MMS - Master Database Responden, MMS - Survei Sosio Ekonomi (2x), Kobo Buku KIA 1 - ANC | 3 |
-| 2830 | SP000524 | Umur pada saat perkawinan pertama | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2831 | SP000525 | Jumlah tahun dalam ikatan perkawinan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2832 | 442288006 | Female condom, device | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2833 | 225371000 | Uses natural method of contraception | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2834 | 224525003 | Number in household | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2835 | SP000526 | Tidak bisa membaca sama sekali | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2836 | SP000527 | Hanya bisa membaca sebagian kalimat | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2837 | SP000528 | Bisa membaca seluruh kalimat | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2838 | 193699007 | Blindness - both eyes | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2839 | SP000529 | Hampir setiap hari | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
-| 2840 | SP000530 | 1 minggu sekali | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
-| 2841 | SP000531 | kurang dari 1 kali seminggu | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
-| 2842 | SP000532 | tidak sama sekali | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
-| 2843 | 160943002 | Lives in own home | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2844 | 224213000 | Lives in rented accommodation | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2845 | SP000533 | Bebas Sewa | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2846 | SP000534 | Rumah Dinas | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2847 | SP000535 | Rumah Keluarga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2848 | SP000536 | Jerami/daun kelapa | kemkes sp | MMS - Survei Sosio Ekonomi (2x) | 1 |
-| 2849 | SP000537 | Rumput tanah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2850 | SP000538 | Anyaman kasar | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2851 | 698018008 | Bamboo | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2852 | SP000539 | Seng/atap loga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2853 | 16369005 | Asbestos | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2854 | SP000540 | Genteng | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2855 | SP000541 | Beton | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2856 | SP000542 | Seng | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2857 | SP000543 | Sirap atap | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2858 | SP000544 | Tebu/daun kelapa/batang pohon | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2859 | SP000545 | Bambu dengan lumpur/tanah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2860 | SP000546 | Batu dengan lumpur | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2861 | SP000547 | Bata tanah tanpa pelapis | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2862 | SP000548 | Kayu lapis (plywood) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2863 | SP000549 | Kardus | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2864 | SP000550 | Kayu bekas | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2865 | SP000551 | Anyaman Bambu | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2866 | SP000552 | Batu dengan kapur/semen | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2867 | SP000553 | Batako semen | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2868 | SP000554 | Bata tanah berlapis semen | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2869 | SP000555 | Papan kayu/sirap | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2870 | SP000556 | Kawat Plester | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2871 | SP000557 | GRC/Gypsum/Asbes | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2872 | SP000558 | Tanah/pasir/kotoran | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2873 | SP000559 | Papan kayu | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2874 | SP000560 | Anyaman daun kelapa/bambu | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2875 | SP000561 | Parket atau kayu yang dipoles | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2876 | SP000562 | Vinyl atau aspal lembaran | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2877 | SP000563 | Keramik atau marmer | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2878 | SP000564 | Ubin keramik | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2879 | SP000565 | Semen/Bata merah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2880 | SP000566 | Karpet | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2881 | SP000567 | Air ledeng - masuk ke dalam rumah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2882 | SP000568 | Air ledeng - ke halaman atau lahan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2883 | SP000569 | Air ledeng - ke rumah tetangga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2884 | SP000570 | Sumur bor atau pompa tangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2885 | SP000571 | Sumur gali - terlindung | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2886 | SP000572 | Sumur gali - tidak terlindung | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2887 | SP000573 | Mata air - terlindung | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2888 | SP000574 | Mata air - tidak terlindung | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2889 | SP000575 | Air hujan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2890 | SP000576 | Mobil tangki | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2891 | SP000577 | Gerobak air dengan tangki kecil | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2892 | SP000578 | Air permukaan (sungai/bendungan/danau/kolam/selokan/saluran irigasi) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2893 | SP000579 | Air kemasan botol | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2894 | SP000580 | Air isi ulang | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2895 | SP000581 | Dimasak/Didihkan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2896 | SP000582 | Tambahkan pemutih/klorin | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2897 | SP000583 | Saring dengan kain | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2898 | SP000584 | Gunakan saringan air (keramik/pasir/komposit, dll) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2899 | SP000585 | Disinfeksi dengan sinar matahari | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2900 | SP000586 | Diamkan hingga mengendap | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2901 | SP000587 | Milik pribadi dengan tangki septik | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2902 | SP000588 | Milik pribadi tanpa tangki septik | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2903 | SP000589 | Bersama/umum | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2904 | SP000590 | Sungai/aliran air/parit | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2905 | SP000591 | Pantai | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2906 | SP000592 | Kolam/telaga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2907 | SP000593 | Lubang tanah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2908 | SP000594 | Halaman/semak/hutan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2909 | SP000595 | Listrik PLN | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2910 | SP000596 | Listrik non PLN | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2911 | SP000597 | Petromak/aladin | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2912 | SP000598 | Pelita/sentir/obor | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2913 | SP000599 | Dalam rumah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2914 | SP000600 | Di bangunan terpisah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2915 | SP000601 | Di luar ruangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2916 | SP000602 | Listrik | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2917 | SP000603 | LPG | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2918 | SP000604 | Gas Alam (City Gas/CNG/LNG) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2919 | SP000605 | Biogas (Gas dari limbah organik) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2920 | SP000606 | Minyak tanah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2921 | SP000607 | Batu bara/lignit | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2922 | SP000608 | Arang | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2923 | SP000609 | Kayu bakar | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2924 | SP000610 | Pertanian, perburuan, dan kehutanan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2925 | SP000611 | Perikanan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2926 | SP000612 | Pertambangan dan penggalian | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2927 | SP000613 | Industri pengolahan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2928 | SP000614 | Litrik, gas, dan air | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2929 | SP000615 | Konstruksi | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2930 | SP000616 | Perdagangan besar dan eceran | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2931 | SP000617 | Penyediaan akomodasi & penyediaan makan dan minum | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2932 | SP000618 | Transportasi, pergudangan, dan komunikasi | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2933 | SP000619 | Perantara keuangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2934 | SP000620 | Real estate, usaha persewaan dan jasa perusahaan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2935 | SP000621 | Administrasi pemerintahan, pertahanan, dan jaminan sosial wajib | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2936 | SP000622 | Jasa pendidikan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2937 | SP000623 | Jasa kesehatan dan kegiatan sosial | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2938 | SP000624 | Jasa kemasyarakatan, sosial, budaya, dan perorangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2939 | SP000625 | Jasa perorangan yang melayanani rumah tangga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2940 | SP000626 | Badan internasional dan badan ekstra internasional lainnya | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2941 | 18213006 | Electricity | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2942 | 360004001 | Radio | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2943 | 255712000 | Television | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2944 | 160941000 | Telephone in house | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2945 | 706692004 | Computer | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2946 | 21546008 | Refrigerator, device | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2947 | 261259003 | Fan | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2948 | 470667006 | Laundry washing machine | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2949 | 15000008 | Air-conditioner | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2950 | SP000627 | Jam tangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2951 | 1187059002 | Smartphone | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2952 | 90963000 | Animal drawn vehicle, device | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2953 | 49623006 | Powered watercraft, device | snomed | MMS - Survei Sosio Ekonomi | 1 |
-| 2954 | 276727009 | Null | snomed | MMS - Survei Sosio Ekonomi (6x) | 1 |
-| 2955 | SP000628 | 1 hingga 4 | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
-| 2956 | SP000629 | 5 hingga 9 | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
-| 2957 | SP000630 | 10+ | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
-| 2958 | SP000631 | 1 hingga 9 | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2959 | SP000632 | 10 hingga 29 | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2960 | SP000633 | 30+ | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
-| 2961 | SP000518 | Lupa nomor HP | kemkes sp | MMS - Survei Demografi (Listing Responden) | 1 |
-| 2962 | SP000508 | Call Centre | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2963 | SP000509 | Operator | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2964 | SP000502 | Alasan kehamilan selesai | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2965 | 237364002 | Stillbirth | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2966 | 57797005 | Induced termination of pregnancy | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2967 | 77386006 | Pregnancy | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC | 2 |
-| 2968 | 272058002 | Past pregnancy history of delivery procedure | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC (2x) | 2 |
-| 2969 | 726624001 | Past pregnancy history of previous delivery by vacuum extraction | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC (3x) | 2 |
-| 2970 | 161813007 | Past pregnancy history of previous forceps delivery | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC (3x) | 2 |
-| 2971 | 275568006 | Past pregnancy history of normal delivery | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC (2x) | 2 |
-| 2972 | 432678004 | Indication for procedure | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2973 | 249197004 | Postpartum condition of mother | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 2 - Luaran Kehamilan | 2 |
-| 2974 | 419620001 | Death | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2975 | PC000004 | KB Pasca Persalinan |  | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2976 | 445375000 | Does not use contraception | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 2 - Luaran Kehamilan | 2 |
-| 2977 | 81954-0 | Date of death [Date] | loinc | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (2x) | 1 |
-| 2978 | 81955-7 | Time of death [ClockTime] | loinc | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (2x) | 1 |
-| 2979 | GROUP-3 | Obstetric haemorrhage | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (3x) | 1 |
-| 2980 | O46 | Antepartum haemorrhage, not elsewhere classified | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2981 | O72 | Postpartum haemorrhage | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2982 | GROUP-4 | Pregnancy-related infection | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2983 | O85 | Puerperal sepsis | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2984 | Diagnose | ICD-10 | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2985 | O66.9 | Obstructed labour, unspecified | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2986 | GROUP-2 | Hypertensive disorders in pregnancy, childbirth, and the puerperium | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (2x) | 1 |
-| 2987 | O14.9 | Pre-eclampsia, unspecified | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2988 | O15 | Eclampsia | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2989 | O71.1 | Rupture of uterus during labour | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2990 | GROUP-1 | Pregnancy with abortive outcome | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2991 | O07.8 | Other and unspecified failed attempted abortion, with other and unspecified complications | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2992 | GROUP-7 | Non-obstetric complications | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2993 | O99.8 | Other specified diseases and conditions complicating pregnancy, childbirth and the puerperium | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2994 | SP000511 | Belum Ada Akta Kelahiran | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2995 | SP000512 | Belum Melengkapi Kebutuhan Administrasi | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2996 | 278978003 | Well baby | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2997 | SP000513 | Segera menangis | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2998 | SP000514 | Menangis beberapa saat | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 2999 | 715041009 | Does not cry | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3000 | 95442007 | Peripheral cyanosis | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3001 | 95617006 | Neonatal cyanosis | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3002 | 255399007 | Congenital | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3003 | 68688001 | Curettage | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3004 | N9 | Low birth weight and prematurity | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3005 | N4 | Complications of intrapartum events | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3006 | A33 | Tetanus neonatorum | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3007 | G03.9 | Meningitis, unspecified | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3008 | P23 | Congenital pneumonia | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3009 | P36 | Bacterial sepsis of newborn | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3010 | Q89 | Other congenital malformations, not elsewhere classified | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3011 | 52480-1 | Anthropometric Measures | loinc | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
-| 3012 | 243790003 | Infection screening | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3013 | SP000834 | Survei umum | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita, SIM RS Goetoeng PNC | 4 |
-| 3014 | SP000835 | Survei umum crosscheck | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita | 3 |
-| 3015 | SP000836 | Survei ibu hamil | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita | 3 |
-| 3016 | SP000837 | Survei ibu hamil crosscheck | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita | 3 |
-| 3017 | SP000838 | Ya, ≤ 2 minggu terakhir | kemkes sp | SKI - Sahabat Sehat Household Survey (5x) | 1 |
-| 3018 | SP000839 | Ya, > 2 minggu - 1 bulan | kemkes sp | SKI - Sahabat Sehat Household Survey (5x) | 1 |
-| 3019 | QRI000014 | Tidak | kemkes clinical-term | SKI - Sahabat Sehat Household Survey (7x) | 1 |
-| 3020 | SP000872 | Oralit | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3021 | SP000873 | Larutan Gula Garam (LGG) | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3022 | SP000874 | Probiotik | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3023 | SP000875 | Obat anti diare | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3024 | SP000876 | Antibiotik | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3025 | 788062371000119104 | Acute cough | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3026 | 82272006 | Common cold | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3027 | 267102003 | Sore throat | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3028 | SP000856 | Tidak Mengalami Gejala Apapun | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) | 2 |
-| 3029 | SP000877 | Pemeriksaan Antigen dan/atau PCR COVID 19 | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3030 | 1240581000000104 | Severe acute respiratory syndrome coronavirus 2 detected | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3031 | 1240591000000102 | Severe acute respiratory syndrome coronavirus 2 not detected | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3032 | SP000878 | Ya, kurang dari 1 bulan terakhir | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3033 | SP000879 | Ya, 1-12 bulan yang lalu | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3034 | 162467007 | Free of symptoms | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3035 | SP000880 | Usia <5 Tahun | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3036 | SP000881 | Usia ≥ 5 Tahun | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3037 | SP000882 | Ya, dalam 6 bulan terakhir | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3038 | SP000883 | Ya, lebih dari 6 bulan | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3039 | 167995008 | Sputum microscopy | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3040 | SP000864 | Pemeriksaan Dahak (Tes Cepat Molekuler) | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3041 | 399208008 | Plain X-ray of chest | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3042 | SP000884 | Jenis Obat Tuberkulosis Yang Diterima | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3043 | SP000885 | Kombinasi Dosis Tetap (KDT) | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3044 | SP000886 | Kombipak/ Lepasan | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3045 | 59108006 | Injection | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3046 | SP000887 | Konsumsi Obat Antibiotik Selain OAT | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3047 | SP000888 | Jenis Obat Antibiotik Selain OAT | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3048 | 394778007 | Client's or patient's home | snomed | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) | 2 |
-| 3049 | 276052003 | Public facilities | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3050 | 50811001 | Routine | snomed | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) | 2 |
-| 3051 | SP000871 | Tidak Rutin | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3052 | SP000852 | Merasa Sudah Sehat | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) (2x) | 2 |
-| 3053 | SP000853 | Obat Tidak Tersedia di Fasilitas Pelayanan Kesehatan | kemkes sp | SKI - Sahabat Sehat Household Survey (2x), SKI - Individu Bagian B (Penyakit) (2x) | 2 |
-| 3054 | 182897004 | Drug declined by patient - side effects | snomed | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) (2x) | 2 |
-| 3055 | SP000854 | Memilih Minum Obat Tradisional | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) (2x) | 2 |
-| 3056 | SP000855 | Bosan/ Malas/ Sering Lupa | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) (2x) | 2 |
-| 3057 | SP000869 | Akses ke Fasilitas Pelayanan Kesehatan Jauh | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3058 | SP000870 | Tidak Memiliki BPJS/ Biaya Perawatan | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3059 | 448765001 | Unintentional weight loss | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3060 | 42984000 | Night sweats | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3061 | SP000867 | Merasa Tidak Gejala/ Sakit | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3062 | SP000868 | Tidak Diberikan Obat Oleh Nakes | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3063 | 267096005 | Frontal headache | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3064 | 86260003 | Pain around eye | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3065 | 279069000 | Musculoskeletal pain | snomed | SKI - Sahabat Sehat Household Survey | 1 |
-| 3066 | 16331000 | Heartburn | snomed | SKI - Sahabat Sehat Household Survey, Kobo Buku KIA 1 - ANC (2x) | 2 |
-| 3067 | SP000866 | Mual/ Muntah/ Tidak Nafsu Makan | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
-| 3068 | 13791008 | Asthenia | snomed | SKI - Sahabat Sehat Household Survey, Kobo Buku KIA 3 - PNC | 2 |
-| 3069 | 312851005 | Screening for disorder | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3070 | 472970003 | History of diabetes mellitus type 1 | snomed | SKI - Individu Bagian B (Penyakit), Kobo Buku KIA 1 - ANC | 2 |
-| 3071 | 472969004 | History of diabetes mellitus type 2 | snomed | SKI - Individu Bagian B (Penyakit), Kobo Buku KIA 1 - ANC | 2 |
-| 3072 | 472971004 | History of gestational diabetes mellitus | snomed | SKI - Individu Bagian B (Penyakit), Kobo Buku KIA 1 - ANC (2x) | 2 |
-| 3073 | SP000849 | Selalu rutin sesuai waktu yang ditentukan | kemkes sp | SKI - Individu Bagian B (Penyakit) (2x) | 1 |
-| 3074 | SP000850 | Rutin, namun terlambat/bolos sekali atau dua kali | kemkes sp | SKI - Individu Bagian B (Penyakit) (2x) | 1 |
-| 3075 | SP000851 | Jarang | kemkes sp | SKI - Individu Bagian B (Penyakit) (2x) | 1 |
-| 3076 | 410175003 | Dietary regime management | snomed | SKI - Individu Bagian B (Penyakit), SIM RS Goetoeng ANC | 2 |
-| 3077 | 256235009 | Exercise | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3078 | 414392008 | Herbal therapy | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3079 | 249472009 | Always hungry | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3080 | 28442001 | Polyuria | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3081 | 309257005 | Excessive weight loss | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3082 | 271061004 | Random blood glucose measurement | snomed | SKI - Individu Bagian B (Penyakit), SIM RS Goetoeng ANC (2x) | 2 |
-| 3083 | 271062006 | Fasting blood glucose measurement | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3084 | 88856000 | Glucose measurement, 2 hour post prandial | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3085 | 43396009 | Hemoglobin A1c measurement | snomed | SKI - Individu Bagian B (Penyakit), SIM RS Goetoeng ANC | 2 |
-| 3086 | 89185003 | Monthly | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3087 | 3015006 | Trimonthly | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3088 | 396149002 | Every six months | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3089 | SP000857 | Hanya Sekali di Awal | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3090 | SP000858 | Tidak Pernah Sama Sekali | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3091 | SP000859 | Posyandu/ Posbindu | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3092 | SP000862 | Ya, Teratur | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3093 | SP000863 | Ya Tidak Teratur | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3094 | 715036001 | Does not take medication | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3095 | SP000860 | Obat Hipertensi Hanya Diminum Saat Kehamilan/ Pasca Persalinan | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3096 | SP000865 | Tidak Melakukan Pemeriksaan Ulang | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3097 | 302497006.0 | Hemodialysis | icd-9-cm | SKI - Individu Bagian B (Penyakit) | 1 |
-| 3098 | 365470003 | Finding of family details and household composition | snomed | SIGA Rekap Keluarga | 1 |
-| 3099 | 54136-7 | Relationship to patient Family member | loinc | SIGA Rekap Keluarga | 1 |
-| 3100 | SP001157 | Kepala Keluarga | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3101 | WIFE | wife | http://terminology.hl7.org/CodeSystem/v3-RoleCode | SIGA Rekap Keluarga | 1 |
-| 3102 | CHILD | child | http://terminology.hl7.org/CodeSystem/v3-RoleCode | SIGA Rekap Keluarga | 1 |
-| 3103 | 780823005 | Number of dependant children | snomed | SIGA Rekap Keluarga | 1 |
-| 3104 | SP001158 | Pasangan Usia Subur | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3105 | LA14551-8 | Rhythm/natural family planning | loinc | SIGA Rekap Keluarga | 1 |
-| 3106 | LA137-2 | None | loinc | SIGA Rekap Keluarga | 1 |
-| 3107 | SP001175 | Jalur Pelayanan KB | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3108 | LA27199-1 | Public sector | loinc | SIGA Rekap Keluarga | 1 |
-| 3109 | LA27200-7 | Private sector | loinc | SIGA Rekap Keluarga | 1 |
-| 3110 | 762636008 | Duration | snomed | SIGA Rekap Keluarga | 1 |
-| 3111 | 86650-9 | Reason for no birth control use - Reported --at intake | loinc | SIGA Rekap Keluarga | 1 |
-| 3112 | SP001159 | Ingin Anak Segera | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3113 | SP001160 | Ingin Anak Kemudian | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3114 | SP001161 | Tidak Ingin Anak Lagi | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3115 | SP001162 | Kelompok kegiatan Bina Keluarga Balita (BKB) | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3116 | C126586 | Eligible | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | SIGA Rekap Keluarga (3x) | 1 |
-| 3117 | C203479 | Enrolled | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | SIGA Rekap Keluarga (4x) | 1 |
-| 3118 | SP001163 | Kelompok kegiatan Bina Keluarga Remaja (BKR) | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3119 | SP001164 | Kelompok kegiatan Bina Keluarga Lansia (BKL) | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3120 | SP001165 | Kelompok kegiatan Usaha Peningkatan Pendapatan Keluarga Akseptor (UPPKA) | kemkes sp | SIGA Rekap Keluarga | 1 |
-| 3121 | Z30.9 | Contraceptive management, unspecified | icd-10 | SIGA Pelayanan KB | 1 |
-| 3122 | status-peserta-kb | Status peserta KB | https://fhir.kemkes.go.id/id/siga | SIGA Pelayanan KB | 1 |
-| 3123 | SP001166 | Peserta KB Baru | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3124 | SP001167 | Peserta KB Ganti Cara | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3125 | SP001168 | Peserta KB Ulangan | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3126 | SP001169 | Komplikasi Berat/Kegagalan/Pencabutan | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3127 | 17369002 | Miscarriage | snomed | SIGA Pelayanan KB | 1 |
-| 3128 | 86651-7 | Birth control method at exit Reported --at exit | loinc | SIGA Pelayanan KB, Kobo Buku KIA 3 - PNC | 2 |
-| 3129 | 128538000 | Removal of device | snomed | SIGA Pelayanan KB | 1 |
-| 3130 | SP001170 | Suntikan 1 Bulanan | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3131 | SP001171 | Suntikan 3 Bulanan Kombinasi | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3132 | SP001172 | Suntikan 3 Bulanan Progestin | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3133 | LA27908-5 | Combined oral contraceptive pills | loinc | SIGA Pelayanan KB | 1 |
-| 3134 | LA27909-3 | Progestin only contraceptive pills | loinc | SIGA Pelayanan KB | 1 |
-| 3135 | 438455008 | Implantation of etonogestrel implant | snomed | SIGA Pelayanan KB | 1 |
-| 3136 | 428516004 | Implantation of progestogen implant | snomed | SIGA Pelayanan KB | 1 |
-| 3137 | SP001173 | IUD Post Partum | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3138 | 1279829008 | Disorder due to contraceptive use | snomed | SIGA Pelayanan KB | 1 |
-| 3139 | 102955006 | Contraception failure | snomed | SIGA Pelayanan KB | 1 |
-| 3140 | SP001174 | Asuransi lainnya | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3141 | SP001176 | Sumber Alokon | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3142 | SP001177 | APBN | kemkes sp | SIGA Pelayanan KB | 1 |
-| 3143 | SP000042 | APBD | kemkes sp | SIGA Pelayanan KB, SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 8 |
-| 3144 | LA6369-8 | Self-pay | loinc | SIGA Pelayanan KB | 1 |
-| 3145 | 385984007 | Growth and development treatments and procedures | snomed | SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita ASI Eksklusif, SiGizi Balita MPASI, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Survey | 15 |
-| 3146 | SP000018 | Baru Pertama Kali Ditimbang | kemkes sp | SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau (2x), SiGizi PMT 2025 BB Tidak Naik - Riwayat (2x), SiGizi PMT 2025 BB Kurang - Pantau (4x), SiGizi PMT 2025 BB Kurang - Riwayat (2x), SiGizi PMT 2025 Gizi Kurang - Pantau (8x), SiGizi PMT 2025 Gizi Kurang - Riwayat (2x) | 10 |
-| 3147 | SP000019 | Tidak Ditimbang Bulan Lalu | kemkes sp | SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau (2x), SiGizi PMT 2025 BB Tidak Naik - Riwayat (2x), SiGizi PMT 2025 BB Kurang - Pantau (4x), SiGizi PMT 2025 BB Kurang - Riwayat (2x), SiGizi PMT 2025 Gizi Kurang - Pantau (8x), SiGizi PMT 2025 Gizi Kurang - Riwayat (2x) | 10 |
-| 3148 | SP000017 | Outlier | kemkes sp | SiGizi Balita BNBA (3x), SiGizi Balita Vitamin A (3x), SiGizi Balita Mendapat PMT 2024 (3x), SiGizi PMT 2025 BB Tidak Naik - Riwayat (6x), SiGizi PMT 2025 BB Kurang - Riwayat (6x), SiGizi PMT 2025 Gizi Kurang - Riwayat (6x) | 6 |
-| 3149 | 92000809 | Retinol Palmitate 200.000 IU Kapsul Lunak | kfa | SiGizi Balita BNBA | 1 |
-| 3150 | 93018284 | Retinol Palmitate 200.000 IU Kapsul Lunak (Umum) | kfa | SiGizi Balita BNBA (2x), SiGizi Balita Vitamin A | 2 |
-| 3151 | 92000354 | Retinol Palmitate 100.000 IU Kapsul Lunak | kfa | SiGizi Balita BNBA | 1 |
-| 3152 | SP000022 | KPSP | kemkes sp | SiGizi Balita BNBA, SiGizi Balita Vitamin A | 2 |
-| 3153 | FO000001 | MT Lokal | kemkes clinical-term | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 3154 | FO000002 | MT Pabrikan | kemkes clinical-term | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 3155 | SP000037 | Pemberian MT ke- | kemkes sp | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 3156 | SP000038 | Tahun Produksi MT | kemkes sp | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 3157 | SP000039 | Jumlah Pemberian MT | kemkes sp | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 3158 | SP000040 | Alasan Pemberian MT | kemkes sp | SiGizi Balita Mendapat PMT 2024 | 1 |
-| 3159 | SP000041 | Sumber Anggaran PMT | kemkes sp | SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 7 |
-| 3160 | SP000159 | Mitra | kemkes sp | SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 7 |
-| 3161 | SP000158 | DAK (Dana Alokasi Khusus) | kemkes sp | SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 7 |
-| 3162 | SP000043 | Pemantauan PMT ke- | kemkes sp | SiGizi Balita Pemantauan PMT 2024 | 1 |
-| 3163 | SP000044 | Tanggal Pemantauan PMT Awal | kemkes sp | SiGizi Balita Pemantauan PMT 2024 | 1 |
-| 3164 | SP000045 | Tanggal Pemantauan PMT Akhir | kemkes sp | SiGizi Balita Pemantauan PMT 2024 | 1 |
-| 3165 | SP000030 | Belum Diukur | kemkes sp | SiGizi Balita ASI Eksklusif (7x) | 1 |
-| 3166 | SP000031 | Tidak Direcall | kemkes sp | SiGizi Balita ASI Eksklusif (7x) | 1 |
-| 3167 | SP000025 | Monitoring ASI Eksklusif Bulan 1 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
-| 3168 | SP000026 | Monitoring ASI Eksklusif Bulan 2 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
-| 3169 | SP000027 | Monitoring ASI Eksklusif Bulan 3 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
-| 3170 | SP000028 | Monitoring ASI Eksklusif Bulan 4 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
-| 3171 | SP000032 | Monitoring ASI Eksklusif Bulan 5 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
-| 3172 | SP000033 | Monitoring ASI Eksklusif Bulan 6 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
-| 3173 | OI000007 | Berat Badan Sangat Kurang |  | SiGizi Balita MPASI | 1 |
-| 3174 | SP000034 | Jenis MPASI | kemkes sp | SiGizi Balita MPASI | 1 |
-| 3175 | 23182003 | Cereal | snomed | SiGizi Balita MPASI | 1 |
-| 3176 | SP000035 | Kualitas MPASI | kemkes sp | SiGizi Balita MPASI | 1 |
-| 3177 | SP000491 | Mitra Pemberi MT | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 3178 | SP000483 | Benih Baik | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 3179 | SP000484 | Astra | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 3180 | SP000485 | Kadin | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 3181 | SP000486 | APINDO | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 3182 | SP000487 | Seruni | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 3183 | SP000488 | Mitra Lain | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 3184 | SP000489 | Status Pemantauan Pemberian Makanan Tambahan | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Pantau | 3 |
-| 3185 | SP000490 | Siklus Pemberian Makanan Tambahan | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
-| 3186 | SP000492 | Jumlah Pemantauan PMT | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Riwayat | 3 |
-| 3187 | 131 | Posyandu | organization-type | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey, SISMAL Regmal 1, Kobo Neonatus Outcome v2 | 5 |
-| 3188 | SP000495 | Kelas Ibu Hamil | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
-| 3189 | QRI000016 | Ya, setiap hari | kemkes clinical-term | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
-| 3190 | QRI000015 | Ya, tidak setiap hari | kemkes clinical-term | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
-| 3191 | 248134002 | Aversion to food or drink | snomed | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
-| 3192 | 261015003 | Full | snomed | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
-| 3193 | SP000725 | Abortus | kemkes sp | SiGizi Ibu Nifas | 1 |
-| 3194 | 69.51 | Aspiration curettage of uterus for termination of pregnancy | icd-9-cm | SiGizi Ibu Nifas | 1 |
-| 3195 | SP000683 | Tatalaksana Tindakan | kemkes sp | SiGizi Ibu Nifas, SIM RS Panti Nugroho PNC, SIM RS Siaga Medika PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS PKU ANC | 15 |
-| 3196 | SP000651 | Sumber Pembiayaan Pelayanan Kesehatan | kemkes sp | SiGizi Kohort Ibu | 1 |
-| 3197 | 73.59 | Other manually assisted delivery |  | SiGizi Kohort Ibu | 1 |
-| 3198 | 72.7 | Vacuum extraction |  | SiGizi Kohort Ibu | 1 |
-| 3199 | 72 | Low forceps delivery |  | SiGizi Kohort Ibu | 1 |
-| 3200 | 74.1 | Classical cesarean section |  | SiGizi Kohort Ibu | 1 |
-| 3201 | 109894007 | Retained placenta | snomed | SiGizi Kohort Ibu | 1 |
-| 3202 | 768827000 | Nutritionist | snomed | SIM RS Tripat ANC, SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Tripat PNC | 3 |
-| 3203 | 63750008 | Oblique lie | snomed | SIM RS Tripat ANC, SIM RS Ummu Hani ANC, SIM RS MPH ANC | 3 |
-| 3204 | 71388002 | Procedure | snomed | SIM RS Tripat ANC, SIM RS Tripat PNC | 2 |
-| 3205 | 82296001 | Pediatrician | snomed | SIM RS Tripat BBL (sheet 'INC BBL') (2x), SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 7 |
-| 3206 | 302083008 | Finding of Apgar score | snomed | SIM RS Tripat BBL (sheet 'INC BBL') | 1 |
-| 3207 | 276654001 | Congenital malformation | snomed | SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS MPH BBL, SIM RS Siaga Medika BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus, Kobo Buku KIA 2 - Luaran Kehamilan, Kobo Neonatus Outcome v2 (3x) | 12 |
-| 3208 | 386412000 | Resuscitation of neonate | snomed | SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 9 |
-| 3209 | 36682004 | Physiotherapist | snomed | SIM RS Tripat PNC | 1 |
-| 3210 | 161809000 | Past pregnancy history of postpartum hemorrhage | snomed | SIM RS Narmada INC, Kobo Buku KIA 1 - ANC (2x) | 2 |
-| 3211 | 243826008 | Antenatal care status | snomed | SIM RS Narmada INC | 1 |
-| 3212 | 17854005 | Regular | snomed | SIM RS Narmada INC | 1 |
-| 3213 | 49608001 | Irregular | snomed | SIM RS Narmada INC | 1 |
-| 3214 | 10741751000119100 | Anemia in mother complicating childbirth | snomed | SIM RS Narmada INC | 1 |
-| 3215 | 59566000 | Oligohydramnios | snomed | SIM RS Narmada INC | 1 |
-| 3216 | 53443007 | Prolonged labor | snomed | SIM RS Narmada INC | 1 |
-| 3217 | 1365934004 | Failed attempted induction of labor | snomed | SIM RS Narmada INC | 1 |
-| 3218 | 130955003 | Fetal distress | snomed | SIM RS Narmada INC, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
-| 3219 | 199747008 | Obstructed labor due to fetal malposition | snomed | SIM RS Narmada INC | 1 |
-| 3220 | 199397009 | Cephalopelvic disproportion | snomed | SIM RS Narmada INC | 1 |
-| 3221 | 371380006 | Amniotic fluid leaking | snomed | SIM RS Narmada INC, Kobo Buku KIA 1 - ANC | 2 |
-| 3222 | 433068007 | Aneurysm of thoracic aorta | snomed | SIM RS Narmada INC | 1 |
-| 3223 | 38206000 | Exceptionally large at birth | snomed | SIM RS Narmada INC, Kobo Buku KIA 1 - ANC | 2 |
-| 3224 | 740597009 | Umbilical cord complication during labor and delivery | snomed | SIM RS Narmada INC | 1 |
-| 3225 | 420209000 | History of contraceptive usage | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3226 | 161772002 | History of oral contraceptive usage | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3227 | 473093002 | History of use of depot contraception | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3228 | 161773007 | History of intrauterine contraceptive device usage | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3229 | 267020005 | History of tubal ligation | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3230 | 473387004 | Never used contraception | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3231 | SP000644 | Komplikasi KB Sebelumnya | kemkes sp | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3232 | SP000645 | Alasan Berhenti KB | kemkes sp | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3233 | 56728002 | Chronic cervicitis | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3234 | 129103003 | Endometriosis | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3235 | 6738008 | Female infertility | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3236 | 371973000 | Malignant neoplasm of uterus | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3237 | 1156875002 | Myoma | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3238 | 8098009 | Sexually transmitted infectious disease | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3239 | 65576009 | Polyp of cervix | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3240 | 267011001 | Gynecological history | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3241 | 300202002 | Response to voice | snomed | SIM RS Narmada INC | 1 |
-| 3242 | 450847001 | Response to pain | snomed | SIM RS Narmada INC | 1 |
-| 3243 | LA6115-5 | 4.0 | loinc | SIM RS Narmada INC, Kobo Modul INC, Kobo Modul PNC | 3 |
-| 3244 | 9269-2 | Glasgow coma score total | loinc | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3245 | 289719005 | Strong uterine contractions | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3246 | 289716003 | Moderate uterine contractions | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3247 | 289715004 | Mild uterine contractions | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3248 | 248910006 | Uterine cervix finding | loinc | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3249 | 32750006 | Inspection | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3250 | 424679001 | pH measurement, vaginal fluid | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3251 | 387672006 | Cardiotochogram | snomed | SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Goetoeng ANC | 3 |
-| 3252 | 251666009 | Cardiotochogram finding | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
-| 3253 | born | Born in hospital | http://terminology.hl7.org/CodeSystem/admit-source | SIM RS Narmada INC | 1 |
-| 3254 | 169876006 | Birth head circumference | snomed | SIM RS Narmada INC | 1 |
-| 3255 | 3941000175104 | Birth abdominal circumference | snomed | SIM RS Narmada INC | 1 |
-| 3256 | 3931000175105 | Birth chest circumference | snomed | SIM RS Narmada INC | 1 |
-| 3257 | 9272-6 | 1 minute Apgar Score | loinc | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
-| 3258 | 57284007 | Severe birth asphyxia | snomed | SIM RS Narmada INC (3x), SIM RS Panti Nugroho BBL (3x), SIM RS At tin BBL (3x), SIM RS Nirmala BBL (3x), SIM RS PKU BBL (3x) | 5 |
-| 3259 | 77362009 | Mild to moderate birth asphyxia | snomed | SIM RS Narmada INC (3x), SIM RS Panti Nugroho BBL (3x), SIM RS At tin BBL (3x), SIM RS Nirmala BBL (3x), SIM RS PKU BBL (3x) | 5 |
-| 3260 | 275307002 | Apgar normal | snomed | SIM RS Narmada INC (3x), SIM RS Panti Nugroho BBL (3x), SIM RS At tin BBL (3x), SIM RS Nirmala BBL (3x), SIM RS PKU BBL (3x) | 5 |
-| 3261 | 32406-1 | 1 minute Apgar Color | loinc | SIM RS Narmada INC | 1 |
-| 3262 | 32407-9 | 1 minute Apgar Heart rate | loinc | SIM RS Narmada INC | 1 |
-| 3263 | LA6716-0 | No heart rate | loinc | SIM RS Narmada INC (3x) | 1 |
-| 3264 | LA6717-8 | Fewer than 100 beats per minute | loinc | SIM RS Narmada INC (3x) | 1 |
-| 3265 | LA6718-6 | At least 100 beats per minute | loinc | SIM RS Narmada INC (3x) | 1 |
-| 3266 | 32409-5 | 1 minute Apgar Reflex irritability | loinc | SIM RS Narmada INC | 1 |
-| 3267 | LA6719-4 | No response to airways being suctioned | loinc | SIM RS Narmada INC (3x) | 1 |
-| 3268 | LA6720-2 | Grimace during suctioning | loinc | SIM RS Narmada INC (3x) | 1 |
-| 3269 | LA6721-0 | Grimace and pulling away, cough, or sneeze during suctioning | loinc | SIM RS Narmada INC (3x) | 1 |
-| 3270 | 32408-7 | 1 minute Apgar Muscle tone | loinc | SIM RS Narmada INC | 1 |
-| 3271 | LA6713-7 | Limp; no movement | loinc | SIM RS Narmada INC (3x) | 1 |
-| 3272 | LA6714-5 | Some flexion of arms and legs | loinc | SIM RS Narmada INC (3x) | 1 |
-| 3273 | LA6715-2 | Active motion | loinc | SIM RS Narmada INC (3x) | 1 |
-| 3274 | 32410-3 | 1 minute Apgar Respiratory effort | loinc | SIM RS Narmada INC | 1 |
-| 3275 | 9274-2 | 5 minute Apgar Score | loinc | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL (2x), SIM RS Nirmala BBL (2x), SIM RS PKU BBL (2x) | 6 |
-| 3276 | 32411-1 | 5 minute Apgar Color | loinc | SIM RS Narmada INC | 1 |
-| 3277 | 32412-9 | 5 minute Apgar Heart rate | loinc | SIM RS Narmada INC | 1 |
-| 3278 | 32414-5 | 5 minute Apgar Reflex irritability | loinc | SIM RS Narmada INC | 1 |
-| 3279 | 32413-7 | 5 minute Apgar Muscle tone | loinc | SIM RS Narmada INC | 1 |
-| 3280 | 32415-2 | 5 minute Apgar Respiratory effort | loinc | SIM RS Narmada INC | 1 |
-| 3281 | 9271-8 | 10 minute Apgar Score | loinc | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
-| 3282 | 32401-2 | 10 minute Apgar Color | loinc | SIM RS Narmada INC | 1 |
-| 3283 | 32402-0 | 10 minute Apgar Heart rate | loinc | SIM RS Narmada INC | 1 |
-| 3284 | 32404-6 | 10 minute Apgar Reflex irritability | loinc | SIM RS Narmada INC | 1 |
-| 3285 | 32403-8 | 10 minute Apgar Muscle tone | loinc | SIM RS Narmada INC | 1 |
-| 3286 | 32405-3 | 10 minute Apgar Respiratory effort | loinc | SIM RS Narmada INC | 1 |
-| 3287 | 30 | hepatitis B immune globulin | http://hl7.org/fhir/sid/cvx | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 7 |
-| 3288 | 249278006 | Ability to pass urine | snomed | SIM RS Narmada INC | 1 |
-| 3289 | 276397000 | Has passed meconium | snomed | SIM RS Narmada INC | 1 |
-| 3290 | 1255917009 | Maternal perinatal care | snomed | SIM RS Narmada KIA | 1 |
-| 3291 | 243787009 | Antenatal screening | loinc | SIM RS Narmada KIA, SIM RS MPH ANC, Kobo Buku KIA 1 - ANC | 3 |
-| 3292 | 12763006 | Blood pressure below reference range (finding) | snomed | SIM RS Panti Nugroho ANC | 1 |
-| 3293 | 430701006 | Resuscitation using intravenous fluid | snomed | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 7 |
-| 3294 | SP000156 | Pemberian Obat Uterotonik | kemkes sp | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 7 |
-| 3295 | 236998006 | Bimanual uterine massage | snomed | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 7 |
-| 3296 | 360362007 | Suture of laceration of perineum | snomed | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Goetoeng ANC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 8 |
-| 3297 | 28233006 | Manual removal of retained placenta | snomed | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 7 |
-| 3298 | SP000684 | Tatalaksana Obat | kemkes sp | SIM RS Panti Nugroho PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS PKU ANC | 13 |
-| 3299 | 267064002 | Retention of urine | snomed | SIM RS Panti Nugroho PNC, SIM RS Ummu Hani PNC, SIM RS MPH PNC, SIM RS Siaga Medika PNC, SIM RS PKU PNC, SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 9 |
-| 3300 | 395264002 | Product containing tenofovir | snomed | SIM RS Panti Nugroho PNC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala PNC, SIM RS PKU ANC | 9 |
-| 3301 | 80281008 | Cleft lip | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3302 | 35045004 | Microtia | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3303 | 22006008 | Hypertelorism | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3304 | 367506006 | Polydactyly | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3305 | 52781008 | Congenital hip dysplasia | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3306 | 1156475005 | Congenital talipes equinovarus | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3307 | 253098009 | Neural tube defect | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3308 | 118928003 | Disorder of abdominal wall | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3309 | 42030000 | Disorder of the genitourinary system | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3310 | PC000003 | Manajemen Terpadu Bayi Muda (MTBM) | kemkes clinical-term" | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
-| 3311 | E14 | Unspecified diabetes mellitus | icd-10 | SIM RS Panti Nugroho Diabetes Melitus, SIM RS MPH Diabetes Melitus, SIM RS Goetoeng Diabetes Melitus | 3 |
-| 3312 | 69280009 | Specialized physician | snomed | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus (2x), SIM RS MPH Hipertensi, SIM RS MPH Hepatitis (2x), SIM RS Ummu Hani Hepatitis (2x), SIM RS PKU Hepatitis (2x), SIM RS Siaga Medika Hepatitis (2x) | 8 |
-| 3313 | 59058001 | General physician | snomed | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi | 4 |
-| 3314 | SP000925 | Rujukan dari Klinik | kemkes sp | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi | 4 |
-| 3315 | I10 | Essential (primary) hypertension | icd-10 | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Hipertensi, SIM RS Goetoeng Hipertensi | 3 |
-| 3316 | 8480-6 | Systolic blood pressure | snomed | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS Goetoeng Hipertensi | 4 |
-| 3317 | TK000028 | Diagnostic procedure | kemkes | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 7 |
-| 3318 | 277132007 | Therapeutic procedure | snomed | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
-| 3319 | I64 | Stroke, not specified as haemorrhage or infarction | icd-10 | SIM RS Panti Nugroho Stroke | 1 |
-| 3320 | 80051000119107 | Stroke care management | snomed | SIM RS Panti Nugroho Stroke | 1 |
-| 3321 | 736251000 | Stroke care plan | snomed | SIM RS Panti Nugroho Stroke | 1 |
-| 3322 | 609496007 | Complication occurring during pregnancy | snomed | SIM RS Ummu Hani ANC (2x), SIM RS MPH ANC (2x), SIM RS Harapan Ibu ANC (2x), SIM RS At tin ANC (2x), SIM RS Nirmala ANC (2x), SIM RS PKU ANC (2x) | 6 |
-| 3323 | 49052-4 | Gestational age in days | loinc | SIM RS Ummu Hani ANC, SIM RS MPH ANC, SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC | 6 |
-| 3324 | 56542007 | Medical record administrator | snomed | SIM RS Ummu Hani INC, SIM RS Ummu Hani PNC, SIM RS MPH ANC, SIM RS MPH INC, SIM RS MPH PNC | 5 |
-| 3325 | 20564-1 | Oxygen saturation in Blood | loinc | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Modul Neonatus | 3 |
-| 3326 | 408989004 | Newborn care management | snomed | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Buku KIA 3 - PNC (2x) | 3 |
-| 3327 | 787859002 | Vaccine product | snomed | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Buku KIA 4 - Cadre (2x), Kobo Buku KIA 5 - Vaksinatorku (4x) | 4 |
-| 3328 | 113076002 | Glucose tolerance test | snomed | SIM RS MPH Diabetes Melitus (3x), Kobo Buku KIA 1 - ANC | 2 |
-| 3329 | 736284000 | Diabetes clinical management plan | snomed | SIM RS MPH Diabetes Melitus | 1 |
-| 3330 | 29463-7 | Body weight |  | SIM RS Siaga Medika ANC | 1 |
-| 3331 | ANC.B8.DE3 | Current weight |  | SIM RS Siaga Medika ANC | 1 |
-| 3332 | ANC.SS.DE38 | Denyut Jantung Janin (DJJ) USG |  | SIM RS Siaga Medika ANC | 1 |
-| 3333 | 68961-2 |  |  | SIM RS Siaga Medika ANC | 1 |
-| 3334 | 438791000124102 | Vitamin C supplement therapy | snomed | SIM RS Siaga Medika ANC | 1 |
-| 3335 | SP000685 | Rujukan dari Bidan Praktik Mandiri (BPM) | kemkes sp | SIM RS Siaga Medika INC | 1 |
-| 3336 | SP000686 | Faktor Risiko Persalinan | kemkes sp | SIM RS Siaga Medika INC | 1 |
-| 3337 | SP000687 | Tidak Ada Faktor Risiko Persalinan | kemkes sp | SIM RS Siaga Medika INC | 1 |
-| 3338 | SP000688 | Ada Faktor Risiko Persalinan | kemkes sp | SIM RS Siaga Medika INC | 1 |
-| 3339 | 72.0 | Low forceps delivery | icd-9-cm | SIM RS Siaga Medika INC, Kobo Modul INC | 2 |
-| 3340 | 10756061000119109 | Pain during postpartum period due to and following cesarean section | snomed | SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC | 4 |
-| 3341 | 737481003 | Inpatient care management | snomed | SIM RS Goetoeng ANC, Kobo Buku KIA 1 - ANC | 2 |
-| 3342 | SP000821 | Konsultasi Medis | kemkes sp | SIM RS Goetoeng ANC (3x) | 1 |
-| 3343 | 86228006 | Uric acid measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3344 | 70901006 | Creatinine measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3345 | 27171005 | Urinalysis | snomed | SIM RS Goetoeng ANC (2x), Kobo Buku KIA 1 - ANC | 2 |
-| 3346 | 105010007 | Urea measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3347 | 396550006 | Blood test | snomed | SIM RS Goetoeng ANC | 1 |
-| 3348 | 45896001 | Aspartate aminotransferase measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3349 | 165566005 | Whole blood clotting time procedure | snomed | SIM RS Goetoeng ANC | 1 |
-| 3350 | 40675008 | Serologic test for syphilis | snomed | SIM RS Goetoeng ANC | 1 |
-| 3351 | 269826008 | ABO blood grouping | snomed | SIM RS Goetoeng ANC (2x) | 1 |
-| 3352 | 104176001 | HIV antibody test | snomed | SIM RS Goetoeng ANC | 1 |
-| 3353 | 72406003 | Bleeding time | snomed | SIM RS Goetoeng ANC | 1 |
-| 3354 | 47758006 | Hepatitis B surface antigen measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3355 | 14740000 | Triglycerides measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3356 | 22644003 | Low density lipoprotein measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3357 | 17888004 | High density lipoprotein measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3358 | 121868005 | Total cholesterol measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3359 | 410136007 | Nursing coordination management | snomed | SIM RS Goetoeng ANC (2x) | 1 |
-| 3360 | SP000824 | Tindakan Non Operatif Non Medis | kemkes sp | SIM RS Goetoeng ANC (2x) | 1 |
-| 3361 | 182810003 | Intensive care monitoring | snomed | SIM RS Goetoeng ANC (2x) | 1 |
-| 3362 | 424029000 | Personal hygiene case management | snomed | SIM RS Goetoeng ANC (3x) | 1 |
-| 3363 | 410188000 | Taking patient vital signs assessment | snomed | SIM RS Goetoeng ANC (2x) | 1 |
-| 3364 | 237433000 | Breast care procedure | snomed | SIM RS Goetoeng ANC | 1 |
-| 3365 | 386372009 | Nutrition management | snomed | SIM RS Goetoeng ANC | 1 |
-| 3366 | 18949003 | Change of dressing | snomed | SIM RS Goetoeng ANC (2x) | 1 |
-| 3367 | 57.94 | Insertion of indwelling urinary catheter | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng INC | 2 |
-| 3368 | 38.93 | Venous catheterization, not elsewhere classified | icd-9-cm | SIM RS Goetoeng ANC (2x) | 1 |
-| 3369 | 96.39 | Other transanal enema | icd-9-cm | SIM RS Goetoeng ANC | 1 |
-| 3370 | 99.1 | Injection or infusion of therapeutic or prophylactic substance | icd-9-cm | SIM RS Goetoeng ANC (2x) | 1 |
-| 3371 | SP000823 | Perawatan Luka Operasi | kemkes sp | SIM RS Goetoeng ANC | 1 |
-| 3372 | 386761002 | Local anesthesia | snomed | SIM RS Goetoeng ANC | 1 |
-| 3373 | 69.7 | Insertion of intrauterine contraceptive device | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng INC (3x) | 2 |
-| 3374 | SP000819 | Pemberian Anastesi Operatif Besar Khusus | kemkes sp | SIM RS Goetoeng ANC | 1 |
-| 3375 | SP000825 | Operatif Besar Khusus | kemkes sp | SIM RS Goetoeng ANC | 1 |
-| 3376 | SP000820 | Pengawasan Pre-Eklampsia Berat | kemkes sp | SIM RS Goetoeng ANC | 1 |
-| 3377 | 48403009 | Insertion of infusion pump | snomed | SIM RS Goetoeng ANC (2x) | 1 |
-| 3378 | 43060002 | Intravenous injection | snomed | SIM RS Goetoeng ANC (3x) | 1 |
-| 3379 | 313006001 | Doppler ultrasonography of fetal heart for heart sounds | snomed | SIM RS Goetoeng ANC | 1 |
-| 3380 | 765172009 | Doppler ultrasound | snomed | SIM RS Goetoeng ANC | 1 |
-| 3381 | 441689006 | Measurement of total hemoglobin concentration | snomed | SIM RS Goetoeng ANC | 1 |
-| 3382 | 234083009 | Venous puncture | snomed | SIM RS Goetoeng ANC (2x) | 1 |
-| 3383 | 133858001 | Preoperative procedure | snomed | SIM RS Goetoeng ANC | 1 |
-| 3384 | 99.04 | Transfusion of packed cells | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (2x) | 3 |
-| 3385 | 5447007 | Transfusion | snomed | SIM RS Goetoeng ANC | 1 |
-| 3386 | 89.52 | Electrocardiogram | icd-9-cm | SIM RS Goetoeng ANC (2x), SIM RS Goetoeng INC (3x), SIM RS Goetoeng BBL (2x) | 3 |
-| 3387 | 165745004 | Rhesus blood grouping | snomed | SIM RS Goetoeng ANC | 1 |
-| 3388 | 386432004 | Shock management | snomed | SIM RS Goetoeng ANC | 1 |
-| 3389 | 386219007 | Control of hemorrhage in postpartum uterus | snomed | SIM RS Goetoeng ANC | 1 |
-| 3390 | 26758005 | Albumin measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3391 | 99.60 | Cardiopulmonary resuscitation, not otherwise specified | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng BBL (4x) | 2 |
-| 3392 | 278297009 | Blood gas analysis | snomed | SIM RS Goetoeng ANC | 1 |
-| 3393 | 96.07 | Insertion of other (naso-)gastric tube | icd-9-cm | SIM RS Goetoeng ANC | 1 |
-| 3394 | 96.6 | Enteral infusion of concentrated nutritional substances | icd-9-cm | SIM RS Goetoeng ANC | 1 |
-| 3395 | 173830003 | Gastric lavage | snomed | SIM RS Goetoeng ANC | 1 |
-| 3396 | 57931004 | Puncture of artery | snomed | SIM RS Goetoeng ANC | 1 |
-| 3397 | 51241000 | Control of hemorrhage | snomed | SIM RS Goetoeng ANC | 1 |
-| 3398 | 97.37 | Removal of tracheostomy tube | icd-9-cm | SIM RS Goetoeng ANC | 1 |
-| 3399 | SP000826 | Tindakan Non Medis | kemkes sp | SIM RS Goetoeng ANC (2x) | 1 |
-| 3400 | 276026009 | Fluid balance regulation | snomed | SIM RS Goetoeng ANC | 1 |
-| 3401 | 104177005 | Electrolyte measurement | snomed | SIM RS Goetoeng ANC | 1 |
-| 3402 | 87.44 | Routine chest x-ray, so described | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng BBL (13x) | 3 |
-| 3403 | 96.04 | Insertion of endotracheal tube | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng BBL (5x) | 2 |
-| 3404 | 226007004 | Post-surgical wound care | snomed | SIM RS Goetoeng ANC | 1 |
-| 3405 | SP000827 | Pemasangan dan Monitoring Syringe Pump | kemkes sp | SIM RS Goetoeng ANC | 1 |
-| 3406 | SP000822 | Konsultasi Non Medis | kemkes sp | SIM RS Goetoeng ANC | 1 |
-| 3407 | 73.1 | Other surgical induction of labor | icd-9-cm | SIM RS Goetoeng ANC | 1 |
-| 3408 | 309878003 | Exploration of uterine cavity | snomed | SIM RS Goetoeng ANC | 1 |
-| 3409 | SP000818 | Pemasangan IUD/ Implan | kemkes sp | SIM RS Goetoeng ANC | 1 |
-| 3410 | SP000815 | Jenis Kasus Pasien | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng PNC | 2 |
-| 3411 | SP000816 | Kasus Baru | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng PNC | 2 |
-| 3412 | SP000817 | Kasus Lama | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng PNC | 2 |
-| 3413 | 184061005 | Patient registration status | snomed | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 4 |
-| 3414 | SP000812 | Pasien Baru | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 4 |
-| 3415 | SP000813 | Pasien Lama | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 4 |
-| 3416 | SP000814 | Rujukan dari Dokter Praktik Mandiri | kemkes sp | SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 3 |
-| 3417 | O61.0 | Failed medical induction of labour | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3418 | O64.4 | Obstructed labour due to shoulder presentation | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
-| 3419 | O42.0 | Premature rupture of membranes, onset of labour within 24 hours | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3420 | O33.0 | Maternal care for disproportion due to deformity of maternal pelvic bones | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
-| 3421 | O34.2 | Maternal care due to uterine scar from previous surgery | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
-| 3422 | O45.0 | Premature separation of placenta with coagulation defect | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3423 | O33.9 | Maternal care for disproportion, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3424 | O63.1 | Prolonged second stage of labour | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
-| 3425 | O64.1 | Obstructed labour due to breech presentation | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
-| 3426 | O14.1 | Severe pre-eclampsia | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
-| 3427 | O30.0 | Twin pregnancy | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
-| 3428 | O68.9 | Labour and delivery complicated by fetal stress, unspecified | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
-| 3429 | O14.9 | Pre-eclampsia, unspecified | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
-| 3430 | O44.0 | Placenta praevia specified as without haemorrhage | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
-| 3431 | O36.4 | Maternal care for intrauterine death | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3432 | O42.1 | Premature rupture of membranes, onset of labour after 24 hours | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
-| 3433 | O48 | Prolonged pregnancy | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
-| 3434 | O63.0 | Prolonged first stage of labour | icd-10 | SIM RS Goetoeng INC (5x) | 1 |
-| 3435 | O41.0 | Oligohydramnios | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
-| 3436 | O70.9 | Perineal laceration during delivery, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3437 | O36.5 | Maternal care for poor fetal growth | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
-| 3438 | O99.4 | Diseases of the circulatory system complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
-| 3439 | O47.0 | False labour before 37 completed weeks of gestation | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3440 | O60.1 | Preterm labour with preterm delivery | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
-| 3441 | O14.0 | Moderate pre-eclampsia | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
-| 3442 | O42 | Premature rupture of membranes | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3443 | O22.4 | Haemorrhoids in pregnancy | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3444 | O82.0 | Delivery by elective caesarean section | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3445 | Z30.1 | Insertion of (intrauterine) contraceptive device | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
-| 3446 | O82.9 | Delivery by caesarean section, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3447 | Z37.0 | Single live birth | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3448 | O69.1 | Labour and delivery complicated cord around neck, with compression | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3449 | O11 | Pre-existing hypertensive disorder with superimposed proteinuria | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3450 | O99.0 | Anaemia complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3451 | H52.1 | Myopia | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3452 | O83.9 | Assisted single delivery, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3453 | Z30.8 | Other contraceptive management | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3454 | O73.0 | Retained placenta without haemorrhage | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3455 | O99.5 | Diseases of the respiratory system complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3456 | R33 | Retention of urine | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3457 | Z86.4 | Personal history of psychoactive substance abuse | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3458 | O16 | Unspecified maternal hypertension | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3459 | O80.0 | Spontaneous vertex delivery | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3460 | O98.0 | Tuberculosis complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3461 | Z87.5 | Personal history complications of pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3462 | O00 | Ectopic pregnancy | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3463 | I49.9 | Cardiac arrhythmia, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3464 | I49.3 | Ventricular premature depolarization | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3465 | O24 | Diabetes mellitus in pregnancy | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3466 | O81.4 | Vacuum extractor delivery | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3467 | O82.1 | Delivery by emergency caesarean section | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3468 | O98.1 | Syphilis complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3469 | A53.9 | Syphilis, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3470 | O40 | Polyhydramnios | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3471 | D64.9 | Anaemia, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3472 | Z30.2 | Sterilization | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3473 | Z37.2 | Twins, both liveborn | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3474 | Z86.1 | Personal history of infectious and parasitic diseases | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3475 | K56.0 | Paralytic ileus | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3476 | O99.6 | Diseases of the digestive system complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3477 | R00.0 | Tachycardia, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3478 | O31 | Complications specific to multiple gestation | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3479 | O10.0 | Pre-existing essential hypertension complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3480 | O98.4 | Viral hepatitis complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3481 | O24.9 | Diabetes mellitus in pregnancy, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3482 | H44.2 | Degenerative myopia | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3483 | N83.2 | Other and unspecified ovarian cysts | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3484 | D56.9 | Thalassaemia, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
-| 3485 | J45.9 | Asthma, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3486 | D69.6 | Thrombocytopenia, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3487 | O99.1 | Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3488 | A18.8 | Tuberculosis of other specified organs | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3489 | O72.1 | Other immediate postpartum haemorrhage | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3490 | O71.7 | Obstetric haematoma of pelvis | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3491 | O00.9 | Ectopic pregnancy, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3492 | I25.9 | Chronic ischaemic heart disease, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3493 | O71.3 | Obstetric laceration of cervix | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3494 | O46.8 | Other antepartum haemorrhage | icd-10 | SIM RS Goetoeng INC | 1 |
-| 3495 | 74.4 | Cesarean section of other specified type | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
-| 3496 | 73.4 | Medical induction of labor | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
-| 3497 | 90.59 | Microscopic examination of blood, Other microscopic examination | icd-9-cm | SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (4x) | 2 |
-| 3498 | 75.32 | Fetal EKG (scalp) | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
-| 3499 | 91.39 | Microscopic examination of specimen from bladder, urethra, prostate,seminal vesicle, perivesical tissue, and of urine and semen, Other microscopic examination | icd-9-cm | SIM RS Goetoeng INC | 1 |
-| 3500 | 66.39 | Other bilateral destruction or occlusion of fallopian tubes | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
-| 3501 | 90.52 | Microscopic examination of blood, Culture | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
-| 3502 | 88.09 | Other soft tissue x-ray of abdominal wall | icd-9-cm | SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (8x) | 2 |
-| 3503 | 97.71 | Removal of intrauterine contraceptive device | icd-9-cm | SIM RS Goetoeng INC (3x) | 1 |
-| 3504 | 65.29 | Other local excision or destruction of ovary | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
-| 3505 | 69.02 | Dilation and curettage following delivery or abortion | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
-| 3506 | 70.79 | Other repair of vagina | icd-9-cm | SIM RS Goetoeng INC | 1 |
-| 3507 | 75.69 | Repair of other current obstetric laceration | icd-9-cm | SIM RS Goetoeng INC (3x) | 1 |
-| 3508 | 75.51 | Repair of current obstetric laceration of cervix | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
-| 3509 | 90.95 | Microscopic examination of specimen from lower gastrointestinal tract and of stool, Toxicology | icd-9-cm | SIM RS Goetoeng INC | 1 |
-| 3510 | 91.3 | Microscopic examination of specimen from bladder, urethra, prostate,seminal vesicle, perivesical tissue, and of urine and semen | icd-9-cm | SIM RS Goetoeng INC | 1 |
-| 3511 | 73.6 | Episiotomy | icd-9-cm | SIM RS Goetoeng INC | 1 |
-| 3512 | 72.79 | Other vacuum extraction | icd-9-cm | SIM RS Goetoeng INC | 1 |
-| 3513 | 75.92 | Evacuation of other hematoma of vulva or vagina | icd-9-cm | SIM RS Goetoeng INC | 1 |
-| 3514 | 183797002 | Duration of inpatient stay | snomed | SIM RS Goetoeng INC, SIM RS Goetoeng BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 6 |
-| 3515 | SP000811 | Jalur Masuk Rawat Inap | kemkes sp | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
-| 3516 | 225728007 | Accident and Emergency department | snomed | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
-| 3517 | 309942007 | Obstetrics and gynecology department | snomed | SIM RS Goetoeng INC | 1 |
-| 3518 | 1363029004 | Hospital observation unit | snomed | SIM RS Goetoeng INC | 1 |
-| 3519 | 405606005 | Labor and delivery unit | snomed | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
-| 3520 | 50849002 | Emergency room admission | snomed | SIM RS Goetoeng BBL | 1 |
-| 3521 | P22.0 | Respiratory distress syndrome of newborn | icd-10 | SIM RS Goetoeng BBL (5x) | 1 |
-| 3522 | E46 | Unspecified protein-energy malnutrition | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3523 | P21.0 | Severe birth asphyxia | icd-10 | SIM RS Goetoeng BBL (7x) | 1 |
-| 3524 | G41.9 | Status epilepticus, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3525 | R56.0 | Febrile convulsions | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3526 | P21.1 | Mild and moderate birth asphyxia | icd-10 | SIM RS Goetoeng BBL (4x) | 1 |
-| 3527 | P23.9 | Congenital pneumonia, unspecified | icd-10 | SIM RS Goetoeng BBL (3x) | 1 |
-| 3528 | P07.1 | Other low birth weight | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3529 | R40.2 | Coma, unspecified | icd-10 | SIM RS Goetoeng BBL (4x) | 1 |
-| 3530 | P70.4 | Other neonatal hypoglycaemia | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3531 | P59.9 | Neonatal jaundice, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3532 | P90 | Convulsions of newborn | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3533 | J96.9 | Respiratory failure, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3534 | P03.4 | Fetus and newborn affected by caesarean delivery | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3535 | P80.9 | Hypothermia of newborn, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3536 | P39.9 | Infection specific to the perinatal period, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
-| 3537 | 96.05 | Other intubation of respiratory tract | icd-9-cm | SIM RS Goetoeng BBL (2x) | 1 |
-| 3538 | 90.41 | Microscopic examination of specimen from trachea, bronchus, pleura,lung,and other thoracic specimen, and of sputum, Bacterial smear | icd-9-cm | SIM RS Goetoeng BBL (2x) | 1 |
-| 3539 | 93.90 | Non-invasive mechanical ventilation | icd-9-cm | SIM RS Goetoeng BBL (5x) | 1 |
-| 3540 | 96.71 | Continuous invasive mechanical ventilation for less than 96 consecutive hours | icd-9-cm | SIM RS Goetoeng BBL (3x) | 1 |
-| 3541 | 96.72 | Continuous invasive mechanical ventilation for 96 consecutive hours or more | icd-9-cm | SIM RS Goetoeng BBL (2x) | 1 |
-| 3542 | SP000757 | Status Kependudukan (Khusus Papua) | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3543 | SP000758 | Orang Asli Papua (OAP) | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3544 | SP000759 | Bukan Orang Asli Papua | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3545 | SP000760 | Pasien Beralamat (KTP) Diluar Wilayah | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3546 | 67630004 | Miner | snomed | SISMAL Regmal 1 | 1 |
-| 3547 | SP000754 | Pedagang | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3548 | 34484007 | Forestry worker | snomed | SISMAL Regmal 1 | 1 |
-| 3549 | 34024003 | Gardener | snomed | SISMAL Regmal 1 | 1 |
-| 3550 | SP000803 | Fasyankes Pencatat | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3551 | 138 | Puskesmas Pembantu | organization-type | SISMAL Regmal 1 | 1 |
-| 3552 | SP000761 | Faskes Swasta | kemkes organization-ownership | SISMAL Regmal 1 | 1 |
-| 3553 | SP000804 | Kantor Kesehatan Pelabuhan | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3554 | SP000805 | Perdhaki | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3555 | SP000806 | Pos Kesehatan TNI | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3556 | 418775008 | Finding method | snomed | SISMAL Regmal 1 | 1 |
-| 3557 | SP000807 | Passive Case Detection | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3558 | SP000808 | Mass Blood Survey | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3559 | SP000809 | Survei Non PE | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3560 | SP000810 | Surveilans Migrasi | kemkes sp | SISMAL Regmal 1 | 1 |
-| 3561 | 702705002 | Mobile clinic | snomed | SISMAL Regmal 1 | 1 |
-| 3562 | 365690003 | Finding of presence of organism | snomed | SISMAL Regmal 1 | 1 |
-| 3563 | 30020004 | Plasmodium falciparum | snomed | SISMAL Regmal 1 | 1 |
-| 3564 | 56395006 | Plasmodium malariae | snomed | SISMAL Regmal 1 | 1 |
-| 3565 | 49918008 | Plasmodium knowlesi | snomed | SISMAL Regmal 1 | 1 |
-| 3566 | 74746009 | Plasmodium vivax | snomed | SISMAL Regmal 1 | 1 |
-| 3567 | 18508006 | Plasmodium ovale | snomed | SISMAL Regmal 1 | 1 |
-| 3568 | 21070001 | Mixed malaria | snomed | SISMAL Regmal 1 | 1 |
-| 3569 | B54 | Unspecified malaria | icd-10 | SISMAL Validasi Indigenous | 1 |
-| 3570 | SP000739 | Alamat Asal Penularan Malaria | kemkes sp | SISMAL Validasi Indigenous | 1 |
-| 3571 | 409496000 | Mode of transmission | snomed | SISMAL Validasi Indigenous | 1 |
-| 3572 | 418427004 | Vector-borne transmission | snomed | SISMAL Validasi Indigenous | 1 |
-| 3573 | 418912005 | Transfusion transmission | snomed | SISMAL Validasi Indigenous | 1 |
-| 3574 | 417409004 | Transplacental transmission | snomed | SISMAL Validasi Indigenous | 1 |
-| 3575 | SP000740 | Kategori Wilayah Penularan | kemkes sp | SISMAL Validasi Indigenous | 1 |
-| 3576 | SP000741 | Dalam Wilayah Puskesmas | kemkes sp | SISMAL Validasi Indigenous | 1 |
-| 3577 | SP000742 | Luar Wilayah Puskesmas | kemkes sp | SISMAL Validasi Indigenous | 1 |
-| 3578 | SP000743 | Luar Wilayah Kabupaten/Kota | kemkes sp | SISMAL Validasi Indigenous | 1 |
-| 3579 | SP000744 | Luar Wilayah Provinsi | kemkes sp | SISMAL Validasi Indigenous | 1 |
-| 3580 | SP000745 | Luar Wilayah Negara | kemkes sp | SISMAL Validasi Indigenous | 1 |
-| 3581 | unsupported | Unsupported | http://terminology.hl7.org/CodeSystem/data-absent-reason | SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC | 4 |
-| 3582 | 57074-7 | Labor and delivery process Narrative | loinc | SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Buku KIA 2 - Luaran Kehamilan | 4 |
-| 3583 | 80313002 | Palpitations | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 4 |
-| 3584 | 248858001 | Vulva finding | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 4 |
-| 3585 | 274671002 | Pelvic and perineal pain | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 4 |
-| 3586 | 25064002 | Headache | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC, Kobo Buku KIA 1 - ANC (3x) | 5 |
-| 3587 | 79922009 | Epigastric pain | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 4 |
-| 3588 | 12729009 | Prolonged rupture of membranes | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3589 | 765106006 | Early-onset neonatal sepsis | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3590 | 765107002 | Late-onset neonatal sepsis | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3591 | 82353009 | Congenital infectious disease | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3592 | 66844003 | Generalized infection during labor | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3593 | 392230005 | Catheterization of vein | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3594 | 40617009 | Artificial ventilation | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3595 | 281789004 | Antibiotic therapy | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3596 | 305351004 | Admission to intensive care unit | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3597 | 272125009 | Priorities | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3598 | 394849002 | High priority | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3599 | 394848005 | Normal priority | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3600 | 1251527002 | Low priority | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3601 | 78033-8 | Hospital stay duration | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3602 | 1023001 | Apnea | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3603 | 247905005 | Lack of spontaneous movement | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3604 | 835279003 | Decreased reflex | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3605 | 95631006 | Neonatal drowsiness | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3606 | 103019006 | Bulging fontanelle | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3607 | 65668001 | Otorrhea | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3608 | 239095007 | Omphalitis | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3609 | 364826005 | Finding related to ability to perform breastfeeding | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3610 | 289080009 | Able to perform breastfeeding | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3611 | 26499-4 | Neutrophils [#/volume] in Blood | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3612 | 33959-8 | Procalcitonin [Mass/volume] in Serum or Plasma | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3613 | 1988-5 | C reactive protein [Mass/volume] in Serum or Plasma | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3614 | 11337-3 | History of Hospitalization | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3615 | 11347-2 | History of Outpatient visits | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3616 | 8690-0 | History of Surgical procedures | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
-| 3617 | B19 | Unspecified viral hepatitis | icd-10 | SIM RS MPH Hepatitis (2x), SIM RS Ummu Hani Hepatitis (2x), SIM RS PKU Hepatitis (2x), SIM RS Siaga Medika Hepatitis (2x) | 4 |
-| 3618 | 1285318003 | Viral hepatitis disease management program | snomed | SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 4 |
-| 3619 | SP000732 | Buku KIA | kemkes sp | Kobo Modul INC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 5 - Vaksinatorku | 3 |
-| 3620 | SP000746 | Sumber data Manual Register Puskesmas | kemkes sp | Kobo Modul INC | 1 |
-| 3621 | SP000747 | Sumber data PNV Ruta | kemkes sp | Kobo Modul INC | 1 |
-| 3622 | SP000748 | Sumber data PNV Bides | kemkes sp | Kobo Modul INC | 1 |
-| 3623 | SP000749 | Sumber data Birth Confirmation | kemkes sp | Kobo Modul INC | 1 |
-| 3624 | SP000750 | Sumber data PMB (Praktik Mandiri Bidan) | kemkes sp | Kobo Modul INC | 1 |
-| 3625 | SP000751 | Sumber data Rumah Sakit | kemkes sp | Kobo Modul INC | 1 |
-| 3626 | SP000752 | Sumber data Lainnya | kemkes sp | Kobo Modul INC | 1 |
-| 3627 | LA6112-2 | 1.0 | loinc | Kobo Modul INC, Kobo Modul PNC | 2 |
-| 3628 | SP000755 | Apakah Ibu pernah melakukan pemeriksaan kehamilan ke Faskes? | kemkes sp | Kobo Modul INC | 1 |
-| 3629 | SP000786 | Ya, pernah melakukan pemeriksaan kehamilan di fasilitas kesehatan | kemkes sp | Kobo Modul INC | 1 |
-| 3630 | SP000787 | Ya, pernah melakukan pemeriksaan kehamilan di fasilitas kesehatan namun di luar kota | kemkes sp | Kobo Modul INC | 1 |
-| 3631 | SP000788 | Tidak pernah melakukan pemeriksaan kehamilan di fasilitas kesehatan | kemkes sp | Kobo Modul INC | 1 |
-| 3632 | 75204-8 | Prenatal care indicator [CDC.CS] | loinc | Kobo Modul INC | 1 |
-| 3633 | 101572-6 | Prenatal visits for this pregnancy | loinc | Kobo Modul INC | 1 |
-| 3634 | 35094-2 | Blood pressure panel | loinc | Kobo Modul INC | 1 |
-| 3635 | 63963-3 | Date of end of pregnancy | loinc | Kobo Modul INC, Kobo Buku KIA 2 - Luaran Kehamilan | 2 |
-| 3636 | 736282001 | Neonatal critical care plan | snomed | Kobo Modul Neonatus, Kobo Buku KIA 3 - PNC | 2 |
-| 3637 | 871562009 | Detection of severe acute respiratory syndrome coronavirus 2 | snomed | Kobo Modul PNC | 1 |
-| 3638 | SP000395 | Pendaftaran Pertama Formulir KoBo | kemkes sp | Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre | 3 |
-| 3639 | 29298-7 | Reason for visit | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3640 | SP000410 | Kunjungan Terjadwal | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3641 | SP000411 | Pemeriksaan Masalah Kesehatan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3642 | 95837007 | Central cyanosis | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3643 | 282020008 | Premature delivery | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3644 | 3950001 | Birth | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3645 | SP000413 | Terlihat Sangat Sakit | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3646 | 418107008 | Unconscious | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3647 | 289567003 | Vaginal discharge problem | snomed | Kobo Buku KIA 1 - ANC (4x) | 1 |
-| 3648 | 10759661000119108 | Preterm premature rupture of membranes with onset of labor unknown | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3649 | 249196008 | Distress from pain in labor | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3650 | 14760008 | Constipation | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3651 | 70514001 | Uterine contraction, function | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3652 | 404640003 | Dizziness | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3653 | 276372004 | Weak fetal movements | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3654 | 386661006 | Fever |  | Kobo Buku KIA 1 - ANC | 1 |
-| 3655 | 6142004 | Influenza | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3656 | 251846002 | Fluid loss | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3657 | 417163006 | Traumatic or non-traumatic injury | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3658 | 1279539008 | Victim of domestic violence | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3659 | 449918009 | Cramp in lower leg | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3660 | SP000414 | Kaki Kemerahan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3661 | 48694002 | Anxiety | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3662 | 413307004 | Mental health problem | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3663 | 131148009 | Bleeding |  | Kobo Buku KIA 1 - ANC | 1 |
-| 3664 | 297982009 | Skin problem | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3665 | SP000415 | Jenis Kekerasan Lainnya | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3666 | 275707000 | Acute pelvic pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3667 | 47933007 | Foot pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3668 | 279039007 | Low back pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3669 | 203508001 | Bony pelvic pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3670 | 22253000 | Pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3671 | 418363000 | Itching of skin | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3672 | 84229001 | Fatigue | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3673 | 11885-1 | Gestational age Estimated from last menstrual period | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3674 | 11779-6 | Delivery date Estimated from last menstrual period | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3675 | SP000416 | Tahun Hamil | kemkes sp | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3676 | SP000417 | Riwayat Penolong Persalinan Sebelumnya | kemkes sp | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3677 | 816150000 | Past pregnancy history of shoulder dystocia | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3678 | 709881001 | Past pregnancy history of gestational hypertension | snomed | Kobo Buku KIA 1 - ANC (3x) | 1 |
-| 3679 | 161413004 | History of infectious disease | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3680 | 2858002 | Puerperal sepsis | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3681 | 252112002 | Number of stillbirths | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3682 | 1290882004 | History of seizure | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3683 | 361055000 | Misuses drugs | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3684 | 267016006 | History of abnormal uterine bleeding | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3685 | 1290170006 | Past pregnancy history of early neonatal death | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3686 | 15758941000119102 | History of perineal laceration | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3687 | 473011001 | Allergic condition | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3688 | 716186003 | No known allergy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3689 | SP000418 | Memiliki Alergi | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3690 | 106203-3 | Allergy intolerance list | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3691 | 161615003 | History of surgery | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3692 | 11401008 | Dilation and curettage of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3693 | 42010004 | Uterine myomectomy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3694 | 387741004 | Excision of cyst of ovary | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3695 | 83152002 | Oophorectomy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3696 | 120053002 | Fallopian tube excision | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3697 | 120038005 | Cervix excision | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3698 | 12658000 | Operation on female genital organs | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3699 | 396782006 | Medical history unknown | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3700 | SP000419 | Memiliki Riwayat Penyakit Terdahulu | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3701 | 472968007 | History of autoimmune disorder of endocrine system | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3702 | 266992002 | History of blood disorder | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3703 | SP000420 | Riwayat Kanker Ginekologi | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3704 | 161480008 | History of epilepsy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3705 | 275552000 | History of kidney disease | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3706 | 161614004 | H/O: multiple allergies | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3707 | 107921000119107 | History of immune disorder | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3708 | 161464003 | History of psychiatric disorder | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3709 | 691501000119103 | History of gastritis | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3710 | 281667005 | Maternal history of disorder | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3711 | VG213 | COVID-19 | kfa | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3712 | SP000422 | Status Imunisasi Tetanus | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3713 | OV000283 | Imunisasi lengkap | kemkes clinical-term | Kobo Buku KIA 1 - ANC | 1 |
-| 3714 | 171279008 | Immunization due | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3715 | 90351000119108 | Vaccination not done | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3716 | 171278000 | Immunization status unknown | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3717 | SP000423 | Obat Ambeien | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3718 | 1208604004 | Caffeine intake | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3719 | SP000375 | Lebih dari 2 cangkir kopi (diseduh, disaring, instan, atau espresso) | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3720 | SP000376 | Lebih dari 4 cangkir teh | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3721 | SP000377 | Lebih dari 12 batang (50g) coklat | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3722 | SP000378 | Lebih dari 1 kaleng soda atau minuman berenergi | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3723 | 1222873005 | Does not use caffeine | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3724 | 285140009 | At risk environment | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3725 | 365980008 | Finding of tobacco use and exposure | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3726 | 702979003 | Never used tobacco | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3727 | 702975009 | Ex-tobacco user | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3728 | 1237409004 | Uses condom as protection for sex | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3729 | 428211000124100 | Assessment of substance use | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3730 | 733460004 | Marijuana user | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3731 | 733461000 | Cocaine user | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3732 | SP000428 | Obat Terlarang Suntik | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3733 | 16932000 | Nausea and vomiting | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3734 | 102551008 | Cramp in foot | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3735 | 13016151000119101 | Constipation during pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3736 | 9121000119106 | Low back pain in pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3737 | 70781000052101 | Pelvic girdle pain during pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3738 | 1156031002 | Venous varices in pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3739 | 237285000 | Gestational edema | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3740 | 60845006 | Dyspnea on exertion | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3741 | 423066003 | Finding of mouth region | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3742 | ANC.SS.DE29 | Pemeriksaan Fisik Area Mulut | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
-| 3743 | 11412-4 | Physical findings of Respiratory system Narrative | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3744 | ANC.SS.DE31 | Pemeriksaan Fisik Dada (Auskultasi Jantung) |  | Kobo Buku KIA 1 - ANC | 1 |
-| 3745 | 88610006 | Heart murmur | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3746 | 3424008 | Tachycardia | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3747 | 48867003 | Bradycardia | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3748 | 698247007 | Cardiac arrhythmia | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3749 | 83547004 | Cold sweat | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3750 | 10193-1 | Physical findings of Breasts Narrative | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3751 | 290074005 | Nodule of skin of breast | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3752 | 271941007 | Discharge from the breast | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3753 | 238810007 | Flushing | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3754 | 112104007 | Localized pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3755 | 52297004 | Bleeding from breast | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3756 | 50177009 | Body temperature above reference range | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3757 | ANC.SS.DE33 | Pemeriksaan Fisik Perut | v3-ObservationInterpretation | Kobo Buku KIA 1 - ANC | 1 |
-| 3758 | 128050000 | Neoplasm of abdomen | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3759 | SP000429 | Nyeri Saat Palpasi Ringan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3760 | SP000430 | Nyeri Saat Palpasi Dalam | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3761 | SP000431 | Nyeri Saat Dekompresi | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3762 | 1351322008 | Foul smelling amniotic fluid | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3763 | 25694009 | Papule | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3764 | 82515000 | Vesicle | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3765 | 427788009 | Ulcer of genital labium | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3766 | SP000432 | Friability Cervix | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3767 | 836474000 | Mucopurulent discharge | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3768 | 289553007 | Creamy vaginal discharge | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3769 | 113023007 | Examination of vagina | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3770 | 177194007 | Manual dilation of cervix | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3771 | 26237000 | Ankle edema | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3772 | SP000433 | Usia Kehamilan Saat Pengukuran Tinggi Fundus Uteri | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3773 | 313178001 | Gestation less than 24 weeks | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3774 | 313180007 | Gestation greater than 24 weeks | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3775 | 289438002 | Fetal heart rate present | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3776 | 32279003 | Fetal movement finding | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3777 | 289431008 | Fetal movements present | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3778 | not-asked | Not Asked | http://terminology.hl7.org/CodeSystem/data-absent-reason | Kobo Buku KIA 1 - ANC | 1 |
-| 3779 | 364619008 | Measure of fetal movement | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3780 | 57630001 | First trimester pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3781 | 59466002 | Second trimester pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3782 | 41587001 | Third trimester pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3783 | 50607009 | Singular | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3784 | 255204007 | Multiple | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3785 | SP000673 | Letak kantong kehamilan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3786 | 1156316003 | Cannot be determined | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3787 | 11615-2 | Fetal Heart Activity US | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3788 | ANC.SS.DE41 | Letak Janin USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
-| 3789 | ANC.SS.DE45 | Berat janin USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3790 | 77012006 | Amniotic fluid | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3791 | 78067005 | Placental structure | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3792 | 658011000005105 | Position of placenta low in anterior wall of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3793 | 658031000005101 | Position of placenta low in posterior wall of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3794 | 658091000005102 | Position of placenta in right side of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3795 | 658081000005100 | Position of placenta in left side of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3796 | ANC.SS.DE59 | Biparietal Diameter (BPD) USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
-| 3797 | ANC.SS.DE42 | Head Circumference (HC) USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
-| 3798 | ANC.SS.DE43 | Abdominal Circumference (AC) USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
-| 3799 | ANC.SS.DE44 | Femur Length (FL) USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
-| 3800 | 425551008 | Antenatal ultrasound scan for possible abnormality | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3801 | SP000668 | Stok Habis | kemkes sp | Kobo Buku KIA 1 - ANC (6x) | 1 |
-| 3802 | SP000669 | Stok Kadaluarsa | kemkes sp | Kobo Buku KIA 1 - ANC (6x) | 1 |
-| 3803 | 5196-1 | Hepatitis B virus surface Ag [Presence] in Serum or Plasma by Immunoassay | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3804 | 712853001 | Antenatal screening for viral hepatitis type B | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3805 | 440500007 | Dried blood spot specimen | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3806 | 75408-5 | Hepatitis B virus e Ag [Presence] in Serum, Plasma or Blood by Rapid immunoassay | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3807 | 24110-9 | Treponema pallidum Ab [Presence] in Serum by Immunoassay | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3808 | 20507-0 | Reagin Ab [Presence] in Serum by RPR | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3809 | 169698000 | Antenatal syphilis screening | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3810 | 708184003 | Clinical pathology service | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3811 | 117010004 | Urine culture | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3812 | 653-6 | Microscopic observation [Identifier] in Urine by Gram stain | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3813 | 337439000 | Urinalysis test strips | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3814 | 5809-9 | Reducing substances [Presence] in Urine | loinc | Kobo Buku KIA 1 - ANC (2x) | 1 |
-| 3815 | 630-4 | Bacteria identified in Urine by Culture | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3816 | 102104-7 | Streptococcus agalactiae [Susceptibility] in Urine by Culture | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3817 | temp-unknown | Temporarily Unknown | http://terminology.hl7.org/CodeSystem/data-absent-reason | Kobo Buku KIA 1 - ANC | 1 |
-| 3818 | 8745002 | Gram-positive bacterium | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3819 | 81325006 | Gram-negative bacterium | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3820 | 5802-4 | Nitrite [Presence] in Urine by Test strip | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3821 | 5799-2 | Leukocyte esterase [Presence] in Urine by Test strip | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3822 | 26604007 | Complete blood count | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3823 | PC000015 | Point of Care Testing HB Meter | kemkes clinical-term | Kobo Buku KIA 1 - ANC | 1 |
-| 3824 | 413885003 | Colorimetric laboratory test | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3825 | 96354-6 | Platelets Large [#/volume] in Blood by Automated count | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3826 | SP000670 | Hasil Tes HIV Pasangan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3827 | 33747003 | Glucose measurement, blood |  | Kobo Buku KIA 1 - ANC | 1 |
-| 3828 | 1552-9 | Glucose [Mass/volume] in Serum or Plasma --pre 75 g glucose PO | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3829 | 1507-3 | Glucose [Mass/volume] in Serum or Plasma --1 hour post 75 g glucose PO | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3830 | 1518-0 | Glucose [Mass/volume] in Serum or Plasma --2 hours post 75 g glucose PO | loinc | Kobo Buku KIA 1 - ANC | 1 |
-| 3831 | SP000671 | Tidak perlu dirujuk | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
-| 3832 | 1268646002 | Gestational diabetes mellitus screening | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3833 | 11429006 | Consultation | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3834 | 103693007 | Diagnostic procedure | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3835 | 182832007 | Procedure related to management of drug administration | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3836 | 409011003 | Antenatal care management | snomed | Kobo Buku KIA 1 - ANC | 1 |
-| 3837 | 11638-4 | [#] Births.still living | loinc | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 3838 | 72892002 | Normal pregnancy | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 3839 | 198609003 | Complication of pregnancy, childbirth and/or puerperium | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 3840 | 79192-1 | Maternal pregnancy information Narrative | loinc | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 3841 | 236974004 | Instrumental delivery | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 3842 | 302079008 | Finding of state at birth | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 3843 | 310506006 | Reason for termination of pregnancy | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 3844 | 69.0 | Dilation and curettage of uterus | icd-9-cm | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
-| 3845 | 1363121004 | Unassisted birth | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3846 | O75.9 | Complication of labour and delivery, unspecified | icd-10 | Kobo Buku KIA 3 - PNC | 1 |
-| 3847 | 210484005 | Open wound of perineum | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3848 | 449891003 | Healing wound of perineum | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3849 | 237339000 | Infection - perineal wound | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3850 | SP000381 | Tatalaksana Komplikasi Infeksi | kemkes sp | Kobo Buku KIA 3 - PNC, Master Data (Prerequisite) | 2 |
-| 3851 | 736286003 | Hypertension clinical management plan |  | Kobo Buku KIA 3 - PNC | 1 |
-| 3852 | SP000382 | Tatalaksana Komplikasi Mastitis | kemkes sp | Kobo Buku KIA 3 - PNC, Master Data (Prerequisite) | 2 |
-| 3853 | SP000384 | Keadaan Ibu Saat Pulang | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
-| 3854 | 86653-3 | Reason for no birth control use - Reported --at exit | loinc | Kobo Buku KIA 3 - PNC | 1 |
-| 3855 | Z00.1 | Routine child health examination |  | Kobo Buku KIA 3 - PNC | 1 |
-| 3856 | Neonate | Neonate |  | Kobo Buku KIA 3 - PNC | 1 |
-| 3857 | 95627000 | Fever of newborn | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3858 | 268850004 | Neonatal diarrhea | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3859 | 48000002 | Vomiting in newborn | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3860 | 95629002 | Excessive crying of newborn | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3861 | 1179627006 | Neonatal respiratory distress | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3862 | 87476004 | Neonatal seizure | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3863 | 722934009 | Neonatal difficulty in feeding at breast | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3864 | 249229001 | Finding of umbilical stump | loinc | Kobo Buku KIA 3 - PNC | 1 |
-| 3865 | 276402001 | Neonatal cord moist | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3866 | 276401008 | Neonatal cord dry | snomed | Kobo Buku KIA 3 - PNC | 1 |
-| 3867 | SP000390 | Ikterus derajat 1 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
-| 3868 | SP000391 | Ikterus derajat 2 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
-| 3869 | SP000392 | Ikterus derajat 3 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
-| 3870 | SP000393 | Ikterus derajat 4 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
-| 3871 | SP000394 | Ikterus derajat 5 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
-| 3872 | SP000654 | <Rp 1500000 | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
-| 3873 | SP000655 | Rp 1500000- Rp 2500000 | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
-| 3874 | SP000656 | Rp 2500001 - Rp 3500000 | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
-| 3875 | SP000657 | >Rp 3500000 | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
-| 3876 | 8338-6 | Body weight Measured --ante partum | loinc | Kobo Buku KIA 4 - Cadre | 1 |
-| 3877 | OC000164 | Jumlah kapsul vitamin A yang diberikan | kemkes clinical-term | Kobo Buku KIA 4 - Cadre | 1 |
-| 3878 | OV000310 | 1 kapsul biru | kemkes clinical-term | Kobo Buku KIA 4 - Cadre | 1 |
-| 3879 | SP000653 | 1 kapsul merah | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
-| 3880 | SP000647 | Mendapatkan makanan tambahan | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
-| 3881 | 365856005 | Screening finding | snomed | Kobo Buku KIA 4 - Cadre | 1 |
-| 3882 | 102506008 | Well child | snomed | Kobo Buku KIA 4 - Cadre | 1 |
-| 3883 | VG88 | FLU | kfa | Kobo Buku KIA 4 - Cadre | 1 |
-| 3884 | VG21 | VARICELLA | kfa | Kobo Buku KIA 4 - Cadre | 1 |
-| 3885 | VG85 | HepA | kfa | Kobo Buku KIA 4 - Cadre | 1 |
-| 3886 | VG91 | TYPHOID | kfa | Kobo Buku KIA 4 - Cadre | 1 |
-| 3887 | Z26.9 | Need for immunization against unspecified infectious disease | icd-10 | Kobo Buku KIA 5 - Vaksinatorku | 1 |
-| 3888 | SP000715 | Umur Minggu | kemkes sp | Kobo Neonatus Outcome, Kobo Neonatus Outcome v2 (3x) | 2 |
-| 3889 | SP000719 | Umur Minggu (saat meninggal) | kemkes sp | Kobo Neonatus Outcome | 1 |
-| 3890 | SP001120 | Sahabat Sehat | kemkes sp | Kobo Neonatus Outcome v2 (4x) | 1 |
-| 3891 | 89009-5 | Encounter location [Type] |  | Kobo Neonatus Outcome v2 | 1 |
-| 3892 | SP001121 | Kepemilikan Nomor Telepon | kemkes sp | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3893 | SP001122 | Alasan Tidak Ada Nomor Telepon | kemkes sp | Kobo Neonatus Outcome v2 (2x) | 1 |
-| 3894 | 288266004 | Born after induced labor | snomed | Kobo Neonatus Outcome v2 | 1 |
-| 3895 | 248982007 | Pregnancy, childbirth and puerperium finding | snomed | Kobo Neonatus Outcome v2 | 1 |
-| 3896 | 19829001 | Disorder of lung | snomed | Kobo Neonatus Outcome v2 | 1 |
-| 3897 | 102499006 | Fit and well | snomed | Kobo Neonatus Outcome v2 | 1 |
-| 3898 | 213257006 | Generally unwell | snomed | Kobo Neonatus Outcome v2 | 1 |
-| 3899 | SP001123 | Intervensi SPHERES | kemkes sp | Kobo Neonatus Outcome v2 | 1 |
-| 3900 | LA33-6 | Yes | loinc | Kobo Neonatus Outcome v2 | 1 |
-| 3901 | LA32-8 | No | loinc | Kobo Neonatus Outcome v2 | 1 |
-| 3902 | SP001127 | Nomor HP yang diberikan salah sambung | kemkes sp | Kobo Neonatus Outcome v2 | 1 |
-| 3903 | LA19705-5 | Given | loinc | Kobo Neonatus Outcome v2 | 1 |
-| 3904 | LA19761-8 | Not given | loinc | Kobo Neonatus Outcome v2 | 1 |
-| 3905 | 21842-0 | Birthplace | loinc | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3906 | asked-unknown | Asked But Unknown | http://terminology.hl7.org/CodeSystem/data-absent-reason | Kobo Neonatus Outcome v2 (6x) | 1 |
-| 3907 | C166267 | Unknown Status Reason | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3908 | C80217 | Not Asked | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3909 | C192586 | Patient Has Moved Away | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3910 | C51024 | Response Declined | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3911 | C54352 | Limited Or No Information | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3912 | 364586004 | State at birth | snomed | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3913 | 367494004 | Premature birth of newborn | snomed | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3914 | 427390007 | History of hepatitis B vaccination | snomed | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3915 | SP001133 | Pernah diperiksa di fasilitas kesehatan | kemkes sp | Kobo Neonatus Outcome v2 (6x) | 1 |
-| 3916 | 158999002 | Community midwife | snomed | Kobo Neonatus Outcome v2 (3x) | 1 |
-| 3917 | 158922001 | Physical training teacher | snomed | Kobo DDTK | 1 |
-| 3918 | SP000048 | Pengelola Sistem Informasi dan Basis Data (Database) | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3919 | SP000049 | Cleaning Service | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3920 | SP000434 | Vaksinator | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3921 | SP000677 | PJ SITB | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3922 | SP000714 | PJ KIA | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3923 | SP001124 | Kader Madya | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3924 | SP001125 | Kader Purwa | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3925 | SP001126 | Kader Utama | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3926 | SP000385 | Taman Kanak-Kanak | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3927 | SP000386 | Kelompok Bermain | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3928 | SP000387 | Taman Penitipan Anak | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3929 | SP000388 | Satuan PAUD Sejenis | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3930 | SP000457 | Pendidikan Anak Usia Dini Al-Quran | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3931 | SP000458 | Raudhatul Athfal | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3932 | SP000753 | Kelurahan | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3933 | SP000051 | Riwayat Berat Badan Lahir Anak | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3934 | SP000052 | Riwayat Penolong Persalinan | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3935 | SP000053 | Riwayat Perilaku Berisiko 1 Bulan Sebelum Hamil | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3936 | SP000054 | Pola makan beresiko | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3937 | SP000055 | Obat teratogenik | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3938 | SP000056 | Kosmetik berbahaya | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3939 | SP000203 | Berkeringat malam hari tanpa kegiatan | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3940 | SP000204 | Pernah berobat TBC tapi tidak tuntas | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3941 | SP000205 | Memenuhi syarat rujukan pemeriksaan Terduga | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3942 | SP000231 | Berkebutuhan Khusus | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3943 | SP000246 | Pekerjaan Wali | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3944 | SP000421 | Riwayat Penyakit Jiwa | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3945 | SP000468 | Tidak ada penolong persalinan | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3946 | SP000506 | Ibu diresepkan tenofovir 300 mg setiap hari untuk pencegahan penularan vertikal Hepatitis B | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3947 | SP000641 | Konsumsi MMS setiap hari | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3948 | SP000643 | Alasan tidak mengonsumsi MMS | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3949 | SP000646 | Mendapatkan vitamin A | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3950 | SP000662 | Kontak erat dengan Pasien TBC | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3951 | SP000663 | Skor skrining TBC | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3952 | SP000731 | MPASI Protein Hewani | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3953 | SP000733 | Isi piringku Ibu menyusui | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3954 | SP000734 | Tanda bahaya nifas | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3955 | SP000735 | Isi piringku Anak Usia Sekolah dan Remaja | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3956 | SP000736 | Isi piringku Usia Produktif | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3957 | SP000737 | Kunjungan pemantauan luaran neonatal | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3958 | SP000756 | Apakah pemeriksaan kehamilan sebelumnya dilakukan di kota ini? | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3959 | SP000762 | Tanda bahaya bayi | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3960 | SP000763 | Isi piringku Ibu hamil | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3961 | SP000765 | PMT Ibu Hamil | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3962 | SP000766 | Demam lebih dari 2 hari | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3963 | SP000767 | Jumlah anggota keluarga lansia | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3964 | SP000768 | Jumlah anggota keluarga usia dewasa | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3965 | SP000769 | Jumlah anggota keluarga usia sekolah dan remaja | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3966 | SP000770 | Jumlah anggota keluarga balita | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3967 | SP000771 | Jumlah anggota keluarga bayi | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3968 | SP000772 | Jumlah anggota keluarga ibu bersalin dan nifas | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3969 | SP000773 | Jumlah anggota keluarga ibu hamil | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3970 | SP000774 | Jenis Jamban Saniter | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3971 | SP000794 | Skrining Kekerasan Pada Perempuan | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3972 | SP000800 | Deeplex Myc-TB codon change | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3973 | SP000861 | Sudah Sembuh | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3974 | SP000891 | Isi piringku lansia | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3975 | SP000895 | 1 kali sehari | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3976 | SP000896 | 2 kali sehari | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3977 | SP000897 | 3 kali sehari | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3978 | SP000898 | > 3 kali sehari | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3979 | SP000910 | Ibu mengonsumsi MMS setiap hari | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3980 | SP000960 | 1-6 Bulan yang lalu | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3981 | SP000961 | 1-3 tahun yang lalu | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3982 | SP000962 | 4-5 Tahun yang lalu | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3983 | SP000963 | Lebih dari  5 tahun yang lalu | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3984 | SP000964 | Orang yang mengawasi minum obat | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3985 | SP000965 | Memiliki obat TBC | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3986 | SP000966 | 1-3 Bulan Terakhir | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3987 | SP000967 | 4-6 Bulan Terakhir | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3988 | SP000968 | 7 - 12 Bulan Terakhir | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3989 | SP000969 | >12 Bulan | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3990 | SP000970 | Waktu dilakukannya skrining kesehatan jiwa | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3991 | SP001106 | Jumlah Gestasional Sac | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3992 | SP001128 | Tanggal lahir diketahui | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3993 | SP001129 | Perkiraan umur diketahui | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3994 | SP001130 | Belum melakukan imunisasi Hb0 dan BCG | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3995 | SP001131 | Skrining Lansia Sederhana | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3996 | SP001132 | Skrining AKS | kemkes sp | Master Data (Prerequisite) | 1 |
-| 3997 | SP001134 | Menggunakan Buku KIA | kemkes sp | Master Data (Prerequisite) | 1 |
+| 2558 | SP001151 | Diagnosis Gap | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2559 | SP001152 | Treatment Gap | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2560 | SP001153 | Follow-up Gap | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2561 | 390906007 | Follow-up encounter | snomed | Kuapps Spheres HT, Kuapps Spheres DM, Kuapps Spheres TB | 3 |
+| 2562 | SP001154 | Status Pelaksanaan Kunjungan Rumah | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2563 | LA15097-1 | Possible | loinc | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2564 | LA4389-8 | Refused | loinc | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2565 | LA15185-4 | Unable to complete | loinc | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2566 | LA6315-1 | Other than above reasons | loinc | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2567 | SP001123 | Intervensi SPHERES | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM, Kobo Neonatus Outcome v2 | 3 |
+| 2568 | 418138009 | Patient condition finding | snomed | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2569 | C192586 | Patient Has Moved Away | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kuapps Spheres HT, Kuapps Spheres DM, Kobo Neonatus Outcome v2 (3x) | 3 |
+| 2570 | SP001004 | Pindah keluar kabupaten | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2571 | province |  | https://fhir.kemkes.go.id/r4/StructureDefinition/administrativeCode | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2572 | city |  | https://fhir.kemkes.go.id/r4/StructureDefinition/administrativeCode | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2573 | district |  | https://fhir.kemkes.go.id/r4/StructureDefinition/administrativeCode | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2574 | village |  | https://fhir.kemkes.go.id/r4/StructureDefinition/administrativeCode | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2575 | SP001005 | Data ditemukan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2576 | SP001006 | Tidak ditemukan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2577 | SP001007 | Ya, ke Posbindu | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2578 | SP001008 | Ya, ke Klinik Swasta | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2579 | SP001009 | Ya, ke Rumah Sakit | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2580 | SP001010 | Ya, di kegiatan Prolanis | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2581 | SP001011 | Pasien ternyata rutin kontrol ke PKM | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2582 | SP001012 | Tidak | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2583 | SP001013 | Responden punya dan minum obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2584 | SP001014 | Responden tidak pernah atau tidak lagi minum obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2585 | SP001015 | Obat bisa difoto seluruhnya | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
+| 2586 | SP001016 | Obat bisa difoto sebagian | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
+| 2587 | SP001017 | Obat disimpan oleh anggota keluarga lain | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
+| 2588 | SP001018 | Obat hilang | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
+| 2589 | SP001019 | Obat habis | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
+| 2590 | SP001020 | Lupa menyimpan dimana | kemkes sp | Kuapps Spheres HT (6x), Kuapps Spheres DM (6x) | 2 |
+| 2591 | SP001021 | Suspek punya dan minum obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2592 | SP001022 | Suspek tidak pernah atau tidak lagi minum obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2593 | SP001023 | Pasien dirujuk ke Rumah Sakit | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2594 | SP001024 | Berobat di Puskesmas (tidak pernah rujuk) | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2595 | SP001025 | Periksa di klinik mandiri | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2596 | SP001026 | Rujuk balik ke Puskesmas dari RS (PRB) | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2597 | SP001027 | Surat rujukan hilang | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
+| 2598 | SP001028 | Surat rujukan disimpan oleh anggota keluarga | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
+| 2599 | SP000407 | Privasi | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x), Kobo Buku KIA 1 - ANC | 3 |
+| 2600 | SP001029 | Beli obat sendiri | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2601 | SP001030 | Punya obat di rumah | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2602 | SP001031 | Obat tidak tersedia di RS | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2603 | SP001032 | Mengambil obat di apotek luar RS | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2604 | SP001033 | Terapi belum membutuhkan obat | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2605 | SP001034 | Obat dihentikan | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2606 | SP001035 | Obat diganti | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2607 | SP001036 | Sengaja tidak mengambil obat | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2608 | SP001037 | Kendala administrasi | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2609 | SP001038 | Tidak tahu | kemkes sp | Kuapps Spheres HT (4x), Kuapps Spheres DM (4x) | 2 |
+| 2610 | SP001039 | Seluruh obat dari Puskesmas | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2611 | SP001040 | Sebagian obat dari Puskesmas, sebagian apotek luar | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2612 | SP001041 | Seluruh obat dari apotek luar | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2613 | SP001042 | Tidak mendapat obat | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2614 | SP001043 | Metformin | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2615 | SP001044 | Glimepiride | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2616 | SP001045 | Injeksi Insulin | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2617 | SP001046 | Amlodipine | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2618 | SP001047 | Captopril | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2619 | SP001048 | Cadesartan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2620 | SP001049 | Bisoprolol | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2621 | SP001050 | Spironolakton | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2622 | SP001051 | 500 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2623 | SP001052 | 850 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2624 | SP001053 | 0.5 tablet 1 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2625 | SP001054 | 1 tablet 1 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2626 | SP001055 | 1.5 tablet 1 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2627 | SP001056 | 2 tablet 1 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2628 | SP001057 | 0.5 tablet 2 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2629 | SP001058 | 1 tablet 2 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2630 | SP001059 | 1.5 tablet 2 kali | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2631 | SP001060 | 2 tablet 2 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2632 | SP001061 | 0.5 tablet 3 kali | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2633 | SP001062 | 1 tablet 3 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2634 | SP001063 | 1.5 tablet 3 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2635 | SP001064 | 2 tablet 3 kali sehari | kemkes sp | Kuapps Spheres HT (7x), Kuapps Spheres DM (7x) | 2 |
+| 2636 | SP001065 | 1 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2637 | SP001066 | 2 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2638 | SP001067 | 3 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2639 | SP001068 | 4 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
+| 2640 | SP001069 | 100 unit/mL, 3 mL | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2641 | SP001070 | 1 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2642 | SP001071 | 2 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2643 | SP001072 | 3 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2644 | SP001073 | 4 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2645 | SP001074 | 5 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2646 | SP001075 | 6 kali suntik | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2647 | SP001076 | 5 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
+| 2648 | SP001077 | 10 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
+| 2649 | SP001078 | 12.5 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2650 | SP001079 | 25 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
+| 2651 | SP001080 | 50 mg | kemkes sp | Kuapps Spheres HT (2x), Kuapps Spheres DM (2x) | 2 |
+| 2652 | SP001081 | 8 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2653 | SP001082 | 16 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2654 | SP001083 | 32 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2655 | SP001084 | 2.5 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2656 | SP001085 | 100 mg | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2657 | SP001086 | Bisa | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2658 | SP001087 | Tidak, responden stroke | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2659 | SP001088 | Tidak, responden lansia | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2660 | SP001089 | Tidak, responden memiliki gangguan penglihatan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2661 | SP001090 | Tidak, respondedn ODGJ | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2662 | SP001091 | Tidak, responden memiliki gangguan kognitif (contoh: Demensia) | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM | 2 |
+| 2663 | SP001092 | Responden paham | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM (2x) | 2 |
+| 2664 | SP001093 | Responden memiliki pertanyaan lanjutan | kemkes sp | Kuapps Spheres HT, Kuapps Spheres DM (2x) | 2 |
+| 2665 | SP001108 | Kader | kemkes sp | Kuapps Spheres TB (6x) | 1 |
+| 2666 | SP001109 | Pribadi | kemkes sp | Kuapps Spheres TB (2x) | 1 |
+| 2667 | 40683002 | Parent | snomed | Kuapps Spheres TB (4x), MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 4 |
+| 2668 | 67822003 | Child | snomed | Kuapps Spheres TB (4x) | 1 |
+| 2669 | 427568008 | Neighbor | snomed | Kuapps Spheres TB (4x) | 1 |
+| 2670 | SP001110 | Tidak ada nomor HP pribadi/suami/istri/orang tua/anak/kader/tetangga | kemkes sp | Kuapps Spheres TB (2x), Kobo Neonatus Outcome v2 | 2 |
+| 2671 | 86372007 | Grandchild | snomed | Kuapps Spheres TB (4x) | 1 |
+| 2672 | SP001111 | Nomor HP tervalidasi dapat terhubung | kemkes sp | Kuapps Spheres TB (2x), Kobo Neonatus Outcome v2 | 2 |
+| 2673 | SP001112 | Nomor HP tervalidasi tidak dapat terhubung | kemkes sp | Kuapps Spheres TB (2x), Kobo Neonatus Outcome v2 | 2 |
+| 2674 | SP001113 | Tidak ada nomor HP yang terhubung | kemkes sp | Kuapps Spheres TB (2x), Kobo Neonatus Outcome v2 | 2 |
+| 2675 | SP001114 | Tahap awal | kemkes sp | Kuapps Spheres TB | 1 |
+| 2676 | SP001115 | Tahap lanjutan | kemkes sp | Kuapps Spheres TB | 1 |
+| 2677 | SP001116 | Pasien dewasa mengambil obat sendiri | kemkes sp | Kuapps Spheres TB | 1 |
+| 2678 | SP001117 | Pasien dewasa mengambil obat diwakilkan | kemkes sp | Kuapps Spheres TB | 1 |
+| 2679 | SP001118 | Pasien anak diwakilkan | kemkes sp | Kuapps Spheres TB | 1 |
+| 2680 | LA13834-9 | 1-2 times per week | loinc | Kuapps Spheres TB | 1 |
+| 2681 | LA13853-9 | 3-4 times per week | loinc | Kuapps Spheres TB | 1 |
+| 2682 | LA13860-4 | 5-6 times per week | loinc | Kuapps Spheres TB | 1 |
+| 2683 | 69548-6 | Genetic variant assessment | loinc | Genomics TB (2x), Genomics Klebsiella (3x), Genomics Dengue (2x) | 3 |
+| 2684 | LA9634-2 | Absent | loinc | Genomics TB, Genomics Klebsiella, Genomics Dengue, Kobo Buku KIA 1 - ANC | 4 |
+| 2685 | LA18198-4 | No Call | loinc | Genomics TB, Genomics Klebsiella, Genomics Dengue | 3 |
+| 2686 | LA9633-4 | Present | loinc | Genomics TB, Genomics Klebsiella, Genomics Dengue, Kobo Buku KIA 1 - ANC | 4 |
+| 2687 | 48005-3 | Amino acid change (pHGVS) | loinc | Genomics TB, Genomics Dengue | 2 |
+| 2688 | 81290-9 | Genomic DNA change (gHGVS) | loinc | Genomics TB | 1 |
+| 2689 | 48013-7 | Genomic reference sequence [ID] | loinc | Genomics TB | 1 |
+| 2690 | 82121-5 | Allelic read depth | loinc | Genomics TB | 1 |
+| 2691 | 48018-6 | Gene studied [ID] | loinc | Genomics TB, Genomics Klebsiella, Genomics Dengue | 3 |
+| 2692 | 887081 | gyrB | https://www.ncbi.nlm.nih.gov/gene | Genomics TB | 1 |
+| 2693 | 81254-5 | Genomic allele start-end | loinc | Genomics TB | 1 |
+| 2694 | 51961-1 | Genetic variation's effect on drug efficacy | loinc | Genomics TB, Genomics Klebsiella | 2 |
+| 2695 | 40877002 | Product containing streptomycin | snomed | Genomics TB | 1 |
+| 2696 | 1010205001 | Medicinal product containing fluoroquinolone and acting as antibacterial agent | snomed | Genomics TB, Genomics Klebsiella | 2 |
+| 2697 | 96087006 | Product containing levofloxacin | snomed | Genomics TB | 1 |
+| 2698 | 371296007 | Product containing moxifloxacin | snomed | Genomics TB | 1 |
+| 2699 | 96086002 | Product containing ofloxacin | snomed | Genomics TB | 1 |
+| 2700 | 7577004 | Product containing ciprofloxacin | snomed | Genomics TB | 1 |
+| 2701 | 371238005 | Product containing gatifloxacin | snomed | Genomics TB | 1 |
+| 2702 | 48836000 | Product containing amikacin | snomed | Genomics TB | 1 |
+| 2703 | 71451001 | Product containing kanamycin | snomed | Genomics TB | 1 |
+| 2704 | 14170004 | Product containing capreomycin | snomed | Genomics TB | 1 |
+| 2705 | 414148003 | Product containing ethionamide | snomed | Genomics TB | 1 |
+| 2706 | 125695009 | Product containing linezolid | snomed | Genomics TB | 1 |
+| 2707 | 714087008 | Product containing bedaquiline | snomed | Genomics TB | 1 |
+| 2708 | 72924009 | Product containing clofazimine | snomed | Genomics TB | 1 |
+| 2709 | 48019-4 | DNA change type | loinc | Genomics TB | 1 |
+| 2710 | 53037-8 | Genetic variation clinical significance [Imp] | loinc | Genomics TB | 1 |
+| 2711 | LA26333-7 | Uncertain significance | loinc | Genomics TB | 1 |
+| 2712 | SP000478 | Assoc w R | kemkes sp | Genomics TB | 1 |
+| 2713 | SP000479 | Assoc w R - Interim | kemkes sp | Genomics TB | 1 |
+| 2714 | SP000480 | Not assoc w R - Interim | kemkes sp | Genomics TB | 1 |
+| 2715 | SP000481 | Not assoc w R | kemkes sp | Genomics TB | 1 |
+| 2716 | 614-8 | Mycobacterial strain [Type] in Isolate by Mycobacterial subtyping | loinc | Genomics TB | 1 |
+| 2717 | 90246-0 | Bacterial whole genome [Nucleotide sequence] in Isolate by Sequencing | loinc | Genomics TB | 1 |
+| 2718 | SP000678 | Klebsiella pneumoniae capsular type [Identifier] by genomic analysis | kemkes sp | Genomics Klebsiella | 1 |
+| 2719 | SP000679 | Klebsiella pneumoniae clonal complex [Identifier] by genomic analysis | kemkes sp | Genomics Klebsiella | 1 |
+| 2720 | SP000680 | Klebsiella pneumoniae virulence score [Numeric] by genomic analysis | kemkes sp | Genomics Klebsiella | 1 |
+| 2721 | 765422000 | Product containing beta-lactam | snomed | Genomics Klebsiella | 1 |
+| 2722 | 324116004 | Product containing aminoglycoside | snomed | Genomics Klebsiella | 1 |
+| 2723 | 763878009 | Product containing macrolide | snomed | Genomics Klebsiella | 1 |
+| 2724 | 66261008 | Product containing tetracycline | snomed | Genomics Klebsiella | 1 |
+| 2725 | 763875007 | Product containing sulfonamide | snomed | Genomics Klebsiella | 1 |
+| 2726 | 32792001 | Product containing trimethoprim | snomed | Genomics Klebsiella | 1 |
+| 2727 | 57191001 | Product containing chloramphenicol | snomed | Genomics Klebsiella | 1 |
+| 2728 | 73074003 | Product containing colistin | snomed | Genomics Klebsiella | 1 |
+| 2729 | 350134005 | Product containing carbapenem | snomed | Genomics Klebsiella | 1 |
+| 2730 | 612-2 | Bacterial strain [Type] in Isolate by Bacteria subtyping | loinc | Genomics Klebsiella | 1 |
+| 2731 | SP000681 | Extensively drug resistant klebsiella | kemkes sp | Genomics Klebsiella | 1 |
+| 2732 | SP000682 | Core genome MLST [Type] in Isolate by Sequencing | kemkes sp | Genomics Klebsiella (2x), Genomics Dengue (2x) | 2 |
+| 2733 | SP000690 | Loci called | kemkes sp | Genomics Klebsiella, Genomics Dengue | 2 |
+| 2734 | SP000691 | Total loci in scheme | kemkes sp | Genomics Klebsiella, Genomics Dengue | 2 |
+| 2735 | SP000692 | Call rate | kemkes sp | Genomics Klebsiella, Genomics Dengue | 2 |
+| 2736 | 86206-0 | Whole genome sequence analysis in Blood or Tissue by Molecular genetics method | loinc | Genomics Dengue | 1 |
+| 2737 | valuestring |  | Viral Consensus Genome Sequence | Genomics Dengue | 1 |
+| 2738 | 31343-7 | Dengue virus Ab [Presence] in Specimen | loinc | Genomics Dengue | 1 |
+| 2739 | Serotype |  |  | Genomics Dengue | 1 |
+| 2740 | Genotype |  |  | Genomics Dengue | 1 |
+| 2741 | Confidence |  |  | Genomics Dengue | 1 |
+| 2742 | 81247-9 | Master HL7 genetic variant reporting panel | loinc | Genomics Dengue | 1 |
+| 2743 | 14679004 | Occupation | kemkes clinical-term | KuApps BidanKu Tambah Pasien | 1 |
+| 2744 | 87520-3 | Coverage type | loinc | KuApps BidanKu Tambah Pasien | 1 |
+| 2745 | SP000652 | Jaminan Kesehatan Nasional (JKN) | kemkes sp | KuApps BidanKu Tambah Pasien, SiGizi Kohort Ibu | 2 |
+| 2746 | SP000926 | Jamkesda | kemkes sp | KuApps BidanKu Tambah Pasien | 1 |
+| 2747 | SP000927 | Jampersal | kemkes sp | KuApps BidanKu Tambah Pasien | 1 |
+| 2748 | SP000462 | Ibu hamil sudah membuat rencana cara pergi ke rumah sakit untuk persalinan | kemkes sp | KuApps BidanKu Daftar Kehamilan | 1 |
+| 2749 | SP000497 | Rencana moda transportasi yang akan digunakan untuk persalinan di fasilitas kesehatan | kemkes sp | KuApps BidanKu Daftar Kehamilan | 1 |
+| 2750 | 870595007 | Walking | snomed | KuApps BidanKu Daftar Kehamilan | 1 |
+| 2751 | 22674006 | Motor bus, device | snomed | KuApps BidanKu Daftar Kehamilan | 1 |
+| 2752 | SP000463 | Ibu hamil punya dukungan keluarga untuk rencana persalinan | kemkes sp | KuApps BidanKu Daftar Kehamilan | 1 |
+| 2753 | SP000464 | Ibu hamil sudah memiliki persiapan untuk melakukan ASI Eksklusif selama 6 bulan | kemkes sp | KuApps BidanKu Daftar Kehamilan | 1 |
+| 2754 | 360875003 | Moving to new residence | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2755 | 1290152008 | Singleton pregnancy | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2756 | 11636-8 | [#] Births.live | loinc | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2757 | 415105001 | Placental abruption | snomed | KuApps BidanKu Luaran Kehamilan (2x), SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
+| 2758 | 270500004 | Prolapsed cord | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2759 | 15028002 | Abnormal fetal presentation | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2760 | SP000724 | Tanggal Abortus | kemkes sp | KuApps BidanKu Luaran Kehamilan, SiGizi Ibu Nifas | 2 |
+| 2761 | SP000890 | Penyebab abortus | kemkes sp | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2762 | 70591005 | Fetal disorder | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2763 | 17382005 | Cervical incompetence | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2764 | 37849005 | Congenital uterine anomaly | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2765 | 417746004 | Traumatic injury | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2766 | 34801009 | Ectopic pregnancy | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2767 | 417044008 | Hydatidiform mole, benign | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2768 | 35999006 | Blighted ovum | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2769 | LA33555-6 | Dilation of cervix uteri and curettage for termination of pregnancy | loinc | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2770 | SP000515 | Tempat kuretase | kemkes sp | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
+| 2771 | 57062-2 | [#] Births.stillborn | loinc | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2772 | N | Neonatal death | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
+| 2773 | P07 | Disorders related to short gestation and low birth weight, not elsewhere classified | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
+| 2774 | P21 | Birth asphyxia | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
+| 2775 | N6 | Infection | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (4x) | 2 |
+| 2776 | N1 | Congenital malformations, deformations and chromosomal abnormalities | kemkes icd-10-pm | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
+| 2777 | 237361005 | Antepartum fetal death | snomed | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, SiGizi Kohort Ibu | 3 |
+| 2778 | 237362003 | Intrapartum fetal death | snomed | KuApps BidanKu Luaran Kehamilan, MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 2 |
+| 2779 | SP000460 | Komplikasi terkait aborsi | kemkes sp | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2780 | 34430009 | Rupture of uterus | snomed | KuApps BidanKu Luaran Kehamilan | 1 |
+| 2781 | SP000943 | > 3 porsi | kemkes sp | KuApps BidanKu PHBS | 1 |
+| 2782 | SP000944 | 3 porsi | kemkes sp | KuApps BidanKu PHBS | 1 |
+| 2783 | SP000945 | < 3 porsi | kemkes sp | KuApps BidanKu PHBS | 1 |
+| 2784 | SP000956 | Rp. 2,000,000 - Rp. 2,999,999 | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
+| 2785 | SP000957 | Rp. 3,000,000 - Rp. 4,999,999 | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
+| 2786 | SP000958 | Rp. 5,000,000 - Rp. 9,999,999 | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
+| 2787 | SP000959 | ≥ Rp 10.000.000 | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
+| 2788 | SP000971 | Closet | kemkes sp | KuApps BidanKu Skrining Rumah Tangga | 1 |
+| 2789 | 178 | OPV | http://hl7.org/fhir/sid/cvx | KuApps BidanKu Imunisasi (4x), Kobo Buku KIA 5 - Vaksinatorku (4x) | 2 |
+| 2790 | 119 | rotavirus, monovalent | http://hl7.org/fhir/sid/cvx | KuApps BidanKu Imunisasi (3x) | 1 |
+| 2791 | 134 | Japanese Encephalitis IM | http://hl7.org/fhir/sid/cvx | KuApps BidanKu Imunisasi (2x) | 1 |
+| 2792 | SP000402 | Kepemilikan Nomor Induk Kependudukan | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x), Kobo Neonatus Outcome v2 (3x) | 6 |
+| 2793 | SP000403 | Alasan Tidak Ada Nomor Induk Kependudukan | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (2x), MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (2x), Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x) | 8 |
+| 2794 | SP000404 | Tidak Punya Kartu Tanda Penduduk | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (2x), MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x) | 8 |
+| 2795 | SP000405 | Tidak Membawa Kartu Tanda Penduduk | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (2x), MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x) | 8 |
+| 2796 | SP000406 | Kartu Tanda Penduduk Hilang | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (2x), MMS - Survei Demografi (Listing Responden), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x) | 8 |
+| 2797 | 397644002 | Right to privacy maintained | snomed | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden (3x), MMS - Survei Demografi (Listing Responden) (2x), MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre, Kobo Buku KIA 5 - Vaksinatorku (2x), Kobo Neonatus Outcome v2 (2x) | 8 |
+| 2798 | SP000519 | Tipe Intervensi Puskesmas | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
+| 2799 | SP000520 | Blister Digital | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
+| 2800 | SP000521 | Blister Non Digital | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
+| 2801 | SP000522 | Botol Digital | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
+| 2802 | SP000523 | Botol Non Digital | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi, MMS - Master Database Responden, MMS - Survei Sosio Ekonomi, MMS - Survei Demografi (Listing Responden) | 4 |
+| 2803 | 280147009 | Type of activity | snomed | MMS - Pemantauan Distribusi dan Konsumsi (2x) | 1 |
+| 2804 | SP000445 | Pemantauan Distribusi MMS Botol | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2805 | SP000446 | Pemantauan Distribusi MMS Blister | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2806 | SP000469 | Jenis Pemantauan Kalsium | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2807 | SP000470 | Pemantauan Distribusi Kalsium | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2808 | SP000471 | Pemantauan Konsumsi Kalsium | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2809 | 92006039 | MMS Multivitamin Ibu Hamil Tablet Salut Selaput | http://sys-ids.kemkes.go.id/kf | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2810 | 93022220 | Calcium Lactate 500 mg Tablet (MERSIFARMA TIRMAKU MERCUSANA) | http://sys-ids.kemkes.go.id/kf | MMS - Pemantauan Distribusi dan Konsumsi (3x) | 1 |
+| 2811 | SP000640 | Konsumsi kalsium setiap hari | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2812 | SP000642 | Alasan tidak mengonsumsi kalsium | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2813 | 1303576005 | Forgets to take medication | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2814 | 182844005 | Drug not taken - dislike taste | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2815 | SP000636 | Malas mengonsumsi | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi (2x) | 1 |
+| 2816 | SP000637 | Minum vitamin lain | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi (2x) | 1 |
+| 2817 | 275929009 | Tablets too large to swallow | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2818 | 182856006 | Drug not available due to being out of stock | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2819 | 419219000 | Nausea and vomiting caused by drug | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2820 | SP000639 | Bau tidak enak | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi (2x) | 1 |
+| 2821 | 182863006 | Drug not taken - dislike form |  | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2822 | SP000638 | Warna MMS berubah | kemkes sp | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2823 | 102877006 | Nulliparous |  | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2824 | 105651000119100 | Past pregnancy history of pre-eclampsia |  | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2825 | 55464009 | Systemic lupus erythematosus | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2826 | 167275009 | Urine protein test = + | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2827 | 1303255001 | Medium risk pregnancy | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2828 | 47200007 | High risk pregnancy | snomed | MMS - Pemantauan Distribusi dan Konsumsi | 1 |
+| 2829 | SP000829 | IC Keikutsertaan Program MMS | kemkes sp | MMS - Informed Consent | 1 |
+| 2830 | SP000830 | IC Pengambilan Sampel Darah | kemkes sp | MMS - Informed Consent | 1 |
+| 2831 | 313334002 | Blood sample taken | snomed | MMS - Informed Consent | 1 |
+| 2832 | 385652002 | Started | snomed | MMS - Informed Consent | 1 |
+| 2833 | 399488007 | Midline | snomed | MMS - Informed Consent | 1 |
+| 2834 | 261782000 | End | snomed | MMS - Informed Consent | 1 |
+| 2835 | 3157-5 | Volume of Blood | loinc | MMS - Informed Consent | 1 |
+| 2836 | SP000408 | Kepemilikan BPJS | kemkes sp | MMS - Master Database Responden, Kobo Buku KIA 1 - ANC | 2 |
+| 2837 | 734005006 | Telephone number | snomed | MMS - Master Database Responden, MMS - Survei Demografi (Listing Responden) | 2 |
+| 2838 | SP000516 | Tidak punya HP | kemkes sp | MMS - Master Database Responden, MMS - Survei Demografi (Listing Responden), Kobo Neonatus Outcome v2 (2x) | 3 |
+| 2839 | SP000517 | HP hilang | kemkes sp | MMS - Master Database Responden, MMS - Survei Demografi (Listing Responden), Kobo Neonatus Outcome v2 (2x) | 3 |
+| 2840 | SP000409 | Rekan Serumah | kemkes sp | MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 3 |
+| 2841 | 113163005 | Friend | snomed | MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 3 |
+| 2842 | 105529008 | Lives alone | snomed | MMS - Master Database Responden, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC | 3 |
+| 2843 | 702479006 | At high risk of sexually transmitted infection | snomed | MMS - Master Database Responden, MMS - Survei Sosio Ekonomi (2x), Kobo Buku KIA 1 - ANC | 3 |
+| 2844 | SP000524 | Umur pada saat perkawinan pertama | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2845 | SP000525 | Jumlah tahun dalam ikatan perkawinan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2846 | 442288006 | Female condom, device | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2847 | 225371000 | Uses natural method of contraception | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2848 | 224525003 | Number in household | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2849 | SP000526 | Tidak bisa membaca sama sekali | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2850 | SP000527 | Hanya bisa membaca sebagian kalimat | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2851 | SP000528 | Bisa membaca seluruh kalimat | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2852 | 193699007 | Blindness - both eyes | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2853 | SP000529 | Hampir setiap hari | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
+| 2854 | SP000530 | 1 minggu sekali | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
+| 2855 | SP000531 | kurang dari 1 kali seminggu | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
+| 2856 | SP000532 | tidak sama sekali | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
+| 2857 | 160943002 | Lives in own home | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2858 | 224213000 | Lives in rented accommodation | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2859 | SP000533 | Bebas Sewa | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2860 | SP000534 | Rumah Dinas | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2861 | SP000535 | Rumah Keluarga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2862 | SP000536 | Jerami/daun kelapa | kemkes sp | MMS - Survei Sosio Ekonomi (2x) | 1 |
+| 2863 | SP000537 | Rumput tanah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2864 | SP000538 | Anyaman kasar | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2865 | 698018008 | Bamboo | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2866 | SP000539 | Seng/atap loga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2867 | 16369005 | Asbestos | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2868 | SP000540 | Genteng | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2869 | SP000541 | Beton | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2870 | SP000542 | Seng | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2871 | SP000543 | Sirap atap | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2872 | SP000544 | Tebu/daun kelapa/batang pohon | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2873 | SP000545 | Bambu dengan lumpur/tanah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2874 | SP000546 | Batu dengan lumpur | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2875 | SP000547 | Bata tanah tanpa pelapis | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2876 | SP000548 | Kayu lapis (plywood) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2877 | SP000549 | Kardus | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2878 | SP000550 | Kayu bekas | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2879 | SP000551 | Anyaman Bambu | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2880 | SP000552 | Batu dengan kapur/semen | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2881 | SP000553 | Batako semen | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2882 | SP000554 | Bata tanah berlapis semen | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2883 | SP000555 | Papan kayu/sirap | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2884 | SP000556 | Kawat Plester | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2885 | SP000557 | GRC/Gypsum/Asbes | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2886 | SP000558 | Tanah/pasir/kotoran | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2887 | SP000559 | Papan kayu | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2888 | SP000560 | Anyaman daun kelapa/bambu | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2889 | SP000561 | Parket atau kayu yang dipoles | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2890 | SP000562 | Vinyl atau aspal lembaran | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2891 | SP000563 | Keramik atau marmer | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2892 | SP000564 | Ubin keramik | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2893 | SP000565 | Semen/Bata merah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2894 | SP000566 | Karpet | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2895 | SP000567 | Air ledeng - masuk ke dalam rumah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2896 | SP000568 | Air ledeng - ke halaman atau lahan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2897 | SP000569 | Air ledeng - ke rumah tetangga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2898 | SP000570 | Sumur bor atau pompa tangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2899 | SP000571 | Sumur gali - terlindung | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2900 | SP000572 | Sumur gali - tidak terlindung | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2901 | SP000573 | Mata air - terlindung | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2902 | SP000574 | Mata air - tidak terlindung | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2903 | SP000575 | Air hujan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2904 | SP000576 | Mobil tangki | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2905 | SP000577 | Gerobak air dengan tangki kecil | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2906 | SP000578 | Air permukaan (sungai/bendungan/danau/kolam/selokan/saluran irigasi) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2907 | SP000579 | Air kemasan botol | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2908 | SP000580 | Air isi ulang | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2909 | SP000581 | Dimasak/Didihkan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2910 | SP000582 | Tambahkan pemutih/klorin | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2911 | SP000583 | Saring dengan kain | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2912 | SP000584 | Gunakan saringan air (keramik/pasir/komposit, dll) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2913 | SP000585 | Disinfeksi dengan sinar matahari | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2914 | SP000586 | Diamkan hingga mengendap | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2915 | SP000587 | Milik pribadi dengan tangki septik | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2916 | SP000588 | Milik pribadi tanpa tangki septik | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2917 | SP000589 | Bersama/umum | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2918 | SP000590 | Sungai/aliran air/parit | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2919 | SP000591 | Pantai | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2920 | SP000592 | Kolam/telaga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2921 | SP000593 | Lubang tanah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2922 | SP000594 | Halaman/semak/hutan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2923 | SP000595 | Listrik PLN | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2924 | SP000596 | Listrik non PLN | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2925 | SP000597 | Petromak/aladin | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2926 | SP000598 | Pelita/sentir/obor | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2927 | SP000599 | Dalam rumah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2928 | SP000600 | Di bangunan terpisah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2929 | SP000601 | Di luar ruangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2930 | SP000602 | Listrik | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2931 | SP000603 | LPG | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2932 | SP000604 | Gas Alam (City Gas/CNG/LNG) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2933 | SP000605 | Biogas (Gas dari limbah organik) | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2934 | SP000606 | Minyak tanah | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2935 | SP000607 | Batu bara/lignit | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2936 | SP000608 | Arang | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2937 | SP000609 | Kayu bakar | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2938 | SP000610 | Pertanian, perburuan, dan kehutanan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2939 | SP000611 | Perikanan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2940 | SP000612 | Pertambangan dan penggalian | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2941 | SP000613 | Industri pengolahan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2942 | SP000614 | Litrik, gas, dan air | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2943 | SP000615 | Konstruksi | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2944 | SP000616 | Perdagangan besar dan eceran | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2945 | SP000617 | Penyediaan akomodasi & penyediaan makan dan minum | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2946 | SP000618 | Transportasi, pergudangan, dan komunikasi | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2947 | SP000619 | Perantara keuangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2948 | SP000620 | Real estate, usaha persewaan dan jasa perusahaan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2949 | SP000621 | Administrasi pemerintahan, pertahanan, dan jaminan sosial wajib | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2950 | SP000622 | Jasa pendidikan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2951 | SP000623 | Jasa kesehatan dan kegiatan sosial | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2952 | SP000624 | Jasa kemasyarakatan, sosial, budaya, dan perorangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2953 | SP000625 | Jasa perorangan yang melayanani rumah tangga | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2954 | SP000626 | Badan internasional dan badan ekstra internasional lainnya | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2955 | 18213006 | Electricity | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2956 | 360004001 | Radio | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2957 | 255712000 | Television | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2958 | 160941000 | Telephone in house | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2959 | 706692004 | Computer | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2960 | 21546008 | Refrigerator, device | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2961 | 261259003 | Fan | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2962 | 470667006 | Laundry washing machine | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2963 | 15000008 | Air-conditioner | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2964 | SP000627 | Jam tangan | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2965 | 1187059002 | Smartphone | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2966 | 90963000 | Animal drawn vehicle, device | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2967 | 49623006 | Powered watercraft, device | snomed | MMS - Survei Sosio Ekonomi | 1 |
+| 2968 | 276727009 | Null | snomed | MMS - Survei Sosio Ekonomi (6x) | 1 |
+| 2969 | SP000628 | 1 hingga 4 | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
+| 2970 | SP000629 | 5 hingga 9 | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
+| 2971 | SP000630 | 10+ | kemkes sp | MMS - Survei Sosio Ekonomi (5x) | 1 |
+| 2972 | SP000631 | 1 hingga 9 | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2973 | SP000632 | 10 hingga 29 | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2974 | SP000633 | 30+ | kemkes sp | MMS - Survei Sosio Ekonomi | 1 |
+| 2975 | SP000518 | Lupa nomor HP | kemkes sp | MMS - Survei Demografi (Listing Responden) | 1 |
+| 2976 | SP000508 | Call Centre | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2977 | SP000509 | Operator | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2978 | SP000502 | Alasan kehamilan selesai | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2979 | 237364002 | Stillbirth | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2980 | 57797005 | Induced termination of pregnancy | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2981 | 77386006 | Pregnancy | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC | 2 |
+| 2982 | 272058002 | Past pregnancy history of delivery procedure | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC (2x) | 2 |
+| 2983 | 726624001 | Past pregnancy history of previous delivery by vacuum extraction | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC (3x) | 2 |
+| 2984 | 161813007 | Past pregnancy history of previous forceps delivery | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC (3x) | 2 |
+| 2985 | 275568006 | Past pregnancy history of normal delivery | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 1 - ANC (2x) | 2 |
+| 2986 | 432678004 | Indication for procedure | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2987 | 249197004 | Postpartum condition of mother | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 2 - Luaran Kehamilan | 2 |
+| 2988 | 419620001 | Death | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2989 | PC000004 | KB Pasca Persalinan |  | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2990 | 445375000 | Does not use contraception | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan, Kobo Buku KIA 2 - Luaran Kehamilan | 2 |
+| 2991 | 81954-0 | Date of death [Date] | loinc | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (2x) | 1 |
+| 2992 | 81955-7 | Time of death [ClockTime] | loinc | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (2x) | 1 |
+| 2993 | GROUP-3 | Obstetric haemorrhage | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (3x) | 1 |
+| 2994 | O46 | Antepartum haemorrhage, not elsewhere classified | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2995 | O72 | Postpartum haemorrhage | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2996 | GROUP-4 | Pregnancy-related infection | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2997 | O85 | Puerperal sepsis | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2998 | Diagnose | ICD-10 | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 2999 | O66.9 | Obstructed labour, unspecified | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3000 | GROUP-2 | Hypertensive disorders in pregnancy, childbirth, and the puerperium | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan (2x) | 1 |
+| 3001 | O14.9 | Pre-eclampsia, unspecified | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3002 | O15 | Eclampsia | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3003 | O71.1 | Rupture of uterus during labour | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3004 | GROUP-1 | Pregnancy with abortive outcome | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3005 | O07.8 | Other and unspecified failed attempted abortion, with other and unspecified complications | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3006 | GROUP-7 | Non-obstetric complications | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3007 | O99.8 | Other specified diseases and conditions complicating pregnancy, childbirth and the puerperium | kemkes icd-10-mm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3008 | SP000511 | Belum Ada Akta Kelahiran | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3009 | SP000512 | Belum Melengkapi Kebutuhan Administrasi | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3010 | 278978003 | Well baby | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3011 | SP000513 | Segera menangis | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3012 | SP000514 | Menangis beberapa saat | kemkes sp | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3013 | 715041009 | Does not cry | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3014 | 95442007 | Peripheral cyanosis | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3015 | 95617006 | Neonatal cyanosis | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3016 | 255399007 | Congenital | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3017 | 68688001 | Curettage | snomed | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3018 | N9 | Low birth weight and prematurity | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3019 | N4 | Complications of intrapartum events | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3020 | A33 | Tetanus neonatorum | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3021 | G03.9 | Meningitis, unspecified | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3022 | P23 | Congenital pneumonia | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3023 | P36 | Bacterial sepsis of newborn | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3024 | Q89 | Other congenital malformations, not elsewhere classified | kemkes icd-10-pm | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3025 | 52480-1 | Anthropometric Measures | loinc | MMS - Konfirmasi Kelahiran dan Luaran Kehamilan | 1 |
+| 3026 | 243790003 | Infection screening | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3027 | SP000834 | Survei umum | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita, SIM RS Goetoeng PNC | 4 |
+| 3028 | SP000835 | Survei umum crosscheck | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita | 3 |
+| 3029 | SP000836 | Survei ibu hamil | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita | 3 |
+| 3030 | SP000837 | Survei ibu hamil crosscheck | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit), SKI - Kesehatan Bayi Balita | 3 |
+| 3031 | SP000838 | Ya, ≤ 2 minggu terakhir | kemkes sp | SKI - Sahabat Sehat Household Survey (5x) | 1 |
+| 3032 | SP000839 | Ya, > 2 minggu - 1 bulan | kemkes sp | SKI - Sahabat Sehat Household Survey (5x) | 1 |
+| 3033 | QRI000014 | Tidak | kemkes clinical-term | SKI - Sahabat Sehat Household Survey (7x) | 1 |
+| 3034 | SP000872 | Oralit | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3035 | SP000873 | Larutan Gula Garam (LGG) | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3036 | SP000874 | Probiotik | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3037 | SP000875 | Obat anti diare | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3038 | SP000876 | Antibiotik | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3039 | 788062371000119104 | Acute cough | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3040 | 82272006 | Common cold | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3041 | 267102003 | Sore throat | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3042 | SP000856 | Tidak Mengalami Gejala Apapun | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) | 2 |
+| 3043 | SP000877 | Pemeriksaan Antigen dan/atau PCR COVID 19 | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3044 | 1240581000000104 | Severe acute respiratory syndrome coronavirus 2 detected | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3045 | 1240591000000102 | Severe acute respiratory syndrome coronavirus 2 not detected | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3046 | SP000878 | Ya, kurang dari 1 bulan terakhir | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3047 | SP000879 | Ya, 1-12 bulan yang lalu | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3048 | 162467007 | Free of symptoms | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3049 | SP000880 | Usia <5 Tahun | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3050 | SP000881 | Usia ≥ 5 Tahun | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3051 | SP000882 | Ya, dalam 6 bulan terakhir | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3052 | SP000883 | Ya, lebih dari 6 bulan | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3053 | 167995008 | Sputum microscopy | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3054 | SP000864 | Pemeriksaan Dahak (Tes Cepat Molekuler) | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3055 | 399208008 | Plain X-ray of chest | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3056 | SP000884 | Jenis Obat Tuberkulosis Yang Diterima | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3057 | SP000885 | Kombinasi Dosis Tetap (KDT) | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3058 | SP000886 | Kombipak/ Lepasan | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3059 | 59108006 | Injection | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3060 | SP000887 | Konsumsi Obat Antibiotik Selain OAT | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3061 | SP000888 | Jenis Obat Antibiotik Selain OAT | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3062 | 394778007 | Client's or patient's home | snomed | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) | 2 |
+| 3063 | 276052003 | Public facilities | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3064 | 50811001 | Routine | snomed | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) | 2 |
+| 3065 | SP000871 | Tidak Rutin | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3066 | SP000852 | Merasa Sudah Sehat | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) (2x) | 2 |
+| 3067 | SP000853 | Obat Tidak Tersedia di Fasilitas Pelayanan Kesehatan | kemkes sp | SKI - Sahabat Sehat Household Survey (2x), SKI - Individu Bagian B (Penyakit) (2x) | 2 |
+| 3068 | 182897004 | Drug declined by patient - side effects | snomed | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) (2x) | 2 |
+| 3069 | SP000854 | Memilih Minum Obat Tradisional | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) (2x) | 2 |
+| 3070 | SP000855 | Bosan/ Malas/ Sering Lupa | kemkes sp | SKI - Sahabat Sehat Household Survey, SKI - Individu Bagian B (Penyakit) (2x) | 2 |
+| 3071 | SP000869 | Akses ke Fasilitas Pelayanan Kesehatan Jauh | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3072 | SP000870 | Tidak Memiliki BPJS/ Biaya Perawatan | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3073 | 448765001 | Unintentional weight loss | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3074 | 42984000 | Night sweats | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3075 | SP000867 | Merasa Tidak Gejala/ Sakit | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3076 | SP000868 | Tidak Diberikan Obat Oleh Nakes | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3077 | 267096005 | Frontal headache | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3078 | 86260003 | Pain around eye | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3079 | 279069000 | Musculoskeletal pain | snomed | SKI - Sahabat Sehat Household Survey | 1 |
+| 3080 | 16331000 | Heartburn | snomed | SKI - Sahabat Sehat Household Survey, Kobo Buku KIA 1 - ANC (2x) | 2 |
+| 3081 | SP000866 | Mual/ Muntah/ Tidak Nafsu Makan | kemkes sp | SKI - Sahabat Sehat Household Survey | 1 |
+| 3082 | 13791008 | Asthenia | snomed | SKI - Sahabat Sehat Household Survey, Kobo Buku KIA 3 - PNC | 2 |
+| 3083 | 312851005 | Screening for disorder | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3084 | 472970003 | History of diabetes mellitus type 1 | snomed | SKI - Individu Bagian B (Penyakit), Kobo Buku KIA 1 - ANC | 2 |
+| 3085 | 472969004 | History of diabetes mellitus type 2 | snomed | SKI - Individu Bagian B (Penyakit), Kobo Buku KIA 1 - ANC | 2 |
+| 3086 | 472971004 | History of gestational diabetes mellitus | snomed | SKI - Individu Bagian B (Penyakit), Kobo Buku KIA 1 - ANC (2x) | 2 |
+| 3087 | SP000849 | Selalu rutin sesuai waktu yang ditentukan | kemkes sp | SKI - Individu Bagian B (Penyakit) (2x) | 1 |
+| 3088 | SP000850 | Rutin, namun terlambat/bolos sekali atau dua kali | kemkes sp | SKI - Individu Bagian B (Penyakit) (2x) | 1 |
+| 3089 | SP000851 | Jarang | kemkes sp | SKI - Individu Bagian B (Penyakit) (2x) | 1 |
+| 3090 | 410175003 | Dietary regime management | snomed | SKI - Individu Bagian B (Penyakit), SIM RS Goetoeng ANC | 2 |
+| 3091 | 256235009 | Exercise | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3092 | 414392008 | Herbal therapy | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3093 | 249472009 | Always hungry | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3094 | 28442001 | Polyuria | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3095 | 309257005 | Excessive weight loss | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3096 | 271061004 | Random blood glucose measurement | snomed | SKI - Individu Bagian B (Penyakit), SIM RS Goetoeng ANC (2x) | 2 |
+| 3097 | 271062006 | Fasting blood glucose measurement | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3098 | 88856000 | Glucose measurement, 2 hour post prandial | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3099 | 43396009 | Hemoglobin A1c measurement | snomed | SKI - Individu Bagian B (Penyakit), SIM RS Goetoeng ANC | 2 |
+| 3100 | 89185003 | Monthly | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3101 | 3015006 | Trimonthly | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3102 | 396149002 | Every six months | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3103 | SP000857 | Hanya Sekali di Awal | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3104 | SP000858 | Tidak Pernah Sama Sekali | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3105 | SP000859 | Posyandu/ Posbindu | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3106 | SP000862 | Ya, Teratur | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3107 | SP000863 | Ya Tidak Teratur | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3108 | 715036001 | Does not take medication | snomed | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3109 | SP000860 | Obat Hipertensi Hanya Diminum Saat Kehamilan/ Pasca Persalinan | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3110 | SP000865 | Tidak Melakukan Pemeriksaan Ulang | kemkes sp | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3111 | 302497006.0 | Hemodialysis | icd-9-cm | SKI - Individu Bagian B (Penyakit) | 1 |
+| 3112 | 365470003 | Finding of family details and household composition | snomed | SIGA Rekap Keluarga | 1 |
+| 3113 | 54136-7 | Relationship to patient Family member | loinc | SIGA Rekap Keluarga | 1 |
+| 3114 | SP001157 | Kepala Keluarga | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3115 | WIFE | wife | http://terminology.hl7.org/CodeSystem/v3-RoleCode | SIGA Rekap Keluarga | 1 |
+| 3116 | CHILD | child | http://terminology.hl7.org/CodeSystem/v3-RoleCode | SIGA Rekap Keluarga | 1 |
+| 3117 | 780823005 | Number of dependant children | snomed | SIGA Rekap Keluarga | 1 |
+| 3118 | SP001158 | Pasangan Usia Subur | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3119 | LA14551-8 | Rhythm/natural family planning | loinc | SIGA Rekap Keluarga | 1 |
+| 3120 | LA137-2 | None | loinc | SIGA Rekap Keluarga | 1 |
+| 3121 | SP001175 | Jalur Pelayanan KB | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3122 | LA27199-1 | Public sector | loinc | SIGA Rekap Keluarga | 1 |
+| 3123 | LA27200-7 | Private sector | loinc | SIGA Rekap Keluarga | 1 |
+| 3124 | 762636008 | Duration | snomed | SIGA Rekap Keluarga | 1 |
+| 3125 | 86650-9 | Reason for no birth control use - Reported --at intake | loinc | SIGA Rekap Keluarga | 1 |
+| 3126 | SP001159 | Ingin Anak Segera | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3127 | SP001160 | Ingin Anak Kemudian | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3128 | SP001161 | Tidak Ingin Anak Lagi | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3129 | SP001162 | Kelompok kegiatan Bina Keluarga Balita (BKB) | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3130 | C126586 | Eligible | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | SIGA Rekap Keluarga (3x) | 1 |
+| 3131 | C203479 | Enrolled | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | SIGA Rekap Keluarga (4x) | 1 |
+| 3132 | SP001163 | Kelompok kegiatan Bina Keluarga Remaja (BKR) | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3133 | SP001164 | Kelompok kegiatan Bina Keluarga Lansia (BKL) | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3134 | SP001165 | Kelompok kegiatan Usaha Peningkatan Pendapatan Keluarga Akseptor (UPPKA) | kemkes sp | SIGA Rekap Keluarga | 1 |
+| 3135 | Z30.9 | Contraceptive management, unspecified | icd-10 | SIGA Pelayanan KB | 1 |
+| 3136 | status-peserta-kb | Status peserta KB | https://fhir.kemkes.go.id/id/siga | SIGA Pelayanan KB | 1 |
+| 3137 | SP001166 | Peserta KB Baru | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3138 | SP001167 | Peserta KB Ganti Cara | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3139 | SP001168 | Peserta KB Ulangan | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3140 | SP001169 | Komplikasi Berat/Kegagalan/Pencabutan | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3141 | 17369002 | Miscarriage | snomed | SIGA Pelayanan KB | 1 |
+| 3142 | 86651-7 | Birth control method at exit Reported --at exit | loinc | SIGA Pelayanan KB, Kobo Buku KIA 3 - PNC | 2 |
+| 3143 | 128538000 | Removal of device | snomed | SIGA Pelayanan KB | 1 |
+| 3144 | SP001170 | Suntikan 1 Bulanan | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3145 | SP001171 | Suntikan 3 Bulanan Kombinasi | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3146 | SP001172 | Suntikan 3 Bulanan Progestin | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3147 | LA27908-5 | Combined oral contraceptive pills | loinc | SIGA Pelayanan KB | 1 |
+| 3148 | LA27909-3 | Progestin only contraceptive pills | loinc | SIGA Pelayanan KB | 1 |
+| 3149 | 438455008 | Implantation of etonogestrel implant | snomed | SIGA Pelayanan KB | 1 |
+| 3150 | 428516004 | Implantation of progestogen implant | snomed | SIGA Pelayanan KB | 1 |
+| 3151 | SP001173 | IUD Post Partum | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3152 | 1279829008 | Disorder due to contraceptive use | snomed | SIGA Pelayanan KB | 1 |
+| 3153 | 102955006 | Contraception failure | snomed | SIGA Pelayanan KB | 1 |
+| 3154 | SP001174 | Asuransi lainnya | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3155 | SP001176 | Sumber Alokon | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3156 | SP001177 | APBN | kemkes sp | SIGA Pelayanan KB | 1 |
+| 3157 | SP000042 | APBD | kemkes sp | SIGA Pelayanan KB, SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 8 |
+| 3158 | LA6369-8 | Self-pay | loinc | SIGA Pelayanan KB | 1 |
+| 3159 | 385984007 | Growth and development treatments and procedures | snomed | SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi Balita ASI Eksklusif, SiGizi Balita MPASI, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Survey | 15 |
+| 3160 | SP000018 | Baru Pertama Kali Ditimbang | kemkes sp | SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau (2x), SiGizi PMT 2025 BB Tidak Naik - Riwayat (2x), SiGizi PMT 2025 BB Kurang - Pantau (4x), SiGizi PMT 2025 BB Kurang - Riwayat (2x), SiGizi PMT 2025 Gizi Kurang - Pantau (8x), SiGizi PMT 2025 Gizi Kurang - Riwayat (2x) | 10 |
+| 3161 | SP000019 | Tidak Ditimbang Bulan Lalu | kemkes sp | SiGizi Balita BNBA, SiGizi Balita Vitamin A, SiGizi Balita Mendapat PMT 2024, SiGizi Balita Pemantauan PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau (2x), SiGizi PMT 2025 BB Tidak Naik - Riwayat (2x), SiGizi PMT 2025 BB Kurang - Pantau (4x), SiGizi PMT 2025 BB Kurang - Riwayat (2x), SiGizi PMT 2025 Gizi Kurang - Pantau (8x), SiGizi PMT 2025 Gizi Kurang - Riwayat (2x) | 10 |
+| 3162 | SP000017 | Outlier | kemkes sp | SiGizi Balita BNBA (3x), SiGizi Balita Vitamin A (3x), SiGizi Balita Mendapat PMT 2024 (3x), SiGizi PMT 2025 BB Tidak Naik - Riwayat (6x), SiGizi PMT 2025 BB Kurang - Riwayat (6x), SiGizi PMT 2025 Gizi Kurang - Riwayat (6x) | 6 |
+| 3163 | 92000809 | Retinol Palmitate 200.000 IU Kapsul Lunak | kfa | SiGizi Balita BNBA | 1 |
+| 3164 | 93018284 | Retinol Palmitate 200.000 IU Kapsul Lunak (Umum) | kfa | SiGizi Balita BNBA (2x), SiGizi Balita Vitamin A | 2 |
+| 3165 | 92000354 | Retinol Palmitate 100.000 IU Kapsul Lunak | kfa | SiGizi Balita BNBA | 1 |
+| 3166 | SP000022 | KPSP | kemkes sp | SiGizi Balita BNBA, SiGizi Balita Vitamin A | 2 |
+| 3167 | FO000001 | MT Lokal | kemkes clinical-term | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 3168 | FO000002 | MT Pabrikan | kemkes clinical-term | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 3169 | SP000037 | Pemberian MT ke- | kemkes sp | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 3170 | SP000038 | Tahun Produksi MT | kemkes sp | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 3171 | SP000039 | Jumlah Pemberian MT | kemkes sp | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 3172 | SP000040 | Alasan Pemberian MT | kemkes sp | SiGizi Balita Mendapat PMT 2024 | 1 |
+| 3173 | SP000041 | Sumber Anggaran PMT | kemkes sp | SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 7 |
+| 3174 | SP000159 | Mitra | kemkes sp | SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 7 |
+| 3175 | SP000158 | DAK (Dana Alokasi Khusus) | kemkes sp | SiGizi Balita Mendapat PMT 2024, SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 7 |
+| 3176 | SP000043 | Pemantauan PMT ke- | kemkes sp | SiGizi Balita Pemantauan PMT 2024 | 1 |
+| 3177 | SP000044 | Tanggal Pemantauan PMT Awal | kemkes sp | SiGizi Balita Pemantauan PMT 2024 | 1 |
+| 3178 | SP000045 | Tanggal Pemantauan PMT Akhir | kemkes sp | SiGizi Balita Pemantauan PMT 2024 | 1 |
+| 3179 | SP000030 | Belum Diukur | kemkes sp | SiGizi Balita ASI Eksklusif (7x) | 1 |
+| 3180 | SP000031 | Tidak Direcall | kemkes sp | SiGizi Balita ASI Eksklusif (7x) | 1 |
+| 3181 | SP000025 | Monitoring ASI Eksklusif Bulan 1 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
+| 3182 | SP000026 | Monitoring ASI Eksklusif Bulan 2 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
+| 3183 | SP000027 | Monitoring ASI Eksklusif Bulan 3 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
+| 3184 | SP000028 | Monitoring ASI Eksklusif Bulan 4 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
+| 3185 | SP000032 | Monitoring ASI Eksklusif Bulan 5 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
+| 3186 | SP000033 | Monitoring ASI Eksklusif Bulan 6 | kemkes sp | SiGizi Balita ASI Eksklusif | 1 |
+| 3187 | OI000007 | Berat Badan Sangat Kurang |  | SiGizi Balita MPASI | 1 |
+| 3188 | SP000034 | Jenis MPASI | kemkes sp | SiGizi Balita MPASI | 1 |
+| 3189 | 23182003 | Cereal | snomed | SiGizi Balita MPASI | 1 |
+| 3190 | SP000035 | Kualitas MPASI | kemkes sp | SiGizi Balita MPASI | 1 |
+| 3191 | SP000491 | Mitra Pemberi MT | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 3192 | SP000483 | Benih Baik | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 3193 | SP000484 | Astra | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 3194 | SP000485 | Kadin | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 3195 | SP000486 | APINDO | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 3196 | SP000487 | Seruni | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 3197 | SP000488 | Mitra Lain | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 3198 | SP000489 | Status Pemantauan Pemberian Makanan Tambahan | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Pantau | 3 |
+| 3199 | SP000490 | Siklus Pemberian Makanan Tambahan | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Pantau, SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Pantau, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Pantau, SiGizi PMT 2025 Gizi Kurang - Riwayat | 6 |
+| 3200 | SP000492 | Jumlah Pemantauan PMT | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Riwayat, SiGizi PMT 2025 BB Kurang - Riwayat, SiGizi PMT 2025 Gizi Kurang - Riwayat | 3 |
+| 3201 | 131 | Posyandu | organization-type | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey, SISMAL Regmal 1, Kobo Neonatus Outcome v2 | 5 |
+| 3202 | SP000495 | Kelas Ibu Hamil | kemkes sp | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
+| 3203 | QRI000016 | Ya, setiap hari | kemkes clinical-term | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
+| 3204 | QRI000015 | Ya, tidak setiap hari | kemkes clinical-term | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
+| 3205 | 248134002 | Aversion to food or drink | snomed | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
+| 3206 | 261015003 | Full | snomed | SiGizi PMT 2025 BB Tidak Naik - Survey, SiGizi PMT 2025 BB Kurang - Survey, SiGizi PMT 2025 Gizi Kurang - Survey | 3 |
+| 3207 | SP000725 | Abortus | kemkes sp | SiGizi Ibu Nifas | 1 |
+| 3208 | 69.51 | Aspiration curettage of uterus for termination of pregnancy | icd-9-cm | SiGizi Ibu Nifas | 1 |
+| 3209 | SP000683 | Tatalaksana Tindakan | kemkes sp | SiGizi Ibu Nifas, SIM RS Panti Nugroho PNC, SIM RS Siaga Medika PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS PKU ANC | 15 |
+| 3210 | SP000651 | Sumber Pembiayaan Pelayanan Kesehatan | kemkes sp | SiGizi Kohort Ibu | 1 |
+| 3211 | 73.59 | Other manually assisted delivery |  | SiGizi Kohort Ibu | 1 |
+| 3212 | 72.7 | Vacuum extraction |  | SiGizi Kohort Ibu | 1 |
+| 3213 | 72 | Low forceps delivery |  | SiGizi Kohort Ibu | 1 |
+| 3214 | 74.1 | Classical cesarean section |  | SiGizi Kohort Ibu | 1 |
+| 3215 | 109894007 | Retained placenta | snomed | SiGizi Kohort Ibu | 1 |
+| 3216 | 768827000 | Nutritionist | snomed | SIM RS Tripat ANC, SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Tripat PNC | 3 |
+| 3217 | 63750008 | Oblique lie | snomed | SIM RS Tripat ANC, SIM RS Ummu Hani ANC, SIM RS MPH ANC | 3 |
+| 3218 | 71388002 | Procedure | snomed | SIM RS Tripat ANC, SIM RS Tripat PNC | 2 |
+| 3219 | 82296001 | Pediatrician | snomed | SIM RS Tripat BBL (sheet 'INC BBL') (2x), SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 7 |
+| 3220 | 302083008 | Finding of Apgar score | snomed | SIM RS Tripat BBL (sheet 'INC BBL') | 1 |
+| 3221 | 276654001 | Congenital malformation | snomed | SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS MPH BBL, SIM RS Siaga Medika BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus, Kobo Buku KIA 2 - Luaran Kehamilan, Kobo Neonatus Outcome v2 (3x) | 12 |
+| 3222 | 386412000 | Resuscitation of neonate | snomed | SIM RS Tripat BBL (sheet 'INC BBL'), SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 9 |
+| 3223 | 36682004 | Physiotherapist | snomed | SIM RS Tripat PNC | 1 |
+| 3224 | 161809000 | Past pregnancy history of postpartum hemorrhage | snomed | SIM RS Narmada INC, Kobo Buku KIA 1 - ANC (2x) | 2 |
+| 3225 | 243826008 | Antenatal care status | snomed | SIM RS Narmada INC | 1 |
+| 3226 | 17854005 | Regular | snomed | SIM RS Narmada INC | 1 |
+| 3227 | 49608001 | Irregular | snomed | SIM RS Narmada INC | 1 |
+| 3228 | 10741751000119100 | Anemia in mother complicating childbirth | snomed | SIM RS Narmada INC | 1 |
+| 3229 | 59566000 | Oligohydramnios | snomed | SIM RS Narmada INC | 1 |
+| 3230 | 53443007 | Prolonged labor | snomed | SIM RS Narmada INC | 1 |
+| 3231 | 1365934004 | Failed attempted induction of labor | snomed | SIM RS Narmada INC | 1 |
+| 3232 | 130955003 | Fetal distress | snomed | SIM RS Narmada INC, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
+| 3233 | 199747008 | Obstructed labor due to fetal malposition | snomed | SIM RS Narmada INC | 1 |
+| 3234 | 199397009 | Cephalopelvic disproportion | snomed | SIM RS Narmada INC | 1 |
+| 3235 | 371380006 | Amniotic fluid leaking | snomed | SIM RS Narmada INC, Kobo Buku KIA 1 - ANC | 2 |
+| 3236 | 433068007 | Aneurysm of thoracic aorta | snomed | SIM RS Narmada INC | 1 |
+| 3237 | 38206000 | Exceptionally large at birth | snomed | SIM RS Narmada INC, Kobo Buku KIA 1 - ANC | 2 |
+| 3238 | 740597009 | Umbilical cord complication during labor and delivery | snomed | SIM RS Narmada INC | 1 |
+| 3239 | 420209000 | History of contraceptive usage | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3240 | 161772002 | History of oral contraceptive usage | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3241 | 473093002 | History of use of depot contraception | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3242 | 161773007 | History of intrauterine contraceptive device usage | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3243 | 267020005 | History of tubal ligation | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3244 | 473387004 | Never used contraception | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3245 | SP000644 | Komplikasi KB Sebelumnya | kemkes sp | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3246 | SP000645 | Alasan Berhenti KB | kemkes sp | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3247 | 56728002 | Chronic cervicitis | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3248 | 129103003 | Endometriosis | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3249 | 6738008 | Female infertility | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3250 | 371973000 | Malignant neoplasm of uterus | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3251 | 1156875002 | Myoma | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3252 | 8098009 | Sexually transmitted infectious disease | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3253 | 65576009 | Polyp of cervix | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3254 | 267011001 | Gynecological history | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3255 | 300202002 | Response to voice | snomed | SIM RS Narmada INC | 1 |
+| 3256 | 450847001 | Response to pain | snomed | SIM RS Narmada INC | 1 |
+| 3257 | LA6115-5 | 4.0 | loinc | SIM RS Narmada INC, Kobo Modul INC, Kobo Modul PNC | 3 |
+| 3258 | 9269-2 | Glasgow coma score total | loinc | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3259 | 289719005 | Strong uterine contractions | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3260 | 289716003 | Moderate uterine contractions | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3261 | 289715004 | Mild uterine contractions | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3262 | 248910006 | Uterine cervix finding | loinc | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3263 | 32750006 | Inspection | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3264 | 424679001 | pH measurement, vaginal fluid | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3265 | 387672006 | Cardiotochogram | snomed | SIM RS Narmada INC, SIM RS Narmada KIA, SIM RS Goetoeng ANC | 3 |
+| 3266 | 251666009 | Cardiotochogram finding | snomed | SIM RS Narmada INC, SIM RS Narmada KIA | 2 |
+| 3267 | born | Born in hospital | http://terminology.hl7.org/CodeSystem/admit-source | SIM RS Narmada INC | 1 |
+| 3268 | 169876006 | Birth head circumference | snomed | SIM RS Narmada INC | 1 |
+| 3269 | 3941000175104 | Birth abdominal circumference | snomed | SIM RS Narmada INC | 1 |
+| 3270 | 3931000175105 | Birth chest circumference | snomed | SIM RS Narmada INC | 1 |
+| 3271 | 9272-6 | 1 minute Apgar Score | loinc | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
+| 3272 | 57284007 | Severe birth asphyxia | snomed | SIM RS Narmada INC (3x), SIM RS Panti Nugroho BBL (3x), SIM RS At tin BBL (3x), SIM RS Nirmala BBL (3x), SIM RS PKU BBL (3x) | 5 |
+| 3273 | 77362009 | Mild to moderate birth asphyxia | snomed | SIM RS Narmada INC (3x), SIM RS Panti Nugroho BBL (3x), SIM RS At tin BBL (3x), SIM RS Nirmala BBL (3x), SIM RS PKU BBL (3x) | 5 |
+| 3274 | 275307002 | Apgar normal | snomed | SIM RS Narmada INC (3x), SIM RS Panti Nugroho BBL (3x), SIM RS At tin BBL (3x), SIM RS Nirmala BBL (3x), SIM RS PKU BBL (3x) | 5 |
+| 3275 | 32406-1 | 1 minute Apgar Color | loinc | SIM RS Narmada INC | 1 |
+| 3276 | 32407-9 | 1 minute Apgar Heart rate | loinc | SIM RS Narmada INC | 1 |
+| 3277 | LA6716-0 | No heart rate | loinc | SIM RS Narmada INC (3x) | 1 |
+| 3278 | LA6717-8 | Fewer than 100 beats per minute | loinc | SIM RS Narmada INC (3x) | 1 |
+| 3279 | LA6718-6 | At least 100 beats per minute | loinc | SIM RS Narmada INC (3x) | 1 |
+| 3280 | 32409-5 | 1 minute Apgar Reflex irritability | loinc | SIM RS Narmada INC | 1 |
+| 3281 | LA6719-4 | No response to airways being suctioned | loinc | SIM RS Narmada INC (3x) | 1 |
+| 3282 | LA6720-2 | Grimace during suctioning | loinc | SIM RS Narmada INC (3x) | 1 |
+| 3283 | LA6721-0 | Grimace and pulling away, cough, or sneeze during suctioning | loinc | SIM RS Narmada INC (3x) | 1 |
+| 3284 | 32408-7 | 1 minute Apgar Muscle tone | loinc | SIM RS Narmada INC | 1 |
+| 3285 | LA6713-7 | Limp; no movement | loinc | SIM RS Narmada INC (3x) | 1 |
+| 3286 | LA6714-5 | Some flexion of arms and legs | loinc | SIM RS Narmada INC (3x) | 1 |
+| 3287 | LA6715-2 | Active motion | loinc | SIM RS Narmada INC (3x) | 1 |
+| 3288 | 32410-3 | 1 minute Apgar Respiratory effort | loinc | SIM RS Narmada INC | 1 |
+| 3289 | 9274-2 | 5 minute Apgar Score | loinc | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL (2x), SIM RS Nirmala BBL (2x), SIM RS PKU BBL (2x) | 6 |
+| 3290 | 32411-1 | 5 minute Apgar Color | loinc | SIM RS Narmada INC | 1 |
+| 3291 | 32412-9 | 5 minute Apgar Heart rate | loinc | SIM RS Narmada INC | 1 |
+| 3292 | 32414-5 | 5 minute Apgar Reflex irritability | loinc | SIM RS Narmada INC | 1 |
+| 3293 | 32413-7 | 5 minute Apgar Muscle tone | loinc | SIM RS Narmada INC | 1 |
+| 3294 | 32415-2 | 5 minute Apgar Respiratory effort | loinc | SIM RS Narmada INC | 1 |
+| 3295 | 9271-8 | 10 minute Apgar Score | loinc | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 5 |
+| 3296 | 32401-2 | 10 minute Apgar Color | loinc | SIM RS Narmada INC | 1 |
+| 3297 | 32402-0 | 10 minute Apgar Heart rate | loinc | SIM RS Narmada INC | 1 |
+| 3298 | 32404-6 | 10 minute Apgar Reflex irritability | loinc | SIM RS Narmada INC | 1 |
+| 3299 | 32403-8 | 10 minute Apgar Muscle tone | loinc | SIM RS Narmada INC | 1 |
+| 3300 | 32405-3 | 10 minute Apgar Respiratory effort | loinc | SIM RS Narmada INC | 1 |
+| 3301 | 30 | hepatitis B immune globulin | http://hl7.org/fhir/sid/cvx | SIM RS Narmada INC, SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 7 |
+| 3302 | 249278006 | Ability to pass urine | snomed | SIM RS Narmada INC | 1 |
+| 3303 | 276397000 | Has passed meconium | snomed | SIM RS Narmada INC | 1 |
+| 3304 | 1255917009 | Maternal perinatal care | snomed | SIM RS Narmada KIA | 1 |
+| 3305 | 243787009 | Antenatal screening | loinc | SIM RS Narmada KIA, SIM RS MPH ANC, Kobo Buku KIA 1 - ANC | 3 |
+| 3306 | 12763006 | Blood pressure below reference range (finding) | snomed | SIM RS Panti Nugroho ANC | 1 |
+| 3307 | 430701006 | Resuscitation using intravenous fluid | snomed | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 7 |
+| 3308 | SP000156 | Pemberian Obat Uterotonik | kemkes sp | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 7 |
+| 3309 | 236998006 | Bimanual uterine massage | snomed | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 7 |
+| 3310 | 360362007 | Suture of laceration of perineum | snomed | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Goetoeng ANC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 8 |
+| 3311 | 28233006 | Manual removal of retained placenta | snomed | SIM RS Panti Nugroho INC, SIM RS Siaga Medika INC, SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Modul INC | 7 |
+| 3312 | SP000684 | Tatalaksana Obat | kemkes sp | SIM RS Panti Nugroho PNC, SIM RS PKU INC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu INC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin INC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala INC, SIM RS Nirmala PNC, SIM RS PKU ANC | 13 |
+| 3313 | 267064002 | Retention of urine | snomed | SIM RS Panti Nugroho PNC, SIM RS Ummu Hani PNC, SIM RS MPH PNC, SIM RS Siaga Medika PNC, SIM RS PKU PNC, SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 9 |
+| 3314 | 395264002 | Product containing tenofovir | snomed | SIM RS Panti Nugroho PNC, SIM RS PKU PNC, SIM RS Harapan Ibu ANC, SIM RS Harapan Ibu PNC, SIM RS At tin ANC, SIM RS At tin PNC, SIM RS Nirmala ANC, SIM RS Nirmala PNC, SIM RS PKU ANC | 9 |
+| 3315 | 80281008 | Cleft lip | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3316 | 35045004 | Microtia | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3317 | 22006008 | Hypertelorism | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3318 | 367506006 | Polydactyly | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3319 | 52781008 | Congenital hip dysplasia | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3320 | 1156475005 | Congenital talipes equinovarus | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3321 | 253098009 | Neural tube defect | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3322 | 118928003 | Disorder of abdominal wall | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3323 | 42030000 | Disorder of the genitourinary system | snomed | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3324 | PC000003 | Manajemen Terpadu Bayi Muda (MTBM) | kemkes clinical-term" | SIM RS Panti Nugroho BBL, SIM RS Ummu Hani BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL, Kobo Modul Neonatus | 7 |
+| 3325 | E14 | Unspecified diabetes mellitus | icd-10 | SIM RS Panti Nugroho Diabetes Melitus, SIM RS MPH Diabetes Melitus, SIM RS Goetoeng Diabetes Melitus | 3 |
+| 3326 | 69280009 | Specialized physician | snomed | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus (2x), SIM RS MPH Hipertensi, SIM RS MPH Hepatitis (2x), SIM RS Ummu Hani Hepatitis (2x), SIM RS PKU Hepatitis (2x), SIM RS Siaga Medika Hepatitis (2x) | 8 |
+| 3327 | 59058001 | General physician | snomed | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi | 4 |
+| 3328 | SP000925 | Rujukan dari Klinik | kemkes sp | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi | 4 |
+| 3329 | I10 | Essential (primary) hypertension | icd-10 | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Hipertensi, SIM RS Goetoeng Hipertensi | 3 |
+| 3330 | 8480-6 | Systolic blood pressure | snomed | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS Goetoeng Hipertensi | 4 |
+| 3331 | TK000028 | Diagnostic procedure | kemkes | SIM RS Panti Nugroho Hipertensi, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 7 |
+| 3332 | 277132007 | Therapeutic procedure | snomed | SIM RS Panti Nugroho Hipertensi, SIM RS Panti Nugroho Stroke, SIM RS MPH Diabetes Melitus, SIM RS MPH Hipertensi, SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 8 |
+| 3333 | I64 | Stroke, not specified as haemorrhage or infarction | icd-10 | SIM RS Panti Nugroho Stroke | 1 |
+| 3334 | 80051000119107 | Stroke care management | snomed | SIM RS Panti Nugroho Stroke | 1 |
+| 3335 | 736251000 | Stroke care plan | snomed | SIM RS Panti Nugroho Stroke | 1 |
+| 3336 | 609496007 | Complication occurring during pregnancy | snomed | SIM RS Ummu Hani ANC (2x), SIM RS MPH ANC (2x), SIM RS Harapan Ibu ANC (2x), SIM RS At tin ANC (2x), SIM RS Nirmala ANC (2x), SIM RS PKU ANC (2x) | 6 |
+| 3337 | 49052-4 | Gestational age in days | loinc | SIM RS Ummu Hani ANC, SIM RS MPH ANC, SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC | 6 |
+| 3338 | 56542007 | Medical record administrator | snomed | SIM RS Ummu Hani INC, SIM RS Ummu Hani PNC, SIM RS MPH ANC, SIM RS MPH INC, SIM RS MPH PNC | 5 |
+| 3339 | 20564-1 | Oxygen saturation in Blood | loinc | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Modul Neonatus | 3 |
+| 3340 | 408989004 | Newborn care management | snomed | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Buku KIA 3 - PNC (2x) | 3 |
+| 3341 | 787859002 | Vaccine product | snomed | SIM RS MPH BBL, SIM RS Siaga Medika BBL, Kobo Buku KIA 4 - Cadre (2x), Kobo Buku KIA 5 - Vaksinatorku (4x) | 4 |
+| 3342 | 113076002 | Glucose tolerance test | snomed | SIM RS MPH Diabetes Melitus (3x), Kobo Buku KIA 1 - ANC | 2 |
+| 3343 | 736284000 | Diabetes clinical management plan | snomed | SIM RS MPH Diabetes Melitus | 1 |
+| 3344 | 29463-7 | Body weight |  | SIM RS Siaga Medika ANC | 1 |
+| 3345 | ANC.B8.DE3 | Current weight |  | SIM RS Siaga Medika ANC | 1 |
+| 3346 | ANC.SS.DE38 | Denyut Jantung Janin (DJJ) USG |  | SIM RS Siaga Medika ANC | 1 |
+| 3347 | 68961-2 |  |  | SIM RS Siaga Medika ANC | 1 |
+| 3348 | 438791000124102 | Vitamin C supplement therapy | snomed | SIM RS Siaga Medika ANC | 1 |
+| 3349 | SP000685 | Rujukan dari Bidan Praktik Mandiri (BPM) | kemkes sp | SIM RS Siaga Medika INC | 1 |
+| 3350 | SP000686 | Faktor Risiko Persalinan | kemkes sp | SIM RS Siaga Medika INC | 1 |
+| 3351 | SP000687 | Tidak Ada Faktor Risiko Persalinan | kemkes sp | SIM RS Siaga Medika INC | 1 |
+| 3352 | SP000688 | Ada Faktor Risiko Persalinan | kemkes sp | SIM RS Siaga Medika INC | 1 |
+| 3353 | 72.0 | Low forceps delivery | icd-9-cm | SIM RS Siaga Medika INC, Kobo Modul INC | 2 |
+| 3354 | 10756061000119109 | Pain during postpartum period due to and following cesarean section | snomed | SIM RS PKU INC, SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC | 4 |
+| 3355 | 737481003 | Inpatient care management | snomed | SIM RS Goetoeng ANC, Kobo Buku KIA 1 - ANC | 2 |
+| 3356 | SP000821 | Konsultasi Medis | kemkes sp | SIM RS Goetoeng ANC (3x) | 1 |
+| 3357 | 86228006 | Uric acid measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3358 | 70901006 | Creatinine measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3359 | 27171005 | Urinalysis | snomed | SIM RS Goetoeng ANC (2x), Kobo Buku KIA 1 - ANC | 2 |
+| 3360 | 105010007 | Urea measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3361 | 396550006 | Blood test | snomed | SIM RS Goetoeng ANC | 1 |
+| 3362 | 45896001 | Aspartate aminotransferase measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3363 | 165566005 | Whole blood clotting time procedure | snomed | SIM RS Goetoeng ANC | 1 |
+| 3364 | 40675008 | Serologic test for syphilis | snomed | SIM RS Goetoeng ANC | 1 |
+| 3365 | 269826008 | ABO blood grouping | snomed | SIM RS Goetoeng ANC (2x) | 1 |
+| 3366 | 104176001 | HIV antibody test | snomed | SIM RS Goetoeng ANC | 1 |
+| 3367 | 72406003 | Bleeding time | snomed | SIM RS Goetoeng ANC | 1 |
+| 3368 | 47758006 | Hepatitis B surface antigen measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3369 | 14740000 | Triglycerides measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3370 | 22644003 | Low density lipoprotein measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3371 | 17888004 | High density lipoprotein measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3372 | 121868005 | Total cholesterol measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3373 | 410136007 | Nursing coordination management | snomed | SIM RS Goetoeng ANC (2x) | 1 |
+| 3374 | SP000824 | Tindakan Non Operatif Non Medis | kemkes sp | SIM RS Goetoeng ANC (2x) | 1 |
+| 3375 | 182810003 | Intensive care monitoring | snomed | SIM RS Goetoeng ANC (2x) | 1 |
+| 3376 | 424029000 | Personal hygiene case management | snomed | SIM RS Goetoeng ANC (3x) | 1 |
+| 3377 | 410188000 | Taking patient vital signs assessment | snomed | SIM RS Goetoeng ANC (2x) | 1 |
+| 3378 | 237433000 | Breast care procedure | snomed | SIM RS Goetoeng ANC | 1 |
+| 3379 | 386372009 | Nutrition management | snomed | SIM RS Goetoeng ANC | 1 |
+| 3380 | 18949003 | Change of dressing | snomed | SIM RS Goetoeng ANC (2x) | 1 |
+| 3381 | 57.94 | Insertion of indwelling urinary catheter | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng INC | 2 |
+| 3382 | 38.93 | Venous catheterization, not elsewhere classified | icd-9-cm | SIM RS Goetoeng ANC (2x) | 1 |
+| 3383 | 96.39 | Other transanal enema | icd-9-cm | SIM RS Goetoeng ANC | 1 |
+| 3384 | 99.1 | Injection or infusion of therapeutic or prophylactic substance | icd-9-cm | SIM RS Goetoeng ANC (2x) | 1 |
+| 3385 | SP000823 | Perawatan Luka Operasi | kemkes sp | SIM RS Goetoeng ANC | 1 |
+| 3386 | 386761002 | Local anesthesia | snomed | SIM RS Goetoeng ANC | 1 |
+| 3387 | 69.7 | Insertion of intrauterine contraceptive device | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng INC (3x) | 2 |
+| 3388 | SP000819 | Pemberian Anastesi Operatif Besar Khusus | kemkes sp | SIM RS Goetoeng ANC | 1 |
+| 3389 | SP000825 | Operatif Besar Khusus | kemkes sp | SIM RS Goetoeng ANC | 1 |
+| 3390 | SP000820 | Pengawasan Pre-Eklampsia Berat | kemkes sp | SIM RS Goetoeng ANC | 1 |
+| 3391 | 48403009 | Insertion of infusion pump | snomed | SIM RS Goetoeng ANC (2x) | 1 |
+| 3392 | 43060002 | Intravenous injection | snomed | SIM RS Goetoeng ANC (3x) | 1 |
+| 3393 | 313006001 | Doppler ultrasonography of fetal heart for heart sounds | snomed | SIM RS Goetoeng ANC | 1 |
+| 3394 | 765172009 | Doppler ultrasound | snomed | SIM RS Goetoeng ANC | 1 |
+| 3395 | 441689006 | Measurement of total hemoglobin concentration | snomed | SIM RS Goetoeng ANC | 1 |
+| 3396 | 234083009 | Venous puncture | snomed | SIM RS Goetoeng ANC (2x) | 1 |
+| 3397 | 133858001 | Preoperative procedure | snomed | SIM RS Goetoeng ANC | 1 |
+| 3398 | 99.04 | Transfusion of packed cells | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (2x) | 3 |
+| 3399 | 5447007 | Transfusion | snomed | SIM RS Goetoeng ANC | 1 |
+| 3400 | 89.52 | Electrocardiogram | icd-9-cm | SIM RS Goetoeng ANC (2x), SIM RS Goetoeng INC (3x), SIM RS Goetoeng BBL (2x) | 3 |
+| 3401 | 165745004 | Rhesus blood grouping | snomed | SIM RS Goetoeng ANC | 1 |
+| 3402 | 386432004 | Shock management | snomed | SIM RS Goetoeng ANC | 1 |
+| 3403 | 386219007 | Control of hemorrhage in postpartum uterus | snomed | SIM RS Goetoeng ANC | 1 |
+| 3404 | 26758005 | Albumin measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3405 | 99.60 | Cardiopulmonary resuscitation, not otherwise specified | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng BBL (4x) | 2 |
+| 3406 | 278297009 | Blood gas analysis | snomed | SIM RS Goetoeng ANC | 1 |
+| 3407 | 96.07 | Insertion of other (naso-)gastric tube | icd-9-cm | SIM RS Goetoeng ANC | 1 |
+| 3408 | 96.6 | Enteral infusion of concentrated nutritional substances | icd-9-cm | SIM RS Goetoeng ANC | 1 |
+| 3409 | 173830003 | Gastric lavage | snomed | SIM RS Goetoeng ANC | 1 |
+| 3410 | 57931004 | Puncture of artery | snomed | SIM RS Goetoeng ANC | 1 |
+| 3411 | 51241000 | Control of hemorrhage | snomed | SIM RS Goetoeng ANC | 1 |
+| 3412 | 97.37 | Removal of tracheostomy tube | icd-9-cm | SIM RS Goetoeng ANC | 1 |
+| 3413 | SP000826 | Tindakan Non Medis | kemkes sp | SIM RS Goetoeng ANC (2x) | 1 |
+| 3414 | 276026009 | Fluid balance regulation | snomed | SIM RS Goetoeng ANC | 1 |
+| 3415 | 104177005 | Electrolyte measurement | snomed | SIM RS Goetoeng ANC | 1 |
+| 3416 | 87.44 | Routine chest x-ray, so described | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng BBL (13x) | 3 |
+| 3417 | 96.04 | Insertion of endotracheal tube | icd-9-cm | SIM RS Goetoeng ANC, SIM RS Goetoeng BBL (5x) | 2 |
+| 3418 | 226007004 | Post-surgical wound care | snomed | SIM RS Goetoeng ANC | 1 |
+| 3419 | SP000827 | Pemasangan dan Monitoring Syringe Pump | kemkes sp | SIM RS Goetoeng ANC | 1 |
+| 3420 | SP000822 | Konsultasi Non Medis | kemkes sp | SIM RS Goetoeng ANC | 1 |
+| 3421 | 73.1 | Other surgical induction of labor | icd-9-cm | SIM RS Goetoeng ANC | 1 |
+| 3422 | 309878003 | Exploration of uterine cavity | snomed | SIM RS Goetoeng ANC | 1 |
+| 3423 | SP000818 | Pemasangan IUD/ Implan | kemkes sp | SIM RS Goetoeng ANC | 1 |
+| 3424 | SP000815 | Jenis Kasus Pasien | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng PNC | 2 |
+| 3425 | SP000816 | Kasus Baru | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng PNC | 2 |
+| 3426 | SP000817 | Kasus Lama | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng PNC | 2 |
+| 3427 | 184061005 | Patient registration status | snomed | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 4 |
+| 3428 | SP000812 | Pasien Baru | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 4 |
+| 3429 | SP000813 | Pasien Lama | kemkes sp | SIM RS Goetoeng ANC, SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 4 |
+| 3430 | SP000814 | Rujukan dari Dokter Praktik Mandiri | kemkes sp | SIM RS Goetoeng INC, SIM RS Goetoeng PNC, SIM RS Goetoeng BBL | 3 |
+| 3431 | O61.0 | Failed medical induction of labour | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3432 | O64.4 | Obstructed labour due to shoulder presentation | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
+| 3433 | O42.0 | Premature rupture of membranes, onset of labour within 24 hours | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3434 | O33.0 | Maternal care for disproportion due to deformity of maternal pelvic bones | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
+| 3435 | O34.2 | Maternal care due to uterine scar from previous surgery | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
+| 3436 | O45.0 | Premature separation of placenta with coagulation defect | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3437 | O33.9 | Maternal care for disproportion, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3438 | O63.1 | Prolonged second stage of labour | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
+| 3439 | O64.1 | Obstructed labour due to breech presentation | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
+| 3440 | O14.1 | Severe pre-eclampsia | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
+| 3441 | O30.0 | Twin pregnancy | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
+| 3442 | O68.9 | Labour and delivery complicated by fetal stress, unspecified | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
+| 3443 | O14.9 | Pre-eclampsia, unspecified | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
+| 3444 | O44.0 | Placenta praevia specified as without haemorrhage | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
+| 3445 | O36.4 | Maternal care for intrauterine death | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3446 | O42.1 | Premature rupture of membranes, onset of labour after 24 hours | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
+| 3447 | O48 | Prolonged pregnancy | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
+| 3448 | O63.0 | Prolonged first stage of labour | icd-10 | SIM RS Goetoeng INC (5x) | 1 |
+| 3449 | O41.0 | Oligohydramnios | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
+| 3450 | O70.9 | Perineal laceration during delivery, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3451 | O36.5 | Maternal care for poor fetal growth | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
+| 3452 | O99.4 | Diseases of the circulatory system complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
+| 3453 | O47.0 | False labour before 37 completed weeks of gestation | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3454 | O60.1 | Preterm labour with preterm delivery | icd-10 | SIM RS Goetoeng INC (4x) | 1 |
+| 3455 | O14.0 | Moderate pre-eclampsia | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
+| 3456 | O42 | Premature rupture of membranes | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3457 | O22.4 | Haemorrhoids in pregnancy | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3458 | O82.0 | Delivery by elective caesarean section | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3459 | Z30.1 | Insertion of (intrauterine) contraceptive device | icd-10 | SIM RS Goetoeng INC (3x) | 1 |
+| 3460 | O82.9 | Delivery by caesarean section, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3461 | Z37.0 | Single live birth | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3462 | O69.1 | Labour and delivery complicated cord around neck, with compression | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3463 | O11 | Pre-existing hypertensive disorder with superimposed proteinuria | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3464 | O99.0 | Anaemia complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3465 | H52.1 | Myopia | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3466 | O83.9 | Assisted single delivery, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3467 | Z30.8 | Other contraceptive management | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3468 | O73.0 | Retained placenta without haemorrhage | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3469 | O99.5 | Diseases of the respiratory system complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3470 | R33 | Retention of urine | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3471 | Z86.4 | Personal history of psychoactive substance abuse | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3472 | O16 | Unspecified maternal hypertension | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3473 | O80.0 | Spontaneous vertex delivery | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3474 | O98.0 | Tuberculosis complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3475 | Z87.5 | Personal history complications of pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3476 | O00 | Ectopic pregnancy | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3477 | I49.9 | Cardiac arrhythmia, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3478 | I49.3 | Ventricular premature depolarization | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3479 | O24 | Diabetes mellitus in pregnancy | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3480 | O81.4 | Vacuum extractor delivery | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3481 | O82.1 | Delivery by emergency caesarean section | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3482 | O98.1 | Syphilis complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3483 | A53.9 | Syphilis, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3484 | O40 | Polyhydramnios | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3485 | D64.9 | Anaemia, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3486 | Z30.2 | Sterilization | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3487 | Z37.2 | Twins, both liveborn | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3488 | Z86.1 | Personal history of infectious and parasitic diseases | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3489 | K56.0 | Paralytic ileus | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3490 | O99.6 | Diseases of the digestive system complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3491 | R00.0 | Tachycardia, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3492 | O31 | Complications specific to multiple gestation | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3493 | O10.0 | Pre-existing essential hypertension complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3494 | O98.4 | Viral hepatitis complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3495 | O24.9 | Diabetes mellitus in pregnancy, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3496 | H44.2 | Degenerative myopia | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3497 | N83.2 | Other and unspecified ovarian cysts | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3498 | D56.9 | Thalassaemia, unspecified | icd-10 | SIM RS Goetoeng INC (2x) | 1 |
+| 3499 | J45.9 | Asthma, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3500 | D69.6 | Thrombocytopenia, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3501 | O99.1 | Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating pregnancy, childbirth and the puerperium | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3502 | A18.8 | Tuberculosis of other specified organs | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3503 | O72.1 | Other immediate postpartum haemorrhage | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3504 | O71.7 | Obstetric haematoma of pelvis | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3505 | O00.9 | Ectopic pregnancy, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3506 | I25.9 | Chronic ischaemic heart disease, unspecified | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3507 | O71.3 | Obstetric laceration of cervix | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3508 | O46.8 | Other antepartum haemorrhage | icd-10 | SIM RS Goetoeng INC | 1 |
+| 3509 | 74.4 | Cesarean section of other specified type | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
+| 3510 | 73.4 | Medical induction of labor | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
+| 3511 | 90.59 | Microscopic examination of blood, Other microscopic examination | icd-9-cm | SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (4x) | 2 |
+| 3512 | 75.32 | Fetal EKG (scalp) | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
+| 3513 | 91.39 | Microscopic examination of specimen from bladder, urethra, prostate,seminal vesicle, perivesical tissue, and of urine and semen, Other microscopic examination | icd-9-cm | SIM RS Goetoeng INC | 1 |
+| 3514 | 66.39 | Other bilateral destruction or occlusion of fallopian tubes | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
+| 3515 | 90.52 | Microscopic examination of blood, Culture | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
+| 3516 | 88.09 | Other soft tissue x-ray of abdominal wall | icd-9-cm | SIM RS Goetoeng INC (2x), SIM RS Goetoeng BBL (8x) | 2 |
+| 3517 | 97.71 | Removal of intrauterine contraceptive device | icd-9-cm | SIM RS Goetoeng INC (3x) | 1 |
+| 3518 | 65.29 | Other local excision or destruction of ovary | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
+| 3519 | 69.02 | Dilation and curettage following delivery or abortion | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
+| 3520 | 70.79 | Other repair of vagina | icd-9-cm | SIM RS Goetoeng INC | 1 |
+| 3521 | 75.69 | Repair of other current obstetric laceration | icd-9-cm | SIM RS Goetoeng INC (3x) | 1 |
+| 3522 | 75.51 | Repair of current obstetric laceration of cervix | icd-9-cm | SIM RS Goetoeng INC (2x) | 1 |
+| 3523 | 90.95 | Microscopic examination of specimen from lower gastrointestinal tract and of stool, Toxicology | icd-9-cm | SIM RS Goetoeng INC | 1 |
+| 3524 | 91.3 | Microscopic examination of specimen from bladder, urethra, prostate,seminal vesicle, perivesical tissue, and of urine and semen | icd-9-cm | SIM RS Goetoeng INC | 1 |
+| 3525 | 73.6 | Episiotomy | icd-9-cm | SIM RS Goetoeng INC | 1 |
+| 3526 | 72.79 | Other vacuum extraction | icd-9-cm | SIM RS Goetoeng INC | 1 |
+| 3527 | 75.92 | Evacuation of other hematoma of vulva or vagina | icd-9-cm | SIM RS Goetoeng INC | 1 |
+| 3528 | 183797002 | Duration of inpatient stay | snomed | SIM RS Goetoeng INC, SIM RS Goetoeng BBL, SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 6 |
+| 3529 | SP000811 | Jalur Masuk Rawat Inap | kemkes sp | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
+| 3530 | 225728007 | Accident and Emergency department | snomed | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
+| 3531 | 309942007 | Obstetrics and gynecology department | snomed | SIM RS Goetoeng INC | 1 |
+| 3532 | 1363029004 | Hospital observation unit | snomed | SIM RS Goetoeng INC | 1 |
+| 3533 | 405606005 | Labor and delivery unit | snomed | SIM RS Goetoeng INC, SIM RS Goetoeng BBL | 2 |
+| 3534 | 50849002 | Emergency room admission | snomed | SIM RS Goetoeng BBL | 1 |
+| 3535 | P22.0 | Respiratory distress syndrome of newborn | icd-10 | SIM RS Goetoeng BBL (5x) | 1 |
+| 3536 | E46 | Unspecified protein-energy malnutrition | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3537 | P21.0 | Severe birth asphyxia | icd-10 | SIM RS Goetoeng BBL (7x) | 1 |
+| 3538 | G41.9 | Status epilepticus, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3539 | R56.0 | Febrile convulsions | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3540 | P21.1 | Mild and moderate birth asphyxia | icd-10 | SIM RS Goetoeng BBL (4x) | 1 |
+| 3541 | P23.9 | Congenital pneumonia, unspecified | icd-10 | SIM RS Goetoeng BBL (3x) | 1 |
+| 3542 | P07.1 | Other low birth weight | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3543 | R40.2 | Coma, unspecified | icd-10 | SIM RS Goetoeng BBL (4x) | 1 |
+| 3544 | P70.4 | Other neonatal hypoglycaemia | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3545 | P59.9 | Neonatal jaundice, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3546 | P90 | Convulsions of newborn | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3547 | J96.9 | Respiratory failure, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3548 | P03.4 | Fetus and newborn affected by caesarean delivery | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3549 | P80.9 | Hypothermia of newborn, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3550 | P39.9 | Infection specific to the perinatal period, unspecified | icd-10 | SIM RS Goetoeng BBL (2x) | 1 |
+| 3551 | 96.05 | Other intubation of respiratory tract | icd-9-cm | SIM RS Goetoeng BBL (2x) | 1 |
+| 3552 | 90.41 | Microscopic examination of specimen from trachea, bronchus, pleura,lung,and other thoracic specimen, and of sputum, Bacterial smear | icd-9-cm | SIM RS Goetoeng BBL (2x) | 1 |
+| 3553 | 93.90 | Non-invasive mechanical ventilation | icd-9-cm | SIM RS Goetoeng BBL (5x) | 1 |
+| 3554 | 96.71 | Continuous invasive mechanical ventilation for less than 96 consecutive hours | icd-9-cm | SIM RS Goetoeng BBL (3x) | 1 |
+| 3555 | 96.72 | Continuous invasive mechanical ventilation for 96 consecutive hours or more | icd-9-cm | SIM RS Goetoeng BBL (2x) | 1 |
+| 3556 | SP000757 | Status Kependudukan (Khusus Papua) | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3557 | SP000758 | Orang Asli Papua (OAP) | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3558 | SP000759 | Bukan Orang Asli Papua | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3559 | SP000760 | Pasien Beralamat (KTP) Diluar Wilayah | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3560 | 67630004 | Miner | snomed | SISMAL Regmal 1 | 1 |
+| 3561 | SP000754 | Pedagang | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3562 | 34484007 | Forestry worker | snomed | SISMAL Regmal 1 | 1 |
+| 3563 | 34024003 | Gardener | snomed | SISMAL Regmal 1 | 1 |
+| 3564 | SP000803 | Fasyankes Pencatat | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3565 | 138 | Puskesmas Pembantu | organization-type | SISMAL Regmal 1 | 1 |
+| 3566 | SP000761 | Faskes Swasta | kemkes organization-ownership | SISMAL Regmal 1 | 1 |
+| 3567 | SP000804 | Kantor Kesehatan Pelabuhan | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3568 | SP000805 | Perdhaki | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3569 | SP000806 | Pos Kesehatan TNI | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3570 | 418775008 | Finding method | snomed | SISMAL Regmal 1 | 1 |
+| 3571 | SP000807 | Passive Case Detection | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3572 | SP000808 | Mass Blood Survey | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3573 | SP000809 | Survei Non PE | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3574 | SP000810 | Surveilans Migrasi | kemkes sp | SISMAL Regmal 1 | 1 |
+| 3575 | 702705002 | Mobile clinic | snomed | SISMAL Regmal 1 | 1 |
+| 3576 | 365690003 | Finding of presence of organism | snomed | SISMAL Regmal 1 | 1 |
+| 3577 | 30020004 | Plasmodium falciparum | snomed | SISMAL Regmal 1 | 1 |
+| 3578 | 56395006 | Plasmodium malariae | snomed | SISMAL Regmal 1 | 1 |
+| 3579 | 49918008 | Plasmodium knowlesi | snomed | SISMAL Regmal 1 | 1 |
+| 3580 | 74746009 | Plasmodium vivax | snomed | SISMAL Regmal 1 | 1 |
+| 3581 | 18508006 | Plasmodium ovale | snomed | SISMAL Regmal 1 | 1 |
+| 3582 | 21070001 | Mixed malaria | snomed | SISMAL Regmal 1 | 1 |
+| 3583 | B54 | Unspecified malaria | icd-10 | SISMAL Validasi Indigenous | 1 |
+| 3584 | SP000739 | Alamat Asal Penularan Malaria | kemkes sp | SISMAL Validasi Indigenous | 1 |
+| 3585 | 409496000 | Mode of transmission | snomed | SISMAL Validasi Indigenous | 1 |
+| 3586 | 418427004 | Vector-borne transmission | snomed | SISMAL Validasi Indigenous | 1 |
+| 3587 | 418912005 | Transfusion transmission | snomed | SISMAL Validasi Indigenous | 1 |
+| 3588 | 417409004 | Transplacental transmission | snomed | SISMAL Validasi Indigenous | 1 |
+| 3589 | SP000740 | Kategori Wilayah Penularan | kemkes sp | SISMAL Validasi Indigenous | 1 |
+| 3590 | SP000741 | Dalam Wilayah Puskesmas | kemkes sp | SISMAL Validasi Indigenous | 1 |
+| 3591 | SP000742 | Luar Wilayah Puskesmas | kemkes sp | SISMAL Validasi Indigenous | 1 |
+| 3592 | SP000743 | Luar Wilayah Kabupaten/Kota | kemkes sp | SISMAL Validasi Indigenous | 1 |
+| 3593 | SP000744 | Luar Wilayah Provinsi | kemkes sp | SISMAL Validasi Indigenous | 1 |
+| 3594 | SP000745 | Luar Wilayah Negara | kemkes sp | SISMAL Validasi Indigenous | 1 |
+| 3595 | unsupported | Unsupported | http://terminology.hl7.org/CodeSystem/data-absent-reason | SIM RS Harapan Ibu ANC, SIM RS At tin ANC, SIM RS Nirmala ANC, SIM RS PKU ANC | 4 |
+| 3596 | 57074-7 | Labor and delivery process Narrative | loinc | SIM RS Harapan Ibu INC, SIM RS At tin INC, SIM RS Nirmala INC, Kobo Buku KIA 2 - Luaran Kehamilan | 4 |
+| 3597 | 80313002 | Palpitations | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 4 |
+| 3598 | 248858001 | Vulva finding | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 4 |
+| 3599 | 274671002 | Pelvic and perineal pain | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 4 |
+| 3600 | 25064002 | Headache | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC, Kobo Buku KIA 1 - ANC (3x) | 5 |
+| 3601 | 79922009 | Epigastric pain | snomed | SIM RS Harapan Ibu PNC, SIM RS At tin PNC, SIM RS Nirmala PNC, Kobo Modul PNC | 4 |
+| 3602 | 12729009 | Prolonged rupture of membranes | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3603 | 765106006 | Early-onset neonatal sepsis | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3604 | 765107002 | Late-onset neonatal sepsis | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3605 | 82353009 | Congenital infectious disease | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3606 | 66844003 | Generalized infection during labor | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3607 | 392230005 | Catheterization of vein | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3608 | 40617009 | Artificial ventilation | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3609 | 281789004 | Antibiotic therapy | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3610 | 305351004 | Admission to intensive care unit | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3611 | 272125009 | Priorities | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3612 | 394849002 | High priority | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3613 | 394848005 | Normal priority | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3614 | 1251527002 | Low priority | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3615 | 78033-8 | Hospital stay duration | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3616 | 1023001 | Apnea | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3617 | 247905005 | Lack of spontaneous movement | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3618 | 835279003 | Decreased reflex | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3619 | 95631006 | Neonatal drowsiness | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3620 | 103019006 | Bulging fontanelle | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3621 | 65668001 | Otorrhea | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3622 | 239095007 | Omphalitis | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3623 | 364826005 | Finding related to ability to perform breastfeeding | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3624 | 289080009 | Able to perform breastfeeding | snomed | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3625 | 26499-4 | Neutrophils [#/volume] in Blood | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3626 | 33959-8 | Procalcitonin [Mass/volume] in Serum or Plasma | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3627 | 1988-5 | C reactive protein [Mass/volume] in Serum or Plasma | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3628 | 11337-3 | History of Hospitalization | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3629 | 11347-2 | History of Outpatient visits | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3630 | 8690-0 | History of Surgical procedures | loinc | SIM RS Harapan Ibu BBL, SIM RS At tin BBL, SIM RS Nirmala BBL, SIM RS PKU BBL | 4 |
+| 3631 | B19 | Unspecified viral hepatitis | icd-10 | SIM RS MPH Hepatitis (2x), SIM RS Ummu Hani Hepatitis (2x), SIM RS PKU Hepatitis (2x), SIM RS Siaga Medika Hepatitis (2x) | 4 |
+| 3632 | 1285318003 | Viral hepatitis disease management program | snomed | SIM RS MPH Hepatitis, SIM RS Ummu Hani Hepatitis, SIM RS PKU Hepatitis, SIM RS Siaga Medika Hepatitis | 4 |
+| 3633 | SP000732 | Buku KIA | kemkes sp | Kobo Modul INC, Kobo Buku KIA 1 - ANC, Kobo Buku KIA 5 - Vaksinatorku | 3 |
+| 3634 | SP000746 | Sumber data Manual Register Puskesmas | kemkes sp | Kobo Modul INC | 1 |
+| 3635 | SP000747 | Sumber data PNV Ruta | kemkes sp | Kobo Modul INC | 1 |
+| 3636 | SP000748 | Sumber data PNV Bides | kemkes sp | Kobo Modul INC | 1 |
+| 3637 | SP000749 | Sumber data Birth Confirmation | kemkes sp | Kobo Modul INC | 1 |
+| 3638 | SP000750 | Sumber data PMB (Praktik Mandiri Bidan) | kemkes sp | Kobo Modul INC | 1 |
+| 3639 | SP000751 | Sumber data Rumah Sakit | kemkes sp | Kobo Modul INC | 1 |
+| 3640 | SP000752 | Sumber data Lainnya | kemkes sp | Kobo Modul INC | 1 |
+| 3641 | LA6112-2 | 1.0 | loinc | Kobo Modul INC, Kobo Modul PNC | 2 |
+| 3642 | SP000755 | Apakah Ibu pernah melakukan pemeriksaan kehamilan ke Faskes? | kemkes sp | Kobo Modul INC | 1 |
+| 3643 | SP000786 | Ya, pernah melakukan pemeriksaan kehamilan di fasilitas kesehatan | kemkes sp | Kobo Modul INC | 1 |
+| 3644 | SP000787 | Ya, pernah melakukan pemeriksaan kehamilan di fasilitas kesehatan namun di luar kota | kemkes sp | Kobo Modul INC | 1 |
+| 3645 | SP000788 | Tidak pernah melakukan pemeriksaan kehamilan di fasilitas kesehatan | kemkes sp | Kobo Modul INC | 1 |
+| 3646 | 75204-8 | Prenatal care indicator [CDC.CS] | loinc | Kobo Modul INC | 1 |
+| 3647 | 101572-6 | Prenatal visits for this pregnancy | loinc | Kobo Modul INC | 1 |
+| 3648 | 35094-2 | Blood pressure panel | loinc | Kobo Modul INC | 1 |
+| 3649 | 63963-3 | Date of end of pregnancy | loinc | Kobo Modul INC, Kobo Buku KIA 2 - Luaran Kehamilan | 2 |
+| 3650 | 736282001 | Neonatal critical care plan | snomed | Kobo Modul Neonatus, Kobo Buku KIA 3 - PNC | 2 |
+| 3651 | 871562009 | Detection of severe acute respiratory syndrome coronavirus 2 | snomed | Kobo Modul PNC | 1 |
+| 3652 | SP000395 | Pendaftaran Pertama Formulir KoBo | kemkes sp | Kobo Buku KIA 1 - ANC, Kobo Buku KIA 3 - PNC, Kobo Buku KIA 4 - Cadre | 3 |
+| 3653 | 29298-7 | Reason for visit | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3654 | SP000410 | Kunjungan Terjadwal | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3655 | SP000411 | Pemeriksaan Masalah Kesehatan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3656 | 95837007 | Central cyanosis | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3657 | 282020008 | Premature delivery | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3658 | 3950001 | Birth | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3659 | SP000413 | Terlihat Sangat Sakit | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3660 | 418107008 | Unconscious | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3661 | 289567003 | Vaginal discharge problem | snomed | Kobo Buku KIA 1 - ANC (4x) | 1 |
+| 3662 | 10759661000119108 | Preterm premature rupture of membranes with onset of labor unknown | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3663 | 249196008 | Distress from pain in labor | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3664 | 14760008 | Constipation | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3665 | 70514001 | Uterine contraction, function | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3666 | 404640003 | Dizziness | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3667 | 276372004 | Weak fetal movements | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3668 | 386661006 | Fever |  | Kobo Buku KIA 1 - ANC | 1 |
+| 3669 | 6142004 | Influenza | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3670 | 251846002 | Fluid loss | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3671 | 417163006 | Traumatic or non-traumatic injury | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3672 | 1279539008 | Victim of domestic violence | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3673 | 449918009 | Cramp in lower leg | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3674 | SP000414 | Kaki Kemerahan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3675 | 48694002 | Anxiety | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3676 | 413307004 | Mental health problem | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3677 | 131148009 | Bleeding |  | Kobo Buku KIA 1 - ANC | 1 |
+| 3678 | 297982009 | Skin problem | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3679 | SP000415 | Jenis Kekerasan Lainnya | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3680 | 275707000 | Acute pelvic pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3681 | 47933007 | Foot pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3682 | 279039007 | Low back pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3683 | 203508001 | Bony pelvic pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3684 | 22253000 | Pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3685 | 418363000 | Itching of skin | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3686 | 84229001 | Fatigue | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3687 | 11885-1 | Gestational age Estimated from last menstrual period | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3688 | 11779-6 | Delivery date Estimated from last menstrual period | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3689 | SP000416 | Tahun Hamil | kemkes sp | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3690 | SP000417 | Riwayat Penolong Persalinan Sebelumnya | kemkes sp | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3691 | 816150000 | Past pregnancy history of shoulder dystocia | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3692 | 709881001 | Past pregnancy history of gestational hypertension | snomed | Kobo Buku KIA 1 - ANC (3x) | 1 |
+| 3693 | 161413004 | History of infectious disease | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3694 | 2858002 | Puerperal sepsis | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3695 | 252112002 | Number of stillbirths | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3696 | 1290882004 | History of seizure | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3697 | 361055000 | Misuses drugs | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3698 | 267016006 | History of abnormal uterine bleeding | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3699 | 1290170006 | Past pregnancy history of early neonatal death | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3700 | 15758941000119102 | History of perineal laceration | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3701 | 473011001 | Allergic condition | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3702 | 716186003 | No known allergy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3703 | SP000418 | Memiliki Alergi | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3704 | 106203-3 | Allergy intolerance list | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3705 | 161615003 | History of surgery | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3706 | 11401008 | Dilation and curettage of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3707 | 42010004 | Uterine myomectomy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3708 | 387741004 | Excision of cyst of ovary | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3709 | 83152002 | Oophorectomy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3710 | 120053002 | Fallopian tube excision | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3711 | 120038005 | Cervix excision | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3712 | 12658000 | Operation on female genital organs | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3713 | 396782006 | Medical history unknown | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3714 | SP000419 | Memiliki Riwayat Penyakit Terdahulu | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3715 | 472968007 | History of autoimmune disorder of endocrine system | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3716 | 266992002 | History of blood disorder | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3717 | SP000420 | Riwayat Kanker Ginekologi | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3718 | 161480008 | History of epilepsy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3719 | 275552000 | History of kidney disease | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3720 | 161614004 | H/O: multiple allergies | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3721 | 107921000119107 | History of immune disorder | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3722 | 161464003 | History of psychiatric disorder | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3723 | 691501000119103 | History of gastritis | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3724 | 281667005 | Maternal history of disorder | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3725 | VG213 | COVID-19 | kfa | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3726 | SP000422 | Status Imunisasi Tetanus | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3727 | OV000283 | Imunisasi lengkap | kemkes clinical-term | Kobo Buku KIA 1 - ANC | 1 |
+| 3728 | 171279008 | Immunization due | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3729 | 90351000119108 | Vaccination not done | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3730 | 171278000 | Immunization status unknown | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3731 | SP000423 | Obat Ambeien | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3732 | 1208604004 | Caffeine intake | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3733 | SP000375 | Lebih dari 2 cangkir kopi (diseduh, disaring, instan, atau espresso) | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3734 | SP000376 | Lebih dari 4 cangkir teh | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3735 | SP000377 | Lebih dari 12 batang (50g) coklat | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3736 | SP000378 | Lebih dari 1 kaleng soda atau minuman berenergi | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3737 | 1222873005 | Does not use caffeine | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3738 | 285140009 | At risk environment | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3739 | 365980008 | Finding of tobacco use and exposure | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3740 | 702979003 | Never used tobacco | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3741 | 702975009 | Ex-tobacco user | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3742 | 1237409004 | Uses condom as protection for sex | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3743 | 428211000124100 | Assessment of substance use | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3744 | 733460004 | Marijuana user | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3745 | 733461000 | Cocaine user | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3746 | SP000428 | Obat Terlarang Suntik | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3747 | 16932000 | Nausea and vomiting | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3748 | 102551008 | Cramp in foot | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3749 | 13016151000119101 | Constipation during pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3750 | 9121000119106 | Low back pain in pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3751 | 70781000052101 | Pelvic girdle pain during pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3752 | 1156031002 | Venous varices in pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3753 | 237285000 | Gestational edema | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3754 | 60845006 | Dyspnea on exertion | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3755 | 423066003 | Finding of mouth region | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3756 | ANC.SS.DE29 | Pemeriksaan Fisik Area Mulut | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
+| 3757 | 11412-4 | Physical findings of Respiratory system Narrative | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3758 | ANC.SS.DE31 | Pemeriksaan Fisik Dada (Auskultasi Jantung) |  | Kobo Buku KIA 1 - ANC | 1 |
+| 3759 | 88610006 | Heart murmur | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3760 | 3424008 | Tachycardia | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3761 | 48867003 | Bradycardia | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3762 | 698247007 | Cardiac arrhythmia | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3763 | 83547004 | Cold sweat | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3764 | 10193-1 | Physical findings of Breasts Narrative | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3765 | 290074005 | Nodule of skin of breast | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3766 | 271941007 | Discharge from the breast | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3767 | 238810007 | Flushing | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3768 | 112104007 | Localized pain | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3769 | 52297004 | Bleeding from breast | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3770 | 50177009 | Body temperature above reference range | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3771 | ANC.SS.DE33 | Pemeriksaan Fisik Perut | v3-ObservationInterpretation | Kobo Buku KIA 1 - ANC | 1 |
+| 3772 | 128050000 | Neoplasm of abdomen | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3773 | SP000429 | Nyeri Saat Palpasi Ringan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3774 | SP000430 | Nyeri Saat Palpasi Dalam | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3775 | SP000431 | Nyeri Saat Dekompresi | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3776 | 1351322008 | Foul smelling amniotic fluid | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3777 | 25694009 | Papule | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3778 | 82515000 | Vesicle | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3779 | 427788009 | Ulcer of genital labium | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3780 | SP000432 | Friability Cervix | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3781 | 836474000 | Mucopurulent discharge | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3782 | 289553007 | Creamy vaginal discharge | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3783 | 113023007 | Examination of vagina | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3784 | 177194007 | Manual dilation of cervix | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3785 | 26237000 | Ankle edema | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3786 | SP000433 | Usia Kehamilan Saat Pengukuran Tinggi Fundus Uteri | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3787 | 313178001 | Gestation less than 24 weeks | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3788 | 313180007 | Gestation greater than 24 weeks | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3789 | 289438002 | Fetal heart rate present | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3790 | 32279003 | Fetal movement finding | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3791 | 289431008 | Fetal movements present | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3792 | not-asked | Not Asked | http://terminology.hl7.org/CodeSystem/data-absent-reason | Kobo Buku KIA 1 - ANC | 1 |
+| 3793 | 364619008 | Measure of fetal movement | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3794 | 57630001 | First trimester pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3795 | 59466002 | Second trimester pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3796 | 41587001 | Third trimester pregnancy | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3797 | 50607009 | Singular | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3798 | 255204007 | Multiple | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3799 | SP000673 | Letak kantong kehamilan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3800 | 1156316003 | Cannot be determined | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3801 | 11615-2 | Fetal Heart Activity US | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3802 | ANC.SS.DE41 | Letak Janin USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
+| 3803 | ANC.SS.DE45 | Berat janin USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3804 | 77012006 | Amniotic fluid | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3805 | 78067005 | Placental structure | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3806 | 658011000005105 | Position of placenta low in anterior wall of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3807 | 658031000005101 | Position of placenta low in posterior wall of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3808 | 658091000005102 | Position of placenta in right side of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3809 | 658081000005100 | Position of placenta in left side of uterus | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3810 | ANC.SS.DE59 | Biparietal Diameter (BPD) USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
+| 3811 | ANC.SS.DE42 | Head Circumference (HC) USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
+| 3812 | ANC.SS.DE43 | Abdominal Circumference (AC) USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
+| 3813 | ANC.SS.DE44 | Femur Length (FL) USG | kemkes anc-custom-codes | Kobo Buku KIA 1 - ANC | 1 |
+| 3814 | 425551008 | Antenatal ultrasound scan for possible abnormality | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3815 | SP000668 | Stok Habis | kemkes sp | Kobo Buku KIA 1 - ANC (6x) | 1 |
+| 3816 | SP000669 | Stok Kadaluarsa | kemkes sp | Kobo Buku KIA 1 - ANC (6x) | 1 |
+| 3817 | 5196-1 | Hepatitis B virus surface Ag [Presence] in Serum or Plasma by Immunoassay | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3818 | 712853001 | Antenatal screening for viral hepatitis type B | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3819 | 440500007 | Dried blood spot specimen | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3820 | 75408-5 | Hepatitis B virus e Ag [Presence] in Serum, Plasma or Blood by Rapid immunoassay | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3821 | 24110-9 | Treponema pallidum Ab [Presence] in Serum by Immunoassay | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3822 | 20507-0 | Reagin Ab [Presence] in Serum by RPR | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3823 | 169698000 | Antenatal syphilis screening | snomed | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3824 | 708184003 | Clinical pathology service | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3825 | 117010004 | Urine culture | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3826 | 653-6 | Microscopic observation [Identifier] in Urine by Gram stain | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3827 | 337439000 | Urinalysis test strips | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3828 | 5809-9 | Reducing substances [Presence] in Urine | loinc | Kobo Buku KIA 1 - ANC (2x) | 1 |
+| 3829 | 630-4 | Bacteria identified in Urine by Culture | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3830 | 102104-7 | Streptococcus agalactiae [Susceptibility] in Urine by Culture | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3831 | temp-unknown | Temporarily Unknown | http://terminology.hl7.org/CodeSystem/data-absent-reason | Kobo Buku KIA 1 - ANC | 1 |
+| 3832 | 8745002 | Gram-positive bacterium | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3833 | 81325006 | Gram-negative bacterium | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3834 | 5802-4 | Nitrite [Presence] in Urine by Test strip | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3835 | 5799-2 | Leukocyte esterase [Presence] in Urine by Test strip | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3836 | 26604007 | Complete blood count | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3837 | PC000015 | Point of Care Testing HB Meter | kemkes clinical-term | Kobo Buku KIA 1 - ANC | 1 |
+| 3838 | 413885003 | Colorimetric laboratory test | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3839 | 96354-6 | Platelets Large [#/volume] in Blood by Automated count | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3840 | SP000670 | Hasil Tes HIV Pasangan | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3841 | 33747003 | Glucose measurement, blood |  | Kobo Buku KIA 1 - ANC | 1 |
+| 3842 | 1552-9 | Glucose [Mass/volume] in Serum or Plasma --pre 75 g glucose PO | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3843 | 1507-3 | Glucose [Mass/volume] in Serum or Plasma --1 hour post 75 g glucose PO | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3844 | 1518-0 | Glucose [Mass/volume] in Serum or Plasma --2 hours post 75 g glucose PO | loinc | Kobo Buku KIA 1 - ANC | 1 |
+| 3845 | SP000671 | Tidak perlu dirujuk | kemkes sp | Kobo Buku KIA 1 - ANC | 1 |
+| 3846 | 1268646002 | Gestational diabetes mellitus screening | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3847 | 11429006 | Consultation | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3848 | 103693007 | Diagnostic procedure | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3849 | 182832007 | Procedure related to management of drug administration | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3850 | 409011003 | Antenatal care management | snomed | Kobo Buku KIA 1 - ANC | 1 |
+| 3851 | 11638-4 | [#] Births.still living | loinc | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 3852 | 72892002 | Normal pregnancy | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 3853 | 198609003 | Complication of pregnancy, childbirth and/or puerperium | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 3854 | 79192-1 | Maternal pregnancy information Narrative | loinc | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 3855 | 236974004 | Instrumental delivery | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 3856 | 302079008 | Finding of state at birth | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 3857 | 310506006 | Reason for termination of pregnancy | snomed | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 3858 | 69.0 | Dilation and curettage of uterus | icd-9-cm | Kobo Buku KIA 2 - Luaran Kehamilan | 1 |
+| 3859 | 1363121004 | Unassisted birth | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3860 | O75.9 | Complication of labour and delivery, unspecified | icd-10 | Kobo Buku KIA 3 - PNC | 1 |
+| 3861 | 210484005 | Open wound of perineum | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3862 | 449891003 | Healing wound of perineum | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3863 | 237339000 | Infection - perineal wound | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3864 | SP000381 | Tatalaksana Komplikasi Infeksi | kemkes sp | Kobo Buku KIA 3 - PNC, Master Data (Prerequisite) | 2 |
+| 3865 | 736286003 | Hypertension clinical management plan |  | Kobo Buku KIA 3 - PNC | 1 |
+| 3866 | SP000382 | Tatalaksana Komplikasi Mastitis | kemkes sp | Kobo Buku KIA 3 - PNC, Master Data (Prerequisite) | 2 |
+| 3867 | SP000384 | Keadaan Ibu Saat Pulang | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
+| 3868 | 86653-3 | Reason for no birth control use - Reported --at exit | loinc | Kobo Buku KIA 3 - PNC | 1 |
+| 3869 | Z00.1 | Routine child health examination |  | Kobo Buku KIA 3 - PNC | 1 |
+| 3870 | Neonate | Neonate |  | Kobo Buku KIA 3 - PNC | 1 |
+| 3871 | 95627000 | Fever of newborn | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3872 | 268850004 | Neonatal diarrhea | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3873 | 48000002 | Vomiting in newborn | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3874 | 95629002 | Excessive crying of newborn | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3875 | 1179627006 | Neonatal respiratory distress | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3876 | 87476004 | Neonatal seizure | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3877 | 722934009 | Neonatal difficulty in feeding at breast | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3878 | 249229001 | Finding of umbilical stump | loinc | Kobo Buku KIA 3 - PNC | 1 |
+| 3879 | 276402001 | Neonatal cord moist | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3880 | 276401008 | Neonatal cord dry | snomed | Kobo Buku KIA 3 - PNC | 1 |
+| 3881 | SP000390 | Ikterus derajat 1 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
+| 3882 | SP000391 | Ikterus derajat 2 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
+| 3883 | SP000392 | Ikterus derajat 3 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
+| 3884 | SP000393 | Ikterus derajat 4 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
+| 3885 | SP000394 | Ikterus derajat 5 | kemkes sp | Kobo Buku KIA 3 - PNC | 1 |
+| 3886 | SP000654 | <Rp 1500000 | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
+| 3887 | SP000655 | Rp 1500000- Rp 2500000 | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
+| 3888 | SP000656 | Rp 2500001 - Rp 3500000 | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
+| 3889 | SP000657 | >Rp 3500000 | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
+| 3890 | 8338-6 | Body weight Measured --ante partum | loinc | Kobo Buku KIA 4 - Cadre | 1 |
+| 3891 | OC000164 | Jumlah kapsul vitamin A yang diberikan | kemkes clinical-term | Kobo Buku KIA 4 - Cadre | 1 |
+| 3892 | OV000310 | 1 kapsul biru | kemkes clinical-term | Kobo Buku KIA 4 - Cadre | 1 |
+| 3893 | SP000653 | 1 kapsul merah | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
+| 3894 | SP000647 | Mendapatkan makanan tambahan | kemkes sp | Kobo Buku KIA 4 - Cadre | 1 |
+| 3895 | 365856005 | Screening finding | snomed | Kobo Buku KIA 4 - Cadre | 1 |
+| 3896 | 102506008 | Well child | snomed | Kobo Buku KIA 4 - Cadre | 1 |
+| 3897 | VG88 | FLU | kfa | Kobo Buku KIA 4 - Cadre | 1 |
+| 3898 | VG21 | VARICELLA | kfa | Kobo Buku KIA 4 - Cadre | 1 |
+| 3899 | VG85 | HepA | kfa | Kobo Buku KIA 4 - Cadre | 1 |
+| 3900 | VG91 | TYPHOID | kfa | Kobo Buku KIA 4 - Cadre | 1 |
+| 3901 | Z26.9 | Need for immunization against unspecified infectious disease | icd-10 | Kobo Buku KIA 5 - Vaksinatorku | 1 |
+| 3902 | SP000715 | Umur Minggu | kemkes sp | Kobo Neonatus Outcome, Kobo Neonatus Outcome v2 (3x) | 2 |
+| 3903 | SP000719 | Umur Minggu (saat meninggal) | kemkes sp | Kobo Neonatus Outcome | 1 |
+| 3904 | SP001120 | Sahabat Sehat | kemkes sp | Kobo Neonatus Outcome v2 (4x) | 1 |
+| 3905 | 89009-5 | Encounter location [Type] |  | Kobo Neonatus Outcome v2 | 1 |
+| 3906 | SP001121 | Kepemilikan Nomor Telepon | kemkes sp | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3907 | SP001122 | Alasan Tidak Ada Nomor Telepon | kemkes sp | Kobo Neonatus Outcome v2 (2x) | 1 |
+| 3908 | 288266004 | Born after induced labor | snomed | Kobo Neonatus Outcome v2 | 1 |
+| 3909 | 248982007 | Pregnancy, childbirth and puerperium finding | snomed | Kobo Neonatus Outcome v2 | 1 |
+| 3910 | 19829001 | Disorder of lung | snomed | Kobo Neonatus Outcome v2 | 1 |
+| 3911 | 102499006 | Fit and well | snomed | Kobo Neonatus Outcome v2 | 1 |
+| 3912 | 213257006 | Generally unwell | snomed | Kobo Neonatus Outcome v2 | 1 |
+| 3913 | LA33-6 | Yes | loinc | Kobo Neonatus Outcome v2 | 1 |
+| 3914 | LA32-8 | No | loinc | Kobo Neonatus Outcome v2 | 1 |
+| 3915 | SP001127 | Nomor HP yang diberikan salah sambung | kemkes sp | Kobo Neonatus Outcome v2 | 1 |
+| 3916 | LA19705-5 | Given | loinc | Kobo Neonatus Outcome v2 | 1 |
+| 3917 | LA19761-8 | Not given | loinc | Kobo Neonatus Outcome v2 | 1 |
+| 3918 | 21842-0 | Birthplace | loinc | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3919 | asked-unknown | Asked But Unknown | http://terminology.hl7.org/CodeSystem/data-absent-reason | Kobo Neonatus Outcome v2 (6x) | 1 |
+| 3920 | C166267 | Unknown Status Reason | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3921 | C80217 | Not Asked | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3922 | C51024 | Response Declined | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3923 | C54352 | Limited Or No Information | http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3924 | 364586004 | State at birth | snomed | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3925 | 367494004 | Premature birth of newborn | snomed | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3926 | 427390007 | History of hepatitis B vaccination | snomed | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3927 | SP001133 | Pernah diperiksa di fasilitas kesehatan | kemkes sp | Kobo Neonatus Outcome v2 (6x) | 1 |
+| 3928 | 158999002 | Community midwife | snomed | Kobo Neonatus Outcome v2 (3x) | 1 |
+| 3929 | 158922001 | Physical training teacher | snomed | Kobo DDTK | 1 |
+| 3930 | SP000048 | Pengelola Sistem Informasi dan Basis Data (Database) | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3931 | SP000049 | Cleaning Service | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3932 | SP000434 | Vaksinator | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3933 | SP000677 | PJ SITB | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3934 | SP000714 | PJ KIA | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3935 | SP001124 | Kader Madya | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3936 | SP001125 | Kader Purwa | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3937 | SP001126 | Kader Utama | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3938 | SP000385 | Taman Kanak-Kanak | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3939 | SP000386 | Kelompok Bermain | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3940 | SP000387 | Taman Penitipan Anak | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3941 | SP000388 | Satuan PAUD Sejenis | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3942 | SP000457 | Pendidikan Anak Usia Dini Al-Quran | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3943 | SP000458 | Raudhatul Athfal | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3944 | SP000753 | Kelurahan | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3945 | SP000051 | Riwayat Berat Badan Lahir Anak | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3946 | SP000052 | Riwayat Penolong Persalinan | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3947 | SP000053 | Riwayat Perilaku Berisiko 1 Bulan Sebelum Hamil | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3948 | SP000054 | Pola makan beresiko | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3949 | SP000055 | Obat teratogenik | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3950 | SP000056 | Kosmetik berbahaya | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3951 | SP000203 | Berkeringat malam hari tanpa kegiatan | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3952 | SP000204 | Pernah berobat TBC tapi tidak tuntas | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3953 | SP000205 | Memenuhi syarat rujukan pemeriksaan Terduga | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3954 | SP000231 | Berkebutuhan Khusus | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3955 | SP000246 | Pekerjaan Wali | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3956 | SP000421 | Riwayat Penyakit Jiwa | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3957 | SP000468 | Tidak ada penolong persalinan | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3958 | SP000506 | Ibu diresepkan tenofovir 300 mg setiap hari untuk pencegahan penularan vertikal Hepatitis B | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3959 | SP000641 | Konsumsi MMS setiap hari | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3960 | SP000643 | Alasan tidak mengonsumsi MMS | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3961 | SP000646 | Mendapatkan vitamin A | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3962 | SP000662 | Kontak erat dengan Pasien TBC | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3963 | SP000663 | Skor skrining TBC | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3964 | SP000731 | MPASI Protein Hewani | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3965 | SP000733 | Isi piringku Ibu menyusui | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3966 | SP000734 | Tanda bahaya nifas | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3967 | SP000735 | Isi piringku Anak Usia Sekolah dan Remaja | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3968 | SP000736 | Isi piringku Usia Produktif | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3969 | SP000737 | Kunjungan pemantauan luaran neonatal | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3970 | SP000756 | Apakah pemeriksaan kehamilan sebelumnya dilakukan di kota ini? | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3971 | SP000762 | Tanda bahaya bayi | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3972 | SP000763 | Isi piringku Ibu hamil | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3973 | SP000765 | PMT Ibu Hamil | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3974 | SP000766 | Demam lebih dari 2 hari | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3975 | SP000767 | Jumlah anggota keluarga lansia | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3976 | SP000768 | Jumlah anggota keluarga usia dewasa | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3977 | SP000769 | Jumlah anggota keluarga usia sekolah dan remaja | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3978 | SP000770 | Jumlah anggota keluarga balita | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3979 | SP000771 | Jumlah anggota keluarga bayi | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3980 | SP000772 | Jumlah anggota keluarga ibu bersalin dan nifas | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3981 | SP000773 | Jumlah anggota keluarga ibu hamil | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3982 | SP000774 | Jenis Jamban Saniter | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3983 | SP000794 | Skrining Kekerasan Pada Perempuan | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3984 | SP000800 | Deeplex Myc-TB codon change | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3985 | SP000861 | Sudah Sembuh | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3986 | SP000891 | Isi piringku lansia | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3987 | SP000895 | 1 kali sehari | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3988 | SP000896 | 2 kali sehari | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3989 | SP000897 | 3 kali sehari | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3990 | SP000898 | > 3 kali sehari | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3991 | SP000910 | Ibu mengonsumsi MMS setiap hari | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3992 | SP000960 | 1-6 Bulan yang lalu | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3993 | SP000961 | 1-3 tahun yang lalu | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3994 | SP000962 | 4-5 Tahun yang lalu | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3995 | SP000963 | Lebih dari  5 tahun yang lalu | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3996 | SP000964 | Orang yang mengawasi minum obat | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3997 | SP000965 | Memiliki obat TBC | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3998 | SP000966 | 1-3 Bulan Terakhir | kemkes sp | Master Data (Prerequisite) | 1 |
+| 3999 | SP000967 | 4-6 Bulan Terakhir | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4000 | SP000968 | 7 - 12 Bulan Terakhir | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4001 | SP000969 | >12 Bulan | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4002 | SP000970 | Waktu dilakukannya skrining kesehatan jiwa | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4003 | SP001106 | Jumlah Gestasional Sac | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4004 | SP001128 | Tanggal lahir diketahui | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4005 | SP001129 | Perkiraan umur diketahui | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4006 | SP001130 | Belum melakukan imunisasi Hb0 dan BCG | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4007 | SP001131 | Skrining Lansia Sederhana | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4008 | SP001132 | Skrining AKS | kemkes sp | Master Data (Prerequisite) | 1 |
+| 4009 | SP001134 | Menggunakan Buku KIA | kemkes sp | Master Data (Prerequisite) | 1 |
